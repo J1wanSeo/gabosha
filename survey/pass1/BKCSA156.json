@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA156",
+ "current_name": "International Conference on Pattern Recognition (ICPR)",
+ "status": "active",
+ "official_url": "https://www.icpr2027.com/",
+ "event": {
+  "year": 2027,
+  "dates": "October 4, 5, 6 and 14, 15, 2027",
+  "place": "Online"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Outstanding Reviewer Awards",
+   "edition": 2027,
+   "url": "https://www.icpr2027.com/web/submitpaper",
+   "quote": "Outstanding reviewers will get a free registration (authors will still need an author registration).",
+   "amount": "free registration",
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "IAPR Travel Stipends",
+   "edition": 2026,
+   "url": "https://icpr2026.org/news.html",
+   "quote": "Yes, a limited number of IAPR Travel Stipends will be available for students to apply for here.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "ICPR",
+ "name": "IEEE International Conference on Pattern Recognition",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:46+0900",
+ "seconds": 16
+}

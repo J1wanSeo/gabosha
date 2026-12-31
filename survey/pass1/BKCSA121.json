@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA121",
+ "current_name": "IEEE/ACM International Symposium on Code Generation and Optimization",
+ "status": "active",
+ "official_url": "https://2027.cgo.org/",
+ "event": {
+  "year": 2027,
+  "dates": "20th March – 24th March 2027",
+  "place": "Salt Lake City, Utah, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel Support For Eligible Students",
+   "edition": 2026,
+   "url": "https://2026.cgo.org/track/cgo-2026-travel-support",
+   "quote": "CGO is offering travel support to encourage student participation at the conference through the generous support of SIGPLAN, SIGMICRO, and an industrial sponsor.",
+   "amount": null,
+   "deadline": "2025-12-31"
+  },
+  {
+   "type": "volunteer",
+   "title": "HPCA/CGO/PPoPP/CC 2026 Volunteers",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/track/CC-2026/volunteers",
+   "quote": "The Volunteer Program helps more people attend the HPCA/CGO/PPoPP/CC 2026 conference by covering conference fees, including access to the banquet (but not travel or lodging expenses), in exchange for your help with the conference organization.",
+   "amount": "A Complimentary Conference Registration",
+   "deadline": "2025-12-18"
+  }
+ ],
+ "abbr": "CGO",
+ "name": "International Symposium on Code Generation and Optimization",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:59+0900",
+ "seconds": 28
+}

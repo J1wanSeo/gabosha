@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA176",
+ "current_name": "HiPEAC",
+ "status": "active",
+ "official_url": "https://www.hipeac.net/2027/glasgow/",
+ "event": {
+  "year": 2027,
+  "dates": "Jan 18, 2027 - Jan 20, 2027",
+  "place": "Glasgow, United Kingdom"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "HiPEAC Student Challenge 2027",
+   "edition": 2027,
+   "url": "https://www.hipeac.net/news/7147/hipeac-student-challenge-2027-open-applications/",
+   "quote": "Registration fees, travel and accommodation expenses will be fully covered by the organizers.",
+   "amount": "Registration fees, travel and accommodation expenses will be fully covered",
+   "deadline": "2026-09-10"
+  },
+  {
+   "type": "registration",
+   "title": "STEM Student Day",
+   "edition": 2027,
+   "url": "https://www.hipeac.net/jobfairs/hipeac27/",
+   "quote": "Access (free of charge) to HiPEAC conference on 19 January, including the keynote talk and exhibition.",
+   "amount": "Access (free of charge) to HiPEAC conference on 19 January",
+   "deadline": null
+  }
+ ],
+ "abbr": "HiPEAC",
+ "name": "International Conference on High Performance and Embedded Architectures and Compilers",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:28+0900",
+ "seconds": 19
+}

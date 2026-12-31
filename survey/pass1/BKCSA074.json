@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA074",
+ "current_name": "IEEE Annual Computer Security Applications Conference (ACSAC)",
+ "status": "active",
+ "official_url": "https://www.acsac.org/",
+ "event": {
+  "year": 2027,
+  "dates": "December 6-10, 2027",
+  "place": "Los Angeles, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Conferenceship Award",
+   "edition": 2026,
+   "url": "https://www.acsac.org/2026/submissions/conferenceships/",
+   "quote": "Conferenceship awards will normally take the form of a reimbursement to be applied against conference registration and travel/lodging expenses.",
+   "amount": null,
+   "deadline": "2026-09-26"
+  }
+ ],
+ "abbr": "ACSAC",
+ "name": "ACM Annual Computer Security Applications Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:36:48+0900",
+ "seconds": 12
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA106",
+ "current_name": "IEEE International Conference on Dependable Systems and Networks",
+ "status": "active",
+ "official_url": "https://dsn2027-berlin.github.io/",
+ "event": {
+  "year": 2027,
+  "dates": "June 22–25, 2027",
+  "place": "Berlin, Germany"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://dsn2026.github.io/travelgrant_student.html",
+   "quote": "The organizers of the DSN conference announce the availability of travel grants for students to partially offset the cost of attending DSN 2026.",
+   "amount": null,
+   "deadline": "2026-05-15"
+  }
+ ],
+ "abbr": "DSN",
+ "name": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:51+0900",
+ "seconds": 26
+}

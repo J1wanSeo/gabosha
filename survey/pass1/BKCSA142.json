@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA142",
+ "current_name": "European Conference on Artificial Intelligence",
+ "status": "active",
+ "official_url": "https://ecai2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": "2–7 October 2027",
+  "place": "Athens, Greece"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "EurAI Student Travel Grant",
+   "edition": 2025,
+   "url": "https://ecai2025.org/doctoral-consortium/",
+   "quote": "A limited number of travel grants will be available from EurAI.",
+   "amount": null,
+   "deadline": "2025-08-01"
+  }
+ ],
+ "abbr": "ECAI",
+ "name": "European Conference on Artificial Intelligence",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:08+0900",
+ "seconds": 29
+}

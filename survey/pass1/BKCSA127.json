@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA127",
+ "current_name": "SIAM International Conference on Data Mining",
+ "status": "active",
+ "official_url": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
+ "event": {
+  "year": 2026,
+  "dates": "November 19–20, 2026",
+  "place": "Salt Lake City, Utah, U.S."
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIAM Student Travel Awards",
+   "edition": 2026,
+   "url": "https://www.siam.org/conferences-events/siam-conferences/sdm26/program/student-information/",
+   "quote": "SIAM Student Travel Award applications deadline is August 17, 2026.",
+   "amount": "$650 for domestic travel and $800 for intercontinental travel",
+   "deadline": "2026-08-17"
+  }
+ ],
+ "abbr": "SDM",
+ "name": "SIAM International Conference on Data Mining",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:40:15+0900",
+ "seconds": 13
+}

@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA006",
+ "current_name": "ACM SIGCOMM Conference",
+ "status": "active",
+ "official_url": "https://conferences.sigcomm.org/sigcomm/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "August 8 - 12, 2027",
+  "place": "Bangkok, Thailand"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Pod Fellowship Program (Travel to SIGCOMM)",
+   "edition": 2027,
+   "url": "https://conferences.sigcomm.org/sigcomm/2027/pods/",
+   "quote": "Qualifying pods may nominate one member (e.g., a key organizer or active participant, with preference for students and first-time attendees) for consideration.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "SIGCOMM GeoDiversity Travel Grant",
+   "edition": 2026,
+   "url": "https://conferences.sigcomm.org/sigcomm/2026/travel-grants/",
+   "quote": "SIGCOMM GeoDiversity Travel Grant: These grants aim to support applicants—mainly early-career researchers and students—from countries that are historically under-represented at SIGCOMM (e.g., Latin America, Africa, parts of Asia).",
+   "amount": "approximately $800-$1,000",
+   "deadline": "2026-06-19"
+  },
+  {
+   "type": "travel",
+   "title": "N2Women Travel Grant",
+   "edition": 2026,
+   "url": "https://conferences.sigcomm.org/sigcomm/2026/n2women/",
+   "quote": "You do not need to have a paper accepted at SIGCOMM 2026 in order to apply for the N2Women Travel Grant.",
+   "amount": "$1000~$2000",
+   "deadline": "2026-06-19"
+  },
+  {
+   "type": "travel",
+   "title": "National Science Foundation (NSF) Grant",
+   "edition": 2026,
+   "url": "https://conferences.sigcomm.org/sigcomm/2026/travel-grants/",
+   "quote": "National Science Foundation (NSF) Grant: These grants aim to support US-based applicants only.",
+   "amount": "approximately $800-$1,000",
+   "deadline": "2026-06-19"
+  }
+ ],
+ "abbr": "SIGCOMM",
+ "name": "ACM SIGCOMM Conference",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:03+0900",
+ "seconds": 25
+}

@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA056",
+ "current_name": "Conference on Learning Theory",
+ "status": "renamed",
+ "official_url": "https://www.learningtheory.org/colt2027/index.html",
+ "event": {
+  "year": 2027,
+  "dates": "June 28 to July 2",
+  "place": "Tokyo, Japan"
+ },
+ "items": [],
+ "abbr": "COLT",
+ "name": "Annual Conference on Computational Learning Theory",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:57+0900",
+ "seconds": 23
+}

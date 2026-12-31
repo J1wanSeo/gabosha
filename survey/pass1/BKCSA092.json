@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA092",
+ "current_name": "European Conference on Computer Vision",
+ "status": "active",
+ "official_url": "https://eccv.ecva.net/Conferences/2026",
+ "event": {
+  "year": 2026,
+  "dates": "September 8 – 12th, 2026",
+  "place": "Malmö, Sweden"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel Support",
+   "edition": 2026,
+   "url": "https://eccv.ecva.net/Conferences/2026/DEI",
+   "quote": "ECCV 2026 is committed to supporting students from communities that do not traditionally attend ECCV through registration and travel support.",
+   "amount": null,
+   "deadline": "2026-06-21"
+  },
+  {
+   "type": "registration",
+   "title": "Travel Support",
+   "edition": 2026,
+   "url": "https://eccv.ecva.net/Conferences/2026/DEI",
+   "quote": "ECCV 2026 is committed to supporting students from communities that do not traditionally attend ECCV through registration and travel support.",
+   "amount": null,
+   "deadline": "2026-06-21"
+  }
+ ],
+ "abbr": "ECCV",
+ "name": "European Conference on Computer Vision",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:01+0900",
+ "seconds": 21
+}

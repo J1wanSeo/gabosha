@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA091",
+ "current_name": "European Conference on Computer Systems (EuroSys)",
+ "status": "active",
+ "official_url": "https://2027.eurosys.org/",
+ "event": {
+  "year": 2027,
+  "dates": "April 19—22, 2027",
+  "place": "Rabat, Morocco"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student travel and registration grants",
+   "edition": 2027,
+   "url": "https://2027.eurosys.org/diversity.html",
+   "quote": "We will offer grants to students to help them attend the conference.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "registration",
+   "title": "Student travel and registration grants",
+   "edition": 2027,
+   "url": "https://2027.eurosys.org/diversity.html",
+   "quote": "We will offer grants to students to help them attend the conference.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "EuroSys",
+ "name": "European Conference on Computer Systems",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:58+0900",
+ "seconds": 17
+}

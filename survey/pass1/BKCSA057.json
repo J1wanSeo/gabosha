@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA057",
+ "current_name": "Conference on Uncertainty in Artificial Intelligence",
+ "status": "active",
+ "official_url": "https://www.auai.org/uai2027/",
+ "event": {
+  "year": 2027,
+  "dates": "16 – 20 August, 2027",
+  "place": "Toronto, Canada"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Scholarships",
+   "edition": 2026,
+   "url": "https://auai.org/uai2026/scholarships",
+   "quote": "Those who are in financial need are encouraged to apply for a scholarship that grants free online or in-person registration.",
+   "amount": "free online or in-person registration",
+   "deadline": "2026-07-05"
+  }
+ ],
+ "abbr": "UAI",
+ "name": "Conference on Uncertainty in Artificial Intelligence",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:52+0900",
+ "seconds": 14
+}

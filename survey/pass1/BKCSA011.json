@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA011",
+ "current_name": "ACM Symposium on Theory of Computing",
+ "status": "active",
+ "official_url": "https://acm-stoc.org/stoc2027/",
+ "event": {
+  "year": 2027,
+  "dates": "June 6-11, 2027",
+  "place": "Atlanta, Georgia, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://acm-stoc.org/stoc2026/travel-support.html",
+   "quote": "ACM SIGACT is pleased to provide funds to support student attendance at STOC 2026.",
+   "amount": null,
+   "deadline": "2026-05-13"
+  }
+ ],
+ "abbr": "STOC",
+ "name": "ACM Symposium on Theory of Computing",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:32:58+0900",
+ "seconds": 19
+}

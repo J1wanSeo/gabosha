@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA180",
+ "current_name": "Euro-Par (International European Conference on Parallel and Distributed Computing)",
+ "status": "active",
+ "official_url": "https://2027.euro-par.org/",
+ "event": {
+  "year": 2027,
+  "dates": "23 - 27 August 2027",
+  "place": "Groningen, The Netherlands"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Registration Studentship",
+   "edition": 2026,
+   "url": "https://2026.euro-par.org/calls/phd-symposium",
+   "quote": "We are pleased to offer a limited number of student scholarships covering registration fees for Euro-Par 2026.",
+   "amount": "registration fees for Euro-Par 2026",
+   "deadline": null
+  }
+ ],
+ "abbr": "Europar",
+ "name": "International European Conference on Parallel and Distributed Computing",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:31+0900",
+ "seconds": 22
+}

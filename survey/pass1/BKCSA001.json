@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA001",
+ "current_name": "AAAI Conference on Artificial Intelligence",
+ "status": "active",
+ "official_url": "https://aaai.org/conference/aaai/aaai-27/",
+ "event": {
+  "year": 2027,
+  "dates": "February 16 – February 23, 2027",
+  "place": "Montréal, Canada"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Scholar Volunteer Program",
+   "edition": 2027,
+   "url": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+   "quote": "The Student Scholar Volunteer Program provides partial travel support for students who are:",
+   "amount": "partial travel support",
+   "deadline": "2026-12-04"
+  },
+  {
+   "type": "volunteer",
+   "title": "Volunteer Program",
+   "edition": 2027,
+   "url": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+   "quote": "A limited number of complimentary technical program registrations will be available for students who volunteer during the conference.",
+   "amount": "complimentary technical program registration",
+   "deadline": "2026-12-04"
+  },
+  {
+   "type": "travel",
+   "title": "Undergraduate Consortium",
+   "edition": 2027,
+   "url": "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
+   "quote": "All students accepted to the  2027 AAAI-UC program will receive travel funding.",
+   "amount": null,
+   "deadline": "2026-10-05"
+  },
+  {
+   "type": "workshop",
+   "title": "Thirty-Second AAAI/SIGAI Doctoral Consortium",
+   "edition": 2027,
+   "url": "https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/",
+   "quote": "Student participants in the Doctoral Consortium will receive complimentary conference registration and should request travel funding to support their participation.",
+   "amount": null,
+   "deadline": "2026-10-13"
+  }
+ ],
+ "abbr": "AAAI",
+ "name": "AAAI Conference on Artificial Intelligence",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:05+0900",
+ "seconds": 27
+}

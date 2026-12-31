@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA129",
+ "current_name": "ACM International Conference on Multimedia Retrieval",
+ "status": "active",
+ "official_url": "https://www.icmr2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 7-10, 2027",
+  "place": "Singapore"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Awards",
+   "edition": 2026,
+   "url": "https://www.icmr2026.org/attend.html",
+   "quote": "Students who are not undertaking a PhD course of study, or students without papers accepted for publication at ACM ICMR 2026 and related workshops, but involved in research closely related to the topics of ACM ICMR and related workshops, can apply and also be considered.",
+   "amount": null,
+   "deadline": "2026-04-22"
+  }
+ ],
+ "abbr": "ICMR",
+ "name": "ACM International Conference on Multimedia Retrieval (Former ACM International Conference on Image and Video Retrieval)",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:19+0900",
+ "seconds": 17
+}

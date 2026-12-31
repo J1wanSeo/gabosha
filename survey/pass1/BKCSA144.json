@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA144",
+ "current_name": "Financial Cryptography and Data Security",
+ "status": "active",
+ "official_url": "https://fc27.ifca.ai/",
+ "event": {
+  "year": 2027,
+  "dates": "8–12 February 2027",
+  "place": "Barbados"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Grants",
+   "edition": 2026,
+   "url": "https://fc26.ifca.ai/stipends.html",
+   "quote": "Preference will be given to students who will be presenting at the conference or associated workshops, but all student participants are encouraged to apply.",
+   "amount": null,
+   "deadline": "2026-01-31"
+  }
+ ],
+ "abbr": "FC",
+ "name": "Financial Cryptography and Data Security",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:42:51+0900",
+ "seconds": 12
+}

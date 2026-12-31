@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA116",
+ "current_name": "IEEE/ACM International Conference on Codesign of Embedded Systems (CODES)",
+ "status": "renamed",
+ "official_url": "https://esweek.org/codes-isss/",
+ "event": {
+  "year": 2027,
+  "dates": "October 10th to October 15th, 2027",
+  "place": "Long Beach, CA, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://esweek.org/student-travel-grants/",
+   "quote": "Students with successful applications will be reimbursed for their expenses (or part of them) after the conference.",
+   "amount": null,
+   "deadline": "2026-08-05"
+  }
+ ],
+ "abbr": "CODES",
+ "name": "International Conference on Hardware/Software Codesign and System Synthesis",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:31+0900",
+ "seconds": 19
+}

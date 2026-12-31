@@ -1,0 +1,37 @@
+{
+ "batch": 45,
+ "tokens": 5184,
+ "results": [
+  {
+   "id": "COMMON-USENIX-1",
+   "can_apply": "yes",
+   "can_apply_quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "korea_blocked": "no",
+   "korea_blocked_quote": null,
+   "author_first": "no",
+   "author_first_quote": null,
+   "non_author_first": "no",
+   "non_author_first_quote": null,
+   "undergrad": "not_stated",
+   "undergrad_quote": null,
+   "major": "none_seen",
+   "major_quote": null,
+   "helps_attend": "yes",
+   "helps_attend_quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "opens": null,
+   "opens_quote": null,
+   "result": null,
+   "result_quote": null,
+   "can_apply_quote_ok": true,
+   "korea_blocked_quote_ok": null,
+   "author_first_quote_ok": null,
+   "non_author_first_quote_ok": null,
+   "undergrad_quote_ok": null,
+   "major_quote_ok": null,
+   "helps_attend_quote_ok": true,
+   "opens_quote_ok": null,
+   "result_quote_ok": null
+  }
+ ],
+ "missing": []
+}

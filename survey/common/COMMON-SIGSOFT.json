@@ -1,0 +1,40 @@
+{
+ "code": "COMMON-SIGSOFT",
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGSOFT Travel Support and Childcare Assistance at Conferences - CAPS",
+   "edition": null,
+   "covers": "ACM SIGSOFT 주관 학회·행사",
+   "url": "https://www2.sigsoft.org/resources/resources/",
+   "quote": "SIGSOFT’s CAPS program offers financial assistance to support travel and participation at conferences by SIGSOFT student members, professional members, and non-member undergraduate students.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Student volunteer opportunities at SIGSOFT events",
+   "edition": null,
+   "covers": "SIGSOFT 행사별",
+   "url": "https://www.sigsoft.org/student.html",
+   "quote": "Opportunities to be a student volunteer at an event in return for financial support to attend the event. Contact the general chair of the specific event for more information",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "ACM SIGSOFT - SIGBED Frank Anger Award",
+   "edition": null,
+   "covers": "SIGBED 대표 학회",
+   "url": "https://www2.sigsoft.org/awards/anger/",
+   "quote": "The award provides a student member of SIGSOFT a stipend of up to $2000 to cover travel expenses to attend a flagship conference of SIGBED.",
+   "amount": "up to $2000",
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGSOFT",
+ "name": "ACM SIGSOFT CAPS 여비 지원과 SIGSOFT의 다른 학생 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:16+0900",
+ "seconds": 19
+}

@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA109",
+ "current_name": "International Conference on Autonomous Agents and Multiagent Systems",
+ "status": "active",
+ "official_url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+ "event": {
+  "year": 2027,
+  "dates": "3 - 7 May 2027",
+  "place": "Hanoi, Vietnam"
+ },
+ "items": [
+  {
+   "type": "workshop",
+   "title": "Doctoral Consortium",
+   "edition": 2027,
+   "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-victor-doctoral-consortium/",
+   "quote": "Participation in the DC itself is free (for accepted participants such as yourself); just add the DC add-on during the main conference registration process.",
+   "amount": "free",
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "Student Attendance Support",
+   "edition": 2026,
+   "url": "https://cyprusconferences.org/aamas2026/call-for-scholarships/",
+   "quote": "If funding permits, we also aim to support students who do not have a paper accepted.",
+   "amount": "partially cover travel and registration expenses",
+   "deadline": "2026-02-25"
+  }
+ ],
+ "abbr": "AAMAS",
+ "name": "International Conference on Autonomous Agents and Multi-agent Systems",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:04+0900",
+ "seconds": 20
+}

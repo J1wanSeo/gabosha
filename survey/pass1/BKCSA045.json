@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA045",
+ "current_name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp/ISWC)",
+ "status": "active",
+ "official_url": "https://www.ubicomp.org/ubicomp-iswc-2027/",
+ "event": {
+  "year": 2027,
+  "dates": "October 3–7, 2027",
+  "place": "Seoul, Republic of Korea"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "UbiComp/ISWC 2026 Travel Grants",
+   "edition": 2026,
+   "url": "https://ubicomp.org/ubicomp-iswc-2026/travel-grants/",
+   "quote": "Under this support, eligible recipients may receive a travel grant of USD 500 per person.",
+   "amount": "USD 500 per person",
+   "deadline": "2026-09-20"
+  },
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers (SVs) 2026",
+   "edition": 2026,
+   "url": "https://www.ubicomp.org/ubicomp-iswc-2026/student-volunteers-2026/",
+   "quote": "Free conference registration",
+   "amount": null,
+   "deadline": "2026-07-22"
+  },
+  {
+   "type": "travel",
+   "title": "N2Women Young Researcher Fellowship",
+   "edition": 2026,
+   "url": "https://www.ubicomp.org/ubicomp-iswc-2026/n2women/",
+   "quote": "These awards will partially cover a young researcher’s travel cost (up to $1000) to a meeting where an N2Women event will be held.",
+   "amount": "up to $1000",
+   "deadline": "2026-09-22"
+  }
+ ],
+ "abbr": "UbiComp",
+ "name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:25+0900",
+ "seconds": 26
+}

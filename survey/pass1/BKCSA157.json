@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA157",
+ "current_name": "IEEE International Conference on Robotics and Automation (ICRA)",
+ "status": "active",
+ "official_url": "https://2027.ieee-icra.org/",
+ "event": {
+  "year": 2027,
+  "dates": "May 24–28, 2027",
+  "place": "Seoul, South Korea"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "RAS Member Support Program Travel Grant",
+   "edition": 2027,
+   "url": "https://2027.ieee-icra.org/attend/travel-support/",
+   "quote": "The RAS Travel Grants, as part of the RAS Member Support Program, provides additional support to selected RAS member authors of accepted papers to make travel to the conference more affordable.",
+   "amount": "typically valued at US$1500",
+   "deadline": null
+  }
+ ],
+ "abbr": "ICRA",
+ "name": "IEEE International Conference on Robotics and Automation",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:01+0900",
+ "seconds": 19
+}

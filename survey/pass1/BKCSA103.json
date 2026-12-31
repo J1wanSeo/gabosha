@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA103",
+ "current_name": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+ "status": "active",
+ "official_url": "https://2027.rtas.org/",
+ "event": {
+  "year": 2027,
+  "dates": "May 17-20, 2027",
+  "place": "Boulder, Colorado, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "NSF Student Travel Award for CPS-IoT Week 2026",
+   "edition": 2026,
+   "url": "https://2026.rtas.org/travel-grant/",
+   "quote": "Selected students will receive funding to support their travel to CPS-IoT Week.",
+   "amount": null,
+   "deadline": "2026-05-02"
+  }
+ ],
+ "abbr": "RTAS",
+ "name": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:42+0900",
+ "seconds": 17
+}

@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA105",
+ "current_name": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+ "status": "active",
+ "official_url": "https://ieeevr.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "February 27 – March 3, 2027",
+  "place": "Melbourne, Australia"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2027,
+   "url": "https://ieeevr.org/2027/contribute/student-volunteers/",
+   "quote": "Student Volunteers will receive complementary conference registration, along with the experience of working closely with the organising committee and meeting the wider VR community.",
+   "amount": null,
+   "deadline": "2027-01-09"
+  },
+  {
+   "type": "registration",
+   "title": "Diversity, Equity, Inclusion, and Accessibility Grants",
+   "edition": 2026,
+   "url": "https://ieeevr.org/2026/attend/DEIA-grants/",
+   "quote": "DEIA grants will cover some of the costs towards the registration for attending the 2026 IEEE VR conference.",
+   "amount": null,
+   "deadline": "2026-02-25"
+  }
+ ],
+ "abbr": "VR",
+ "name": "IEEE Virtual Reality Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:50+0900",
+ "seconds": 25
+}

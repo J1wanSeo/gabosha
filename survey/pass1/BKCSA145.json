@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA145",
+ "current_name": "Genetic and Evolutionary Computation Conference",
+ "status": "active",
+ "official_url": "https://gecco-2027.sigevo.org/HomePage",
+ "event": {
+  "year": 2027,
+  "dates": "July 12 - 16, 2027",
+  "place": "Kraków, Poland"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Student Grants",
+   "edition": 2026,
+   "url": "https://gecco-2026.sigevo.org/For%2BStudents",
+   "quote": "Registration fee for the conference in full.",
+   "amount": "Registration fee for the conference in full.",
+   "deadline": "2026-04-29"
+  },
+  {
+   "type": "travel",
+   "title": "ACM-W Scholarships for Attendance at Research Conferences",
+   "edition": 2026,
+   "url": "https://gecco-2026.sigevo.org/For%2BStudents",
+   "quote": "ACM-W scholarships are divided between scholarships of up to $600 for intra-continental conference travel, and scholarships of up to $1200 for intercontinental conference travel.",
+   "amount": "up to $600 for intra-continental conference travel; up to $1200 for intercontinental conference travel",
+   "deadline": "2026-04-15"
+  }
+ ],
+ "abbr": "GECCO",
+ "name": "Genetic and Evolutionary Computation Conference",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:09+0900",
+ "seconds": 18
+}

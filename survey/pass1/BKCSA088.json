@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA088",
+ "current_name": "Design, Automation and Test in Europe Conference",
+ "status": "active",
+ "official_url": "https://www.date-conference.com/",
+ "event": {
+  "year": 2027,
+  "dates": "22 - 24 March 2027",
+  "place": "Dresden, Germany"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "DATE 2027 Young People Programme - Application for Student Participation",
+   "edition": 2027,
+   "url": "https://www.date-conference.com/ypp/student-registration-sponsorship",
+   "quote": "By submitting your application to the Young People Programme (YPP), you may receive a free DATE 20 27 full-conference registration and/or a travel grant to reimburse part of your expenses.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "DATE 2027 Young People Programme - Application for Student Participation",
+   "edition": 2027,
+   "url": "https://www.date-conference.com/ypp/student-registration-sponsorship",
+   "quote": "By submitting your application to the Young People Programme (YPP), you may receive a free DATE 20 27 full-conference registration and/or a travel grant to reimburse part of your expenses.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "registration",
+   "title": "DATE 2027 Young People Programme - Student Team Registration",
+   "edition": 2027,
+   "url": "https://www.date-conference.com/ypp/student-team-registration",
+   "quote": "Each selected team gets a limited number of registrations (typically, 2 full registrations for the whole conference, or 5 one-day registrations).",
+   "amount": "typically, 2 full registrations for the whole conference, or 5 one-day registrations",
+   "deadline": null
+  }
+ ],
+ "abbr": "DATE",
+ "name": "Design Automation and Test in Europe Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:19+0900",
+ "seconds": 15
+}

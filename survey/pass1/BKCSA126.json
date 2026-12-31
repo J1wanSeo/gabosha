@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA126",
+ "current_name": "Robotics: Science and Systems",
+ "status": "active",
+ "official_url": "https://roboticsconference.org/",
+ "event": {
+  "year": 2027,
+  "dates": "July 6–11, 2027",
+  "place": "Athens, Greece"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Pathways@RSS 2026 Fellowship Program",
+   "edition": 2026,
+   "url": "https://roboticsconference.org/2026/program/pathways/",
+   "quote": "The Pathways@RSS 2026 program will award fellowships to selected High school, BSc and MSc students to attend RSS, and offer a dedicated program and mentorship, to help support their journey towards a career in robotics.",
+   "amount": null,
+   "deadline": "2026-05-15"
+  }
+ ],
+ "abbr": "RSS",
+ "name": "Robotics: Science and Systems Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:40:36+0900",
+ "seconds": 34
+}

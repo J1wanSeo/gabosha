@@ -1,0 +1,19 @@
+{
+ "code": "BKCSA017",
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2025,
+   "url": "https://www.comsoc.org/publications/magazines/ieee-communications-magazine/presidents-page/presidents-page-february-2025",
+   "quote": "For example, in 2024, WICE offered a student travel grant for MeditCom and, in 2025, it will offer a student travel grant for Infocom.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "INFOCOM",
+ "name": "IEEE Conference on Computer Communications",
+ "bk_if": 4,
+ "asked_at": "2026-12-28T14:45:09+0900",
+ "seconds": 28
+}

@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA005",
+ "current_name": "ACM Multimedia",
+ "status": "active",
+ "official_url": "https://2027.acmmm.org/",
+ "event": {
+  "year": 2027,
+  "dates": "8–12 November 2027",
+  "place": "Hong Kong SAR, China"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ACM SIGMM Student Travel Grants",
+   "edition": 2026,
+   "url": "https://2026.acmmm.org/site/student-travel-awards.html",
+   "quote": "Students who are not undertaking a PhD course of study, or students without papers accepted for publication at ACM MM 2026 and related workshops, but involved in research closely related to the topics of ACM MM and related workshops, can apply and also be considered.",
+   "amount": null,
+   "deadline": "2026-07-27"
+  },
+  {
+   "type": "travel",
+   "title": "ACM-W Scholarships",
+   "edition": 2026,
+   "url": "https://2026.acmmm.org/site/student-travel-awards.html",
+   "quote": "This fund is for female students of all levels, and is also available for students who don't have a paper at the conference.",
+   "amount": "$600 for in-continent travel and $1200 for travel between continents",
+   "deadline": "2026-08-15"
+  }
+ ],
+ "abbr": "MM",
+ "name": "ACM Multimedia Conference",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:03+0900",
+ "seconds": 25
+}

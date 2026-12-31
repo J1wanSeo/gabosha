@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA031",
+ "current_name": "International Conference on Very Large Data Bases (VLDB)",
+ "status": "active",
+ "official_url": "https://www.vldb.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "Aug 23rd - Aug 27th, 2027",
+  "place": "Athens, Greece"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "VLDB 2026: Travel Support",
+   "edition": 2026,
+   "url": "https://www.vldb.org/2026/travel-support.html",
+   "quote": "Applicants must explicitly state that they do not have any other funding to attend. Preference will be given to applicants who demonstrate keen interest in database research and are from regions that are under-represented in the database community; presenting a paper accepted at the main conference or the affiliated workshops is welcome but not mandatory.",
+   "amount": "up to US$1,750",
+   "deadline": "2026-06-20"
+  }
+ ],
+ "abbr": "VLDB/PVLDB",
+ "name": "International Conference on Very Large Databases",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:27+0900",
+ "seconds": 18
+}

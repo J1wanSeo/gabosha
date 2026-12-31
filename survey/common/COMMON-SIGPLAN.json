@@ -1,0 +1,30 @@
+{
+ "code": "COMMON-SIGPLAN",
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteer Program",
+   "edition": null,
+   "covers": "SIGPLAN 주관 학회별 학생 자원봉사 프로그램",
+   "url": "https://sigplan.org/Resources/Student/",
+   "quote": "Opportunities to be a student volunteer at a conference in return for financial support to attend the conference contact the general chair of the specific conference for more information.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "SIGPLAN Professional Activities Committee (PAC) Student Members support",
+   "edition": null,
+   "covers": "SIGPLAN 후원 학회",
+   "url": "https://www.sigplan.org/PAC/",
+   "quote": "Travel expenses (including airfare, shared accommodation, taxi/cab/shuttle, meals (only if not provided by the event), registration, mileage, and parking) at a SIGPLAN sponsored conference where the applicant is to present a paper, is co-author of a paper on the program, or is participating in a student poster session. PAC expects institutions to share costs in the funding of students.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGPLAN",
+ "name": "ACM SIGPLAN Professional Activities Committee(PAC)의 학생 여비 지원과 SIGPLAN의 다른 학생 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:11+0900",
+ "seconds": 14
+}

@@ -1,0 +1,30 @@
+{
+ "code": "COMMON-SIGMOD",
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGMOD Student Travel Grants",
+   "edition": null,
+   "covers": "SIGMOD/PODS",
+   "url": "https://www.sigmod.org/join/",
+   "quote": "Student members are eligible for SIGMOD awards, such as the Jim Gray Doctoral Dissertation Award, and for student travel grants to attend the SIGMOD/PODS conference.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "SIGIR Student Travel Grants",
+   "edition": null,
+   "covers": "SIGIR, CIKM, CHIIR, ICTIR, JCDL, WSDM",
+   "url": "https://sigir.org/general-information/travel-grants/",
+   "quote": "The SIGIR Student Travel Grant Program provides funding for students to help cover the cost of registration, travel, and lodging to the following SIGIR-sponsored conferences: SIGIR, CIKM, CHIIR, ICTIR, JCDL and WSDM.",
+   "amount": "$1,000 or $2,000 USD",
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGMOD",
+ "name": "ACM SIGMOD, SIGIR, SIGKDD, VLDB Endowment의 학생 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:16+0900",
+ "seconds": 19
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA021",
+ "current_name": "IEEE Symposium on Security and Privacy",
+ "status": "active",
+ "official_url": "https://sp2027.ieee-security.org/",
+ "event": {
+  "year": 2027,
+  "dates": "May 17-20, 2027",
+  "place": "Montreal, Canada"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2027,
+   "url": "https://sp2027.ieee-security.org/travel_grants.html",
+   "quote": "Student travel grants are available to partially support full-time students participating in the 48th IEEE Symposium on Security and Privacy (S&P).",
+   "amount": "up to $1,500 for students attending the main conference; up to $1000 for workshops",
+   "deadline": null
+  }
+ ],
+ "abbr": "S&P",
+ "name": "IEEE Symposium on Security and Privacy",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:56+0900",
+ "seconds": 20
+}

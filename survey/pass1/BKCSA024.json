@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA024",
+ "current_name": "SIGGRAPH",
+ "status": "active",
+ "official_url": "https://s2027.siggraph.org/",
+ "event": {
+  "year": 2027,
+  "dates": "8–12 August 2027",
+  "place": "Anaheim, United States"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2027,
+   "url": "https://s2027.siggraph.org/program/student-volunteers/",
+   "quote": "Student Volunteers commit to volunteering about 25 hours to provide operational support for SIGGRAPH 2027 in pre-conference shifts and/or shifts during the conference. In exchange for their service, professionalism, and enthusiasm, Student Volunteers receive a full conference registration pass for the conference, networking opportunities, and a number of exclusive Student Volunteer-only benefits.",
+   "amount": null,
+   "deadline": "2027-02-09"
+  },
+  {
+   "type": "travel",
+   "title": "Student Volunteer travel assistance",
+   "edition": 2027,
+   "url": "https://s2027.siggraph.org/program/student-volunteers/",
+   "quote": "Student Volunteers and Team Leaders can opt to apply for travel assistance on their application form (it is not a separate application).",
+   "amount": null,
+   "deadline": "2027-02-09"
+  }
+ ],
+ "abbr": "SIGGRAPH",
+ "name": "International Conference on Computer Graphics and Interactive Techniques",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:12+0900",
+ "seconds": 19
+}

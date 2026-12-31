@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA085",
+ "current_name": "The Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
+ "status": "renamed",
+ "official_url": "https://2027.naacl.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 1 - 5, 2027",
+  "place": "San Francisco, California, United States"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteer Program",
+   "edition": 2027,
+   "url": "https://2027.naacl.org/calls/volunteers/",
+   "quote": "In exchange for a minimum of 10 hours of service, students receive free registration for the main conference (including the current year’s ACL membership fee and the paper registration fee, if applicable), workshops and tutorials, and social events.",
+   "amount": "free registration for the main conference (including the current year’s ACL membership fee and the paper registration fee, if applicable), workshops and tutorials, and social events",
+   "deadline": "2027-02-17"
+  },
+  {
+   "type": "travel",
+   "title": "Travel Grants & Student Support",
+   "edition": 2027,
+   "url": "https://2027.naacl.org/calls/srw/",
+   "quote": "Travel grants and volunteer opportunities to offset conference registration, travel, and accommodation expenses will be coordinated with the main conference student volunteer program.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "NAACL/HLT",
+ "name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:35+0900",
+ "seconds": 31
+}

@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA003",
+ "current_name": "ACM Conference on Human Factors in Computing Systems",
+ "status": "active",
+ "official_url": "https://chi2027.acm.org/",
+ "event": {
+  "year": 2027,
+  "dates": "10–14 May 2027",
+  "place": "Pittsburgh, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Gary Marsden Travel Awards",
+   "edition": 2027,
+   "url": "https://sigchi.org/resources/gary-marsden-travel-awards/",
+   "quote": "The Gary Marsden Travel Awards support undergraduate and graduate students, early-career researchers (such as those who are ≤ 5 years post-graduation), and those experiencing financial hardship or lacking institutional support, in attending ACM SIGCHI conferences.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Call for SVs",
+   "edition": 2027,
+   "url": "https://chi2027.acm.org/2026/11/07/call-for-svs/",
+   "quote": "Waive your registration fee (conference only)",
+   "amount": "registration fee (conference only)",
+   "deadline": "2027-02-01"
+  }
+ ],
+ "abbr": "CHI",
+ "name": "ACM Conference on Human Factors in Computing Systems",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:05+0900",
+ "seconds": 27
+}

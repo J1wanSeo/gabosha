@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA131",
+ "current_name": "ACM/SIGAPP Symposium on Applied Computing",
+ "status": "active",
+ "official_url": "https://www.sigapp.org/sac/sac2027/",
+ "event": {
+  "year": 2027,
+  "dates": "April 5-9, 2027",
+  "place": "Gwangju, South Korea"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGAPP Student Travel Award Program (STAP)",
+   "edition": 2027,
+   "url": "https://www.sigapp.org/sac/sac2027/src_program.php",
+   "quote": "Invited authors are eligible to apply for the SIGAPP's Student Travel Award Program (STAP) for funding to cover travel expenses such as Conference registration; Transportation expenses (air, rail, bus, taxi, car service, car rental, parking); Meals; Hotel rooms; Tips; Supplies for poster development; and Poster shipment, etc.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "SAC",
+ "name": "ACM SIGAPP Symposium on Applied Computing",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:26+0900",
+ "seconds": 24
+}

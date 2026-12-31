@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA059",
+ "current_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+ "status": "active",
+ "official_url": "https://emnlp.org/",
+ "event": {
+  "year": 2027,
+  "dates": "early November 2027. Exact dates to be announced.",
+  "place": "Cancun, Mexico"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Call For EMNLP 2026 Volunteers",
+   "edition": 2026,
+   "url": "https://2026.emnlp.org/calls/volunteers/",
+   "quote": "In exchange for a minimum of 10 hours of service, students receive free registration to the main conference (including the ACL membership fee of the current year and paper registration fee if applicable), workshops and tutorials, and social events.",
+   "amount": null,
+   "deadline": "2026-09-01"
+  },
+  {
+   "type": "travel",
+   "title": "Travel and Accommodation Subsidies",
+   "edition": 2026,
+   "url": "https://2026.emnlp.org/calls/subsidies/",
+   "quote": "We are also providing travel and accommodation subsidies.",
+   "amount": null,
+   "deadline": "2026-09-07"
+  },
+  {
+   "type": "registration",
+   "title": "Registration and Membership subsidies",
+   "edition": 2026,
+   "url": "https://2026.emnlp.org/calls/subsidies/",
+   "quote": "This is for getting a waiver for EMNLP registration.",
+   "amount": null,
+   "deadline": "2026-09-07"
+  }
+ ],
+ "abbr": "EMNLP",
+ "name": "Empirical Methods in Natural Language Processing",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:00+0900",
+ "seconds": 20
+}

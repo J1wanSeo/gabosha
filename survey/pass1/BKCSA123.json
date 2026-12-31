@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA123",
+ "current_name": "International Symposium on Research in Attacks, Intrusions and Defenses",
+ "status": "renamed",
+ "official_url": "https://raid2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": null,
+  "place": "Chicago, Illinois, USA"
+ },
+ "items": [],
+ "abbr": "RAID",
+ "name": "International Symposium on Recent Advances in Intrusion Detection",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:53+0900",
+ "seconds": 16
+}

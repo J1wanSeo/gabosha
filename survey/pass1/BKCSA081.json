@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA081",
+ "current_name": "ACM Symposium on User Interface Software and Technology",
+ "status": "active",
+ "official_url": "https://uist.acm.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "Workshops + Doctoral Symposium: October 26, 2027; Main conference: October 27-29, 2027",
+  "place": "Vienna, Austria"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "UIST 2026 Travel Scholarship",
+   "edition": 2026,
+   "url": "https://uist.acm.org/2026/attending/",
+   "quote": "The scholarship covers up to $1,000.",
+   "amount": "up to $1,000",
+   "deadline": "2026-09-15"
+  },
+  {
+   "type": "travel",
+   "title": "Gary Marsden Travel Award",
+   "edition": 2026,
+   "url": "https://uist.acm.org/2026/attending/",
+   "quote": "In recognition of Dr. Gary Marsden’s contributions and inspiration, SIGCHI established the Gary Marsden Travel Awards (GMTA) to support its members in attending ACM SIGCHI conferences.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "UIST Student Volunteer (SV) program",
+   "edition": 2026,
+   "url": "https://uist.acm.org/2026/cfp/",
+   "quote": "Free conference registration (if you have already paid for registration, you will be refunded)",
+   "amount": "Free conference registration",
+   "deadline": "2026-08-01"
+  }
+ ],
+ "abbr": "UIST",
+ "name": "ACM Symposium on User Interface Software and Technology",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:14+0900",
+ "seconds": 20
+}

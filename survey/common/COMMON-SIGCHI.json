@@ -1,0 +1,20 @@
+{
+ "code": "COMMON-SIGCHI",
+ "items": [
+  {
+   "type": "travel",
+   "title": "Gary Marsden Travel Awards",
+   "edition": null,
+   "covers": "ACM SIGCHI 학회",
+   "url": "https://sigchi.org/resources/gary-marsden-travel-awards/",
+   "quote": "The Gary Marsden Travel Awards support undergraduate and graduate students, early-career researchers (such as those who are ≤ 5 years post-graduation), and those experiencing financial hardship or lacking institutional support, in attending ACM SIGCHI conferences.",
+   "amount": null,
+   "deadline": "2027-01-09"
+  }
+ ],
+ "abbr": "SIGCHI",
+ "name": "ACM SIGCHI의 Gary Marsden Travel Awards와 학생 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:10+0900",
+ "seconds": 12
+}

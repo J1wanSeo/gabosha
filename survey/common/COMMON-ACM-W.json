@@ -1,0 +1,20 @@
+{
+ "code": "COMMON-ACM-W",
+ "items": [
+  {
+   "type": "travel",
+   "title": "Computer Science Research Conference Scholarships",
+   "edition": 2027,
+   "covers": "ACM 비주관 학회를 포함한 컴퓨터과학 연구 학회. Grace Hopper Celebration과 Tapia Celebration 제외",
+   "url": "https://women.acm.org/scholarships/",
+   "quote": "The student does not have to present a paper at the conference she attends to be eligible for the scholarship.",
+   "amount": "up to $600 for intra-continental conference travel; up to $1200 for intercontinental conference travel",
+   "deadline": "2027-02-15"
+  }
+ ],
+ "abbr": "ACM-W",
+ "name": "ACM-W의 학회 참가 장학금(women.acm.org)",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:14+0900",
+ "seconds": 17
+}

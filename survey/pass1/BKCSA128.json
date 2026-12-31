@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA128",
+ "current_name": "ACM Conference on Recommender Systems",
+ "status": "active",
+ "official_url": "https://recsys.acm.org/recsys27/",
+ "event": {
+  "year": 2027,
+  "dates": "August 23–27, 2027",
+  "place": "Honolulu, O‘ahu, Hawaii, USA"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "RecSys Registration Grant",
+   "edition": 2026,
+   "url": "https://recsys.acm.org/recsys26/inclusion/",
+   "quote": "Grants may cover a share registration fees (typically 50%; full registration waiver is possible in exceptional cases).",
+   "amount": "typically 50%; full registration waiver is possible in exceptional cases",
+   "deadline": "2026-08-10"
+  },
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers",
+   "edition": 2026,
+   "url": "https://recsys.acm.org/recsys26/recsys-student-volunteers/",
+   "quote": "In return for help at the conference, student volunteers receive a number of benefits, including free conference registration, access to social events, and the opportunity to interact and network with top RecSys contributors and organizers.",
+   "amount": "free conference registration",
+   "deadline": "2026-07-12"
+  },
+  {
+   "type": "travel",
+   "title": "ACM-W Computer Science Research Conference Scholarships",
+   "edition": 2026,
+   "url": "https://recsys.acm.org/recsys26/inclusion/",
+   "quote": "The student does not have to present a paper at the conference to be eligible for a scholarship.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "Gary Marsden Travel Awards (GMTA) for SIGCHI Conferences",
+   "edition": 2026,
+   "url": "https://recsys.acm.org/recsys26/inclusion/",
+   "quote": "GMTA supports undergraduate and graduate students, as well as early-career researchers (i.e., those who are ≤ 5 years post-graduation) in attending SIGCHI supported conferences, events, and (for early-career researchers) mentorship meetings.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "RecSys",
+ "name": "ACM Conference on Recommender Systems",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:28+0900",
+ "seconds": 26
+}

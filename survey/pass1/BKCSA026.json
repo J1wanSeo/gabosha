@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA026",
+ "current_name": "International Conference on Computer-Aided Verification",
+ "status": "active",
+ "official_url": "https://conferences.i-cav.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "July 19–23, 2027",
+  "place": "Amsterdam, The Netherlands"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://www.floc26.org/registration",
+   "quote": "For accepted student volunteers, the conference registration fee will be waived; however, travel and accommodation expenses are not covered.",
+   "amount": "conference registration fee will be waived",
+   "deadline": null
+  }
+ ],
+ "abbr": "CAV",
+ "name": "International Conference on Computer-Aided Verification",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:31+0900",
+ "seconds": 36
+}

@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA033",
+ "current_name": "International Joint Conference on Artificial Intelligence",
+ "status": "active",
+ "official_url": "https://2027.ijcai.org/",
+ "event": {
+  "year": 2027,
+  "dates": "August 7 to 13, 2027; August 15 to 17, 2027",
+  "place": "Kyoto, Japan; Hengqin, China"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "IJCAI Student Volunteer Program",
+   "edition": 2026,
+   "url": "https://2026.ijcai.org/call-for-volunteers/",
+   "quote": "Any full-time university student, at any level, may apply to participate, whether or not they are presenting a paper.",
+   "amount": "free student registration",
+   "deadline": "2026-06-04"
+  },
+  {
+   "type": "travel",
+   "title": "IJCAI-AIJ 2026 Travel Grants Program",
+   "edition": 2026,
+   "url": "https://2026.ijcai.org/call-for-grant-applications/",
+   "quote": "The IJCAI-AIJ 2026 Travel Grants Program is sponsored in full by the IJCAI Organization and its Artificial Intelligence Journal (AIJ) Division.",
+   "amount": null,
+   "deadline": "2026-06-04"
+  }
+ ],
+ "abbr": "IJCAI",
+ "name": "International Joint Conference on Artificial Intelligence",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:33+0900",
+ "seconds": 19
+}

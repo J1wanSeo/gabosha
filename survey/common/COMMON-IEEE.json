@@ -1,0 +1,50 @@
+{
+ "code": "COMMON-IEEE",
+ "items": [
+  {
+   "type": "travel",
+   "title": "IEEE WIE Travel Grant",
+   "edition": 2027,
+   "covers": "IEEE 주관 학회 및 WIE 행사",
+   "url": "https://wie.ieee.org/grants-scholarships/travel-grants/",
+   "quote": "The IEEE WIE Travel Grant program provides grants for IEEE WIE members to attend and present at IEEE-sponsored conferences or IEEE WIE-sponsored events.",
+   "amount": null,
+   "deadline": "2027-01-01"
+  },
+  {
+   "type": "travel",
+   "title": "Student Travel Grant (STG) Program",
+   "edition": null,
+   "covers": "주요 IEEE ComSoc 학회",
+   "url": "https://www.comsoc.org/conferences-events/information-organizers-authors-and-attendees",
+   "quote": "Under the Student Travel Grant (STG) Program, the IEEE Communications Society  provides a limited number of student travel grants to help Student members attend major IEEE ComSoc conferences.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "IEEE RAS Member Support Program",
+   "edition": null,
+   "covers": "RAS 후원 학회",
+   "url": "https://www.ieee-ras.org/membership/member-support-program/",
+   "quote": "The MSP provides funding to authors of accepted papers to support their attendance to the Society’s sponsored conferences.",
+   "amount": "up to a cap of $1500",
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "SPS Travel Grants",
+   "edition": null,
+   "covers": "ICASSP·ICIP",
+   "url": "https://signalprocessingsociety.org/index.php/events/sps-travel-grants",
+   "quote": "As a SPS student member, if you have a genuine need for travel support and satisfy the authorship requirement, you may apply.",
+   "amount": "up to $750 or $1500",
+   "deadline": null
+  }
+ ],
+ "abbr": "IEEE",
+ "name": "IEEE Computer Society, RAS, SPS, ComSoc, CIS, WIE의 학생 학회 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:38+0900",
+ "seconds": 23
+}

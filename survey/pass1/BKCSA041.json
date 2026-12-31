@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA041",
+ "current_name": "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems",
+ "status": "merged",
+ "official_url": "https://sensys.acm.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "May 17–20, 2027",
+  "place": "Boulder, CO, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants From ACM SIGs",
+   "edition": 2024,
+   "url": "https://sensys.acm.org/2024/registration/index.html",
+   "quote": "A limited number of student travel grants are available for students from any university worldwide to attend SenSys 2024.",
+   "amount": "up to $1,000",
+   "deadline": "2024-10-10"
+  }
+ ],
+ "abbr": "SenSys",
+ "name": "ACM Conference on Embedded Networked Sensor Systems",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:22+0900",
+ "seconds": 24
+}

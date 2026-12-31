@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA162",
+ "current_name": "IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)",
+ "status": "active",
+ "official_url": "https://ispass.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "May 9–11, 2027",
+  "place": "New York City, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2027,
+   "url": "https://ispass.org/2027/student-travel-grants/",
+   "quote": "Whether ISPASS 2027 will offer student travel grants, and in what amount, depends on sponsorship that is still being arranged.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "ISPASS",
+ "name": "IEEE International Symposium on Performance Analysis of Systems and Software",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:01+0900",
+ "seconds": 11
+}

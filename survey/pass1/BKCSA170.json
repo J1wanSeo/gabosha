@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA170",
+ "current_name": "International Conference on Foundations and Formal Methods for Software and Systems (iFS)",
+ "status": "merged",
+ "official_url": "https://www.etaps.org/2027/ifs/",
+ "event": {
+  "year": 2027,
+  "dates": "April 10–15, 2027",
+  "place": "Copenhagen, Denmark"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "ETAPS 2026 Student scholarship — registration fee waiver",
+   "edition": 2026,
+   "url": "https://www.etaps.org/2026/registration/",
+   "quote": "The first is a registration fee waiver, i.e., the scholarship means a free registration.",
+   "amount": "free registration",
+   "deadline": "2026-03-05"
+  },
+  {
+   "type": "travel",
+   "title": "ETAPS 2026 Student scholarship — travel grant",
+   "edition": 2026,
+   "url": "https://www.etaps.org/2026/registration/",
+   "quote": "Further, we also offer a number of travel grants for the amount of €750 to support travel and accommodation in Turin and participation to ETAPS.",
+   "amount": "€750",
+   "deadline": "2026-03-05"
+  }
+ ],
+ "abbr": "FASE",
+ "name": "International Conf. on Fundamental Approaches to Software Engineering",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:50+0900",
+ "seconds": 25
+}

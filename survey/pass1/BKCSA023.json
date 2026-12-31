@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA023",
+ "current_name": "IEEE/ACM International Symposium on Microarchitecture",
+ "status": "active",
+ "official_url": "https://www.microarch.org/micro59/",
+ "event": {
+  "year": 2026,
+  "dates": "October 31 – November 4, 2026",
+  "place": "Athens, Greece"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "MICRO 2026 Student Travel Grants",
+   "edition": 2026,
+   "url": "https://www.microarch.org/micro59/attend/travelgrants.php",
+   "quote": "Awards may support conference registration, airfare, lodging, and local ground transportation associated with attendance at MICRO 2026, held October 31 through November 4, 2026 in Athens, Greece.",
+   "amount": null,
+   "deadline": "2026-09-16"
+  }
+ ],
+ "abbr": "MICRO",
+ "name": "IEEE/ACM International Symposium on Microarchitecture",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:09+0900",
+ "seconds": 18
+}

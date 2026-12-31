@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA138",
+ "current_name": "Asian Conference on Computer Vision",
+ "status": "active",
+ "official_url": "https://accv2026.org/",
+ "event": {
+  "year": 2026,
+  "dates": "December 14–18, 2026",
+  "place": "Osaka, Japan"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ACCV 2026 Student Travel Grant",
+   "edition": 2026,
+   "url": "https://accv2026.org/student-travel-grant/",
+   "quote": "Selected applicants will each receive a 1,000 USD travel grant to support their attendance at ACCV 2026.",
+   "amount": "1,000 USD",
+   "deadline": "2026-09-26"
+  }
+ ],
+ "abbr": "ACCV",
+ "name": "Asian Conference on Computer Vision",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:42:54+0900",
+ "seconds": 16
+}

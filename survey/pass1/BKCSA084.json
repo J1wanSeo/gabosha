@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA084",
+ "current_name": "Annual Meeting of the Cognitive Science Society (CogSci)",
+ "status": "active",
+ "official_url": "https://cognitivesciencesociety.org/cogsci-2027/",
+ "event": {
+  "year": 2027,
+  "dates": "July 28 – 31, 2027",
+  "place": "Bilbao, Spain"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Financial Hardship Registration Fee Waiver",
+   "edition": 2026,
+   "url": "https://cognitivesciencesociety.org/registration/",
+   "quote": "Please complete the Financial Hardship Registration Fee Waiver Application before registering for the conference.",
+   "amount": null,
+   "deadline": "2026-05-11"
+  },
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://cognitivesciencesociety.org/conference-awards/",
+   "quote": "Up to $50,000 (USD) will be awarded to undergraduate and graduate students for travel support to attend the Conference (approx. 45 awards ranging in value from $750 to $1,500USD depending on travel distance).",
+   "amount": "approx. 45 awards ranging in value from $750 to $1,500USD depending on travel distance",
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "Sayan Gul Award",
+   "edition": 2026,
+   "url": "https://cognitivesciencesociety.org/conference-awards/",
+   "quote": "The Sayan Gul Award includes a cash award of $750 (USD) and a complimentary conference registration.",
+   "amount": "$750 (USD) and a complimentary conference registration",
+   "deadline": null
+  }
+ ],
+ "abbr": "CogSci",
+ "name": "Annual Meeting of the Cognitive Science Society",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:21+0900",
+ "seconds": 21
+}

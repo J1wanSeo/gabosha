@@ -1,0 +1,1106 @@
+[
+ {
+  "code": "BKCSA001",
+  "abbr": "AAAI",
+  "name": "AAAI Conference on Artificial Intelligence",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA002",
+  "abbr": "CCS",
+  "name": "ACM Conference on Computer and Communications Security",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA003",
+  "abbr": "CHI",
+  "name": "ACM Conference on Human Factors in Computing Systems",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA004",
+  "abbr": "MobiCom",
+  "name": "ACM International Conference on Mobile Computing and Networking",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA005",
+  "abbr": "MM",
+  "name": "ACM Multimedia Conference",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA006",
+  "abbr": "SIGCOMM",
+  "name": "ACM SIGCOMM Conference",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA007",
+  "abbr": "SIGIR",
+  "name": "ACM SIGIR Conference on Information Retrieval",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA008",
+  "abbr": "KDD",
+  "name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA009",
+  "abbr": "FSE",
+  "name": "ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA010",
+  "abbr": "SOSP",
+  "name": "ACM Symposium on Operating Systems Principles",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA011",
+  "abbr": "STOC",
+  "name": "ACM Symposium on Theory of Computing",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA012",
+  "abbr": "ACL",
+  "name": "Annual Meeting of the Association for Computational Linguistics",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA013",
+  "abbr": "ASPLOS",
+  "name": "Architectural Support for Programming Languages and Operating Systems",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA014",
+  "abbr": "CVPR",
+  "name": "Conference on Computer Vision and Pattern Recognition",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA015",
+  "abbr": "NIPS",
+  "name": "Conference on Neural Information Processing Systems",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA016",
+  "abbr": "OOPSLA",
+  "name": "Conference on Object-Oriented Programming, System, Languages, and Applications",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA017",
+  "abbr": "INFOCOM",
+  "name": "IEEE Conference on Computer Communications",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA018",
+  "abbr": "HPCA",
+  "name": "IEEE International Symposium on High-Performance Computer Architecture",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA019",
+  "abbr": "RTSS",
+  "name": "IEEE Real-Time Systems Symposium",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA020",
+  "abbr": "FOCS",
+  "name": "IEEE Symposium on Foundations of Computer Science",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA021",
+  "abbr": "S&P",
+  "name": "IEEE Symposium on Security and Privacy",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA022",
+  "abbr": "VIS",
+  "name": "IEEE Visualization",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA023",
+  "abbr": "MICRO",
+  "name": "IEEE/ACM International Symposium on Microarchitecture",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA024",
+  "abbr": "SIGGRAPH",
+  "name": "International Conference on Computer Graphics and Interactive Techniques",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA025",
+  "abbr": "ICCV",
+  "name": "International Conference on Computer Vision",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA026",
+  "abbr": "CAV",
+  "name": "International Conference on Computer-Aided Verification",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA027",
+  "abbr": "ICML",
+  "name": "International Conference on Machine Learning",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA028",
+  "abbr": "SIGMOD",
+  "name": "International Conference on Management of Data",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA029",
+  "abbr": "ICSE",
+  "name": "International Conference on Software Engineering",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA030",
+  "abbr": "EUROCRYPT",
+  "name": "International Conference on the Theory and Applications of Cryptographic Techniques",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA031",
+  "abbr": "VLDB/PVLDB",
+  "name": "International Conference on Very Large Databases",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA032",
+  "abbr": "CRYPTO",
+  "name": "International Cryptology Conference",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA033",
+  "abbr": "IJCAI",
+  "name": "International Joint Conference on Artificial Intelligence",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA034",
+  "abbr": "ISCA",
+  "name": "International Symposium on Computer Architecture",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA035",
+  "abbr": "WWW",
+  "name": "International World Wide Web Conference",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA036",
+  "abbr": "PLDI",
+  "name": "SIGPLAN Conference on Programming Language Design and Implementation",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA037",
+  "abbr": "POPL",
+  "name": "Symposium on Principles of Programming Languages",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA038",
+  "abbr": "NSDI",
+  "name": "USENIX Symposium on Networked Systems Design and Implementation",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA039",
+  "abbr": "OSDI",
+  "name": "USENIX Symposium on Operating Systems Design and Implementation",
+  "bk_if": 4
+ },
+ {
+  "code": "BKCSA040",
+  "abbr": "CSCW",
+  "name": "ACM Conference on Computer-Supported Cooperative Work",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA041",
+  "abbr": "SenSys",
+  "name": "ACM Conference on Embedded Networked Sensor Systems",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA042",
+  "abbr": "CIKM",
+  "name": "ACM Conference on Information and Knowledge Management",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA043",
+  "abbr": "MobiSys",
+  "name": "ACM International Conference on Mobile Systems, Application and Services",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA044",
+  "abbr": "WSDM",
+  "name": "ACM International Conference on Web Search and Data Mining",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA045",
+  "abbr": "UbiComp",
+  "name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA046",
+  "abbr": "MobiHoc",
+  "name": "ACM International Symposium on Mobile Ad Hoc Networking and Computing",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA047",
+  "abbr": "SIGMETRICS",
+  "name": "ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA048",
+  "abbr": "PPoPP",
+  "name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA049",
+  "abbr": "SPAA",
+  "name": "ACM Symposium on Parallelism in Algorithms and Architectures",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA050",
+  "abbr": "PODS",
+  "name": "ACM Symposium on Principles of Database Systems",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA051",
+  "abbr": "PODC",
+  "name": "ACM Symposium on Principles of Distributed Computing",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA052",
+  "abbr": "IPSN",
+  "name": "ACM/IEEE Information Processing in Sensor Networks",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA053",
+  "abbr": "SC",
+  "name": "ACM/IEEE International Conference for High Performance Computing, Networking, Storage, and Analysis",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA054",
+  "abbr": "LICS",
+  "name": "ACM/IEEE Symposium on Logic in Computer Science",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA055",
+  "abbr": "SODA",
+  "name": "ACM-SIAM Symposium on Discrete Algorithms",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA056",
+  "abbr": "COLT",
+  "name": "Annual Conference on Computational Learning Theory",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA057",
+  "abbr": "UAI",
+  "name": "Conference on Uncertainty in Artificial Intelligence",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA058",
+  "abbr": "DAC",
+  "name": "Design Automation Conference",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA059",
+  "abbr": "EMNLP",
+  "name": "Empirical Methods in Natural Language Processing",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA060",
+  "abbr": "ICDE",
+  "name": "IEEE International Conference on Data Engineering",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA061",
+  "abbr": "ICDM",
+  "name": "IEEE International Conference on Data Mining",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA062",
+  "abbr": "ICDCS",
+  "name": "IEEE International Conference on Distributed Computing Systems",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA063",
+  "abbr": "PerCom",
+  "name": "IEEE International Conference on Pervasive Computing and Communications",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA064",
+  "abbr": "ASE",
+  "name": "IEEE/ACM International Conference on Automated Software Engineering",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA065",
+  "abbr": "ICCAD",
+  "name": "IEEE/ACM International Conference on Computer-Aided Design",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA066",
+  "abbr": "CoNEXT",
+  "name": "International Conference on emerging Networking EXperiments and Technologies",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA067",
+  "abbr": "PACT",
+  "name": "International Conference on Parallel Architectures and Compilation Techniques",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA068",
+  "abbr": "KR",
+  "name": "International Conference on Principles of Knowledge Representation and Reasoning",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA069",
+  "abbr": "ATC",
+  "name": "USENIX Annual Technical Conference",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA070",
+  "abbr": "FAST",
+  "name": "USENIX Conference on File and Storage Technologies",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA071",
+  "abbr": "Security",
+  "name": "USENIX Security Symposium",
+  "bk_if": 3
+ },
+ {
+  "code": "BKCSA072",
+  "abbr": "SoCG",
+  "name": "(ACM) Annual Symposium on Computational Geometry",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA073",
+  "abbr": "CCC",
+  "name": "(IEEE Conference on) Computational Complexity Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA074",
+  "abbr": "ACSAC",
+  "name": "ACM Annual Computer Security Applications Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA075",
+  "abbr": "EMSOFT",
+  "name": "ACM Conference on Embedded Software",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA076",
+  "abbr": "IUI",
+  "name": "ACM International Conference on Intelligent User Interfaces",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA077",
+  "abbr": "ICS",
+  "name": "ACM International Conference on Supercomputing",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA078",
+  "abbr": "ISSTA",
+  "name": "ACM International Symposium on Software Testing and Analysis",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA079",
+  "abbr": "IMC",
+  "name": "ACM Internet Measurement Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA080",
+  "abbr": "LCTES",
+  "name": "ACM SIGPLAN/SIGBED Conference on Languages, Compilers and Tools for Embedded Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA081",
+  "abbr": "UIST",
+  "name": "ACM Symposium on User Interface Software and Technology",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA082",
+  "abbr": "MODELS",
+  "name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA083",
+  "abbr": "MIDDLEWARE",
+  "name": "ACM/IFIP/USENIX International Middleware Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA084",
+  "abbr": "CogSci",
+  "name": "Annual Meeting of the Cognitive Science Society",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA085",
+  "abbr": "NAACL/HLT",
+  "name": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA088",
+  "abbr": "DATE",
+  "name": "Design Automation and Test in Europe Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA089",
+  "abbr": "Eurographics",
+  "name": "Eurographics",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA090",
+  "abbr": "EACL",
+  "name": "European Association for Computational Linguistics",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA091",
+  "abbr": "EuroSys",
+  "name": "European Conference on Computer Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA092",
+  "abbr": "ECCV",
+  "name": "European Conference on Computer Vision",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA093",
+  "abbr": "ECOOP",
+  "name": "European Conference on Object Oriented Programming",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA094",
+  "abbr": "ESA",
+  "name": "European Symposium on Algorithms",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA095",
+  "abbr": "ESOP",
+  "name": "European Symposium on Programming",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA096",
+  "abbr": "ESORICS",
+  "name": "European Symposium on Research in Computer Security",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA097",
+  "abbr": "ICNP",
+  "name": "IEEE International Conference on Network Protocols",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA098",
+  "abbr": "ICSME(ICSM)",
+  "name": "IEEE International Conference on Software Maintenance and Evolution",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA099",
+  "abbr": "ICWS",
+  "name": "IEEE International Conference on Web Services",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA100",
+  "abbr": "IPDPS",
+  "name": "IEEE International Parallel and Distributed Processing Symposium",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA101",
+  "abbr": "RE",
+  "name": "IEEE International Requirements Engineering Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA102",
+  "abbr": "HPDC",
+  "name": "IEEE International Symposium on High Performance Distributed Computing",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA103",
+  "abbr": "RTAS",
+  "name": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA104",
+  "abbr": "MASCOTS",
+  "name": "IEEE Symposium Model Analysis and Simulation of Computer and Telecommunications Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA105",
+  "abbr": "VR",
+  "name": "IEEE Virtual Reality Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA106",
+  "abbr": "DSN",
+  "name": "IEEE/IFIP International Conference on Dependable Systems and Networks",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA107",
+  "abbr": "PERFORMANCE",
+  "name": "IFIP WG 7.3 International Symposium on Computer Performance, Modeling, Measurements and Evaluation",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA108",
+  "abbr": "ICALP",
+  "name": "International Colloquium on Automata, Languages and Programming",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA109",
+  "abbr": "AAMAS",
+  "name": "International Conference on Autonomous Agents and Multi-agent Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA110",
+  "abbr": "CC",
+  "name": "International Conference on Compiler Construction",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA111",
+  "abbr": "CASES",
+  "name": "International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA112",
+  "abbr": "COLING",
+  "name": "International Conference on Computational Linguistics",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA114",
+  "abbr": "EDBT",
+  "name": "International Conference on Extending Database Technology",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA115",
+  "abbr": "ICFP",
+  "name": "International Conference on Functional Programming",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA116",
+  "abbr": "CODES",
+  "name": "International Conference on Hardware/Software Codesign and System Synthesis",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA117",
+  "abbr": "ICPP",
+  "name": "International Conference on Parallel Processing",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA118",
+  "abbr": "ASIACRYPT",
+  "name": "International Conference on the Theory and Application of Cryptology and Information Security",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA119",
+  "abbr": "TACAS",
+  "name": "International Conference on Tools and Algorithms for Construction and Analysis of Systems",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA120",
+  "abbr": "ISWC",
+  "name": "International Semantic Web Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA121",
+  "abbr": "CGO",
+  "name": "International Symposium on Code Generation and Optimization",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA122",
+  "abbr": "DISC",
+  "name": "International Symposium on Distributed Computing",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA123",
+  "abbr": "RAID",
+  "name": "International Symposium on Recent Advances in Intrusion Detection",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA124",
+  "abbr": "NDSS",
+  "name": "Network and Distributed System Security Symposium",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA125",
+  "abbr": "PG",
+  "name": "Pacific Conference on Computer Graphics and Applications",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA126",
+  "abbr": "RSS",
+  "name": "Robotics: Science and Systems Conference",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA127",
+  "abbr": "SDM",
+  "name": "SIAM International Conference on Data Mining",
+  "bk_if": 2
+ },
+ {
+  "code": "BKCSA128",
+  "abbr": "RecSys",
+  "name": "ACM Conference on Recommender Systems",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA129",
+  "abbr": "ICMR",
+  "name": "ACM International Conference on Multimedia Retrieval (Former ACM International Conference on Image and Video Retrieval)",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA130",
+  "abbr": "NOSSDAV",
+  "name": "ACM Network and Operating System Support for Digital Audio and Video",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA131",
+  "abbr": "SAC",
+  "name": "ACM SIGAPP Symposium on Applied Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA132",
+  "abbr": "i3DG",
+  "name": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA133",
+  "abbr": "VEE",
+  "name": "ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA134",
+  "abbr": "SOCC",
+  "name": "ACM Symposium on Cloud Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA135",
+  "abbr": "ASIACCS",
+  "name": "ACM Symposium on Information, Computer and Communications Security",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA136",
+  "abbr": "VRST",
+  "name": "ACM Symposium on Virtual Reality Software and Technology",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA137",
+  "abbr": "ANCS",
+  "name": "ACM/IEEE Symposium on Architectures for Networking and Communications Systems",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA138",
+  "abbr": "ACCV",
+  "name": "Asian Conference on Computer Vision",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA139",
+  "abbr": "CSEET",
+  "name": "Conference on Software Engineering Education and Training",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA140",
+  "abbr": "SGP",
+  "name": "Eurographics symposium on Geometry Processing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA141",
+  "abbr": "ECRTS",
+  "name": "Euromicro Conference on Real-Time Systems",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA142",
+  "abbr": "ECAI",
+  "name": "European Conference on Artificial Intelligence",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA144",
+  "abbr": "FC",
+  "name": "Financial Cryptography and Data Security",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA145",
+  "abbr": "GECCO",
+  "name": "Genetic and Evolutionary Computation Conference",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA146",
+  "abbr": "CSF",
+  "name": "IEEE Computer Security Foundation Symposium",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA147",
+  "abbr": "BIBM",
+  "name": "IEEE Conference on Bioinformatics and Biomedicine",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA148",
+  "abbr": "InfoVis",
+  "name": "IEEE Conference on Information Visualization",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA149",
+  "abbr": "AVSS",
+  "name": "IEEE International Conference on Advanced Video and Signal-Based Surveillance",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA150",
+  "abbr": "CLOUD",
+  "name": "IEEE International Conference on Cloud Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA151",
+  "abbr": "CLUSTER",
+  "name": "IEEE International Conference on Cluster Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA152",
+  "abbr": "ICCD",
+  "name": "IEEE International Conference on Computer Design",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA153",
+  "abbr": "HiPC",
+  "name": "IEEE International Conference on High Performance Computing, Data, and Analytics",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA154",
+  "abbr": "MSST",
+  "name": "IEEE International Conference on Massive Storage Systems and Technology",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA155",
+  "abbr": "MASS",
+  "name": "IEEE International Conference on Mobile Adhoc and Sensor Systems",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA156",
+  "abbr": "ICPR",
+  "name": "IEEE International Conference on Pattern Recognition",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA157",
+  "abbr": "ICRA",
+  "name": "IEEE International Conference on Robotics and Automation",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA158",
+  "abbr": "SECON",
+  "name": "IEEE International Conference on Sensing, Communication, and Networking",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA159",
+  "abbr": "ICST",
+  "name": "IEEE International Conference on Software Testing, Verification and Validation",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA160",
+  "abbr": "ISLPED",
+  "name": "IEEE International Symposium on Low-Power Electronics and Design",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA161",
+  "abbr": "ISMAR",
+  "name": "IEEE International Symposium on Mixed and Augmented Reality",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA162",
+  "abbr": "ISPASS",
+  "name": "IEEE International Symposium on Performance Analysis of Systems and Software",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA163",
+  "abbr": "ISSRE",
+  "name": "IEEE International Symposium on Software Reliability Engineering",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA164",
+  "abbr": "IISWC",
+  "name": "IEEE International Symposium on Workload Characterization",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA165",
+  "abbr": "SRDS",
+  "name": "IEEE Symposium on Reliable Distributed Systems",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA166",
+  "abbr": "CCGrid",
+  "name": "IEEE/ACM International Symposium on Cluster, Cloud, and Grid Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA167",
+  "abbr": "NOMS",
+  "name": "IEEE/IFIP Network Operations and Management Symposium",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA168",
+  "abbr": "SEC(IFIP-SEC)",
+  "name": "IFIP International Information Security and Privacy Conference",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA169",
+  "abbr": "ISMB",
+  "name": "Intelligent Systems for Molecular Biology",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA170",
+  "abbr": "FASE",
+  "name": "International Conf. on Fundamental Approaches to Software Engineering",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA171",
+  "abbr": "ICSOC",
+  "name": "International Conf. on Service Oriented Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA172",
+  "abbr": "AISTATS",
+  "name": "International Conference on Artificial Intelligence and Statistics",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA173",
+  "abbr": "ICAPS",
+  "name": "International Conference on Automated Planning and Scheduling",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA174",
+  "abbr": "CONCUR",
+  "name": "International Conference on Concurrency Theory",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA175",
+  "abbr": "DASFAA",
+  "name": "International Conference on Database Systems for Advanced Applications",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA176",
+  "abbr": "HiPEAC",
+  "name": "International Conference on High Performance and Embedded Architectures and Compilers",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA177",
+  "abbr": "ITS",
+  "name": "International Conference on Intelligent Tutoring Systems",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA178",
+  "abbr": "ICLP",
+  "name": "International Conference on Logic Programming",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA179",
+  "abbr": "MICCAI",
+  "name": "International Conference on Medical Image Computing and Computer Assisted Interventions",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA180",
+  "abbr": "Europar",
+  "name": "International European Conference on Parallel and Distributed Computing",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA181",
+  "abbr": "IJCAR",
+  "name": "International Joint Conference on Automated Reasoning",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA182",
+  "abbr": "SAS",
+  "name": "International Static Analysis Symposium",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA183",
+  "abbr": "ISAAC",
+  "name": "International Symposium on Algorithms and Computation",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA184",
+  "abbr": "STACS",
+  "name": "International Symposium on Theoretical Aspects of Computer Science",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA185",
+  "abbr": "PAKDD",
+  "name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA186",
+  "abbr": "RECOMB",
+  "name": "Research in Computational Molecular Biology",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA187",
+  "abbr": "SOUPS",
+  "name": "Symposium On Usable Privacy and Security",
+  "bk_if": 1
+ },
+ {
+  "code": "BKCSA188",
+  "abbr": "TCC",
+  "name": "Theory of Cryptography Conference",
+  "bk_if": 1
+ }
+]

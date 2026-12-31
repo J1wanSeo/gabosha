@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA008",
+ "current_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+ "status": "active",
+ "official_url": "https://kdd2027.kdd.org/",
+ "event": {
+  "year": 2027,
+  "dates": "August 1–5, 2027",
+  "place": "San Jose, United States"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Call for Student Travel Award Applications",
+   "edition": 2026,
+   "url": "https://kdd2026.kdd.org/call-for-student-travel-award-applications/",
+   "quote": "There is no need to have a paper accepted at the conference to apply.",
+   "amount": "The award is intended to partially cover the grantee’s expenses.",
+   "deadline": "2026-06-11"
+  },
+  {
+   "type": "workshop",
+   "title": "Undergraduate Consortium: Call for Submissions",
+   "edition": 2027,
+   "url": "https://kdd2027.kdd.org/call-for-undergraduate-consortium/",
+   "quote": "All accepted applicants will receive some financial support towards attending the conference, in exchange for volunteering a few hours of their time at the conference.",
+   "amount": "The maximum amount of support provided to each grantee is set by the sponsors (ACM SIGKDD, NSF), and they are intended to partially cover the grantee’s expenses.",
+   "deadline": "2027-04-25"
+  }
+ ],
+ "abbr": "KDD",
+ "name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:05+0900",
+ "seconds": 26
+}

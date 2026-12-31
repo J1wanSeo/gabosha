@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA002",
+ "current_name": "ACM Conference on Computer and Communications Security",
+ "status": "active",
+ "official_url": "https://www.sigsac.org/ccs/CCS2027/",
+ "event": {
+  "year": 2027,
+  "dates": "October 11-15, 2027",
+  "place": "Atlanta, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Conference Grants",
+   "edition": 2026,
+   "url": "https://www.sigsac.org/ccs/CCS2026/attending/conference-grants.html",
+   "quote": "ACM Conference on Computer and Communications Security (ACM CCS) encourages students including undergraduate and graduate students to participate in the conference by providing a Conference Grant to cover the registration and travel costs.",
+   "amount": null,
+   "deadline": "2026-09-14"
+  },
+  {
+   "type": "travel",
+   "title": "Young Scholars Development Program (YSDP) Travel Grant",
+   "edition": 2026,
+   "url": "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-young-scholars-development-program.html",
+   "quote": "The YSDP provides a limited number of travel grants up to $1,500 to encourage early-career researchers, including senior master's and doctoral students, post-docs, and early-career faculty, to participate in the conference and the YSDP.",
+   "amount": "up to $1,500",
+   "deadline": null
+  }
+ ],
+ "abbr": "CCS",
+ "name": "ACM Conference on Computer and Communications Security",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:04+0900",
+ "seconds": 26
+}

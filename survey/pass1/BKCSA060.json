@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA060",
+ "current_name": "IEEE International Conference on Data Engineering",
+ "status": "active",
+ "official_url": "https://icde2027.github.io/index.html",
+ "event": {
+  "year": 2027,
+  "dates": "May 17 to 21, 2027",
+  "place": "Copenhagen, Denmark"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ICDE 2026 Student Travel Awards",
+   "edition": 2026,
+   "url": "https://icde2026.github.io/travel-grants.html",
+   "quote": "The award is $500 USD for each in-person attendee.",
+   "amount": "$500 USD",
+   "deadline": "2026-04-06"
+  }
+ ],
+ "abbr": "ICDE",
+ "name": "IEEE International Conference on Data Engineering",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:14+0900",
+ "seconds": 25
+}

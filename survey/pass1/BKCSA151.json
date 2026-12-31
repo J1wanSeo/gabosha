@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA151",
+ "current_name": "IEEE International Conference on Cluster Computing",
+ "status": "active",
+ "official_url": "https://clustercomp.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "September 21st-24th, 2027",
+  "place": "Rennes, France"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Awards - for Students at U.S. Institutions",
+   "edition": 2026,
+   "url": "https://clustercomp.org/2026/mentoring/",
+   "quote": "Each award is valued at $1,300 per awardee and may reimburse eligible travel expenses and/or the registration fee.",
+   "amount": "$1,300 per awardee",
+   "deadline": null
+  }
+ ],
+ "abbr": "CLUSTER",
+ "name": "IEEE International Conference on Cluster Computing",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:42+0900",
+ "seconds": 12
+}

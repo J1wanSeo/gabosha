@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA167",
+ "current_name": "IEEE/IFIP Network Operations and Management Symposium (NOMS)",
+ "status": "merged",
+ "official_url": "https://noms2027.ieee-noms.org/",
+ "event": {
+  "year": 2027,
+  "dates": "10 - 14 May 2027",
+  "place": "Montreal, Quebec, Canada"
+ },
+ "items": [],
+ "abbr": "NOMS",
+ "name": "IEEE/IFIP Network Operations and Management Symposium",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:31+0900",
+ "seconds": 20
+}

@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA083",
+ "current_name": "ACM/IFIP International Middleware Conference",
+ "status": "active",
+ "official_url": "https://middleware-conf.github.io/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "December 13–17, 2027",
+  "place": "Kyoto, Japan"
+ },
+ "items": [],
+ "abbr": "MIDDLEWARE",
+ "name": "ACM/IFIP/USENIX International Middleware Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:29+0900",
+ "seconds": 30
+}

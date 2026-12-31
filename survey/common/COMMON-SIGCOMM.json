@@ -1,0 +1,40 @@
+{
+ "code": "COMMON-SIGCOMM",
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": null,
+   "covers": "SIGCOMM 주관 학회",
+   "url": "https://www.sigcomm.org/initiatives/student-travel-grants",
+   "quote": "Student Travel Grants help students participate in SIGCOMM‑sponsored conferences by offsetting the cost of attending in person.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "SIGMOBILE student grant program",
+   "edition": null,
+   "covers": "SIGMOBILE 주관 학회",
+   "url": "https://www.sigmobile.org/grav/get-involved/bc",
+   "quote": "SIGMOBILE operates a student grant program that co-sponsors students travel costs to SIGMOBILE conferences.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "Student travel grants",
+   "edition": null,
+   "covers": "SIGMETRICS 학회",
+   "url": "https://www.sigmetrics.org/students.shtml",
+   "quote": "Applications are accepted from students at degree granting institutions throughout the world.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGCOMM",
+ "name": "ACM SIGCOMM, SIGMOBILE, SIGMETRICS의 학생 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:16+0900",
+ "seconds": 19
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA112",
+ "current_name": "International Conference on Computational Linguistics",
+ "status": "active",
+ "official_url": "https://2027.coling-iccl.org/",
+ "event": {
+  "year": 2027,
+  "dates": "May 9-14 2027",
+  "place": "Macau, China"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteer Program",
+   "edition": 2025,
+   "url": "https://coling2025.org/calls/volunteers/",
+   "quote": "In exchange for one full day equivalent of work, students receive free registration to the main conference, workshops and tutorials, and the social events.",
+   "amount": "free registration to the main conference, workshops and tutorials, and the social events",
+   "deadline": "2024-12-10"
+  }
+ ],
+ "abbr": "COLING",
+ "name": "International Conference on Computational Linguistics",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:10+0900",
+ "seconds": 19
+}

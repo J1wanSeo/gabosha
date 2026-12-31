@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA047",
+ "current_name": "ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
+ "status": "active",
+ "official_url": "https://www.sigmetrics.org/sigmetrics2027/",
+ "event": {
+  "year": 2027,
+  "dates": "June 7-10, 2027",
+  "place": "Atlanta, Georgia, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grant Program",
+   "edition": 2026,
+   "url": "https://www.sigmetrics.org/sigmetrics2026/student_grants.html",
+   "quote": "ACM SIGMETRICS 2026 is pleased to offer student travel grants to subsidize travel costs for attending the conference.",
+   "amount": "The number and amount of the awards will depend on the number of applications received and the available funds.",
+   "deadline": "2026-05-10"
+  }
+ ],
+ "abbr": "SIGMETRICS",
+ "name": "ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:33+0900",
+ "seconds": 20
+}

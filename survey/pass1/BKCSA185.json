@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA185",
+ "current_name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+ "status": "active",
+ "official_url": "https://pakdd2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": "29 June – 2 July 2027",
+  "place": "Wellington, New Zealand"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Award",
+   "edition": 2027,
+   "url": "https://www.pakdd2027.org/pages/awards/student-travel",
+   "quote": "Thanks to the PAKDD Steering Committee, PAKDD will provide a number of Student Travel Awards to student authors of accepted papers to help them cover part of the cost of attending the conference to present their work.",
+   "amount": "at most USD 500",
+   "deadline": "2027-03-05"
+  }
+ ],
+ "abbr": "PAKDD",
+ "name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:49+0900",
+ "seconds": 18
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA075",
+ "current_name": "IEEE/ACM International Conference on Embedded Software (EMSOFT)",
+ "status": "active",
+ "official_url": "https://esweek.org/emsoft/",
+ "event": {
+  "year": 2027,
+  "dates": "October 10th to October 15th, 2027",
+  "place": "Long Beach, CA, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://esweek.org/student-travel-grants/",
+   "quote": "In case of over-subscription, the highest priority will be given to under-represented groups and students from institutions or countries that cannot afford the travel, as well as students who do not have a paper or other presentations.",
+   "amount": null,
+   "deadline": "2026-08-05"
+  }
+ ],
+ "abbr": "EMSOFT",
+ "name": "ACM Conference on Embedded Software",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:36:58+0900",
+ "seconds": 18
+}

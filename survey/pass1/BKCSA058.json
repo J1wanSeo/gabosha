@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA058",
+ "current_name": "DAC, The Chips to Systems Conference",
+ "status": "renamed",
+ "official_url": "https://dac.com/2027",
+ "event": {
+  "year": 2027,
+  "dates": "July 11-14, 2027",
+  "place": "San Jose, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "DAC Young Fellows 2027",
+   "edition": 2027,
+   "url": "https://dac.com/2027/dac-young-fellows",
+   "quote": "Travel grants of up to $1,200 to support your journey.",
+   "amount": "up to $1,200",
+   "deadline": null
+  },
+  {
+   "type": "registration",
+   "title": "DAC Young Fellows 2027",
+   "edition": 2027,
+   "url": "https://dac.com/2027/dac-young-fellows",
+   "quote": "Free full conference registration.",
+   "amount": "Free full conference registration.",
+   "deadline": null
+  }
+ ],
+ "abbr": "DAC",
+ "name": "Design Automation Conference",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:57+0900",
+ "seconds": 19
+}

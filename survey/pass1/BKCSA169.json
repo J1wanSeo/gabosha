@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA169",
+ "current_name": "Intelligent Systems for Molecular Biology (ISMB); 2027년 회차는 ISMB/ECCB 2027",
+ "status": "active",
+ "official_url": "https://www.iscb.org/ismbeccb2027/home",
+ "event": {
+  "year": 2027,
+  "dates": "July 18-22, 2027",
+  "place": "Copenhagen, Denmark"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Conference Fellowships",
+   "edition": 2027,
+   "url": "https://www.iscb.org/ismbeccb2027/register",
+   "quote": "ISCB is pleased to offer conference (travel and registration) fellowships to any member in good standing, with priority going to members from low- or middle-income countries as well as students and postdoctoral fellows, to attend the conference.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "ISMB",
+ "name": "Intelligent Systems for Molecular Biology",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:40+0900",
+ "seconds": 16
+}

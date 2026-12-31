@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA051",
+ "current_name": "ACM Symposium on Principles of Distributed Computing",
+ "status": "active",
+ "official_url": "https://www.podc.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 21-25, 2027",
+  "place": "Reykjavik, Iceland"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel Grants",
+   "edition": 2026,
+   "url": "https://www.podc.org/podc2026/travel-grants/",
+   "quote": "We especially encourage applications from undergraduate and graduate students, with priority given to those who are presenting or co-authoring a PODC 2026 paper.",
+   "amount": null,
+   "deadline": "2026-05-16"
+  }
+ ],
+ "abbr": "PODC",
+ "name": "ACM Symposium on Principles of Distributed Computing",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:35+0900",
+ "seconds": 13
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA098",
+ "current_name": "IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/icsme-2027",
+ "event": {
+  "year": 2027,
+  "dates": "Tue 7 - Sat 11 September 2027",
+  "place": "Toronto, Canada"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "NSF Student Travel Award",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/attending/icsme-2026/travel-support",
+   "quote": "All students (graduate or undergraduate) enrolled at US-based universities and institutions are eligible to apply; however, priority will be given to students presenting or co-authoring papers at ICSME 2026.",
+   "amount": null,
+   "deadline": "2026-07-17"
+  }
+ ],
+ "abbr": "ICSME(ICSM)",
+ "name": "IEEE International Conference on Software Maintenance and Evolution",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:18+0900",
+ "seconds": 17
+}

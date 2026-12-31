@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA102",
+ "current_name": "ACM International Symposium on High-Performance Parallel and Distributed Computing",
+ "status": "active",
+ "official_url": "https://hpdc.sci.utah.edu/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "June 7-10, 2027",
+  "place": "Atlanta, United States"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student travel grants",
+   "edition": 2026,
+   "url": "https://hpdc.utah.edu/2026/travel-grant.html",
+   "quote": "Do not need to be presenting at HPDC 2026, but must describe how they will benefit from attending",
+   "amount": "Up to $800 for domestic travelers within the conference host country; Up to $1,600 for international travelers",
+   "deadline": "2026-05-20"
+  },
+  {
+   "type": "travel",
+   "title": "Travel Grants for Students",
+   "edition": 2026,
+   "url": "https://hpdc.sci.utah.edu/2026/calls-student-posters.html",
+   "quote": "Limited travel grants will be available for students.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "ACM Student Research Competition at HPDC 2026",
+   "edition": 2026,
+   "url": "https://hpdc.sci.utah.edu/2026/calls-student-posters.html",
+   "quote": "It will also provide travel support to a limited number of top participants.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "HPDC",
+ "name": "IEEE International Symposium on High Performance Distributed Computing",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:45+0900",
+ "seconds": 20
+}

@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA037",
+ "current_name": "Symposium on Principles of Programming Languages (POPL)",
+ "status": "active",
+ "official_url": "https://popl27.sigplan.org/",
+ "event": {
+  "year": 2027,
+  "dates": "Sun 10 - Sat 16 January 2027",
+  "place": "Mexico City, Mexico"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2027,
+   "url": "https://popl27.sigplan.org/track/POPL-2027-student-volunteers",
+   "quote": "A complimentary conference registration, offering access to all open sessions (i.e., parallel paper presentations, demonstrations, and workshops) and conference proceedings.",
+   "amount": null,
+   "deadline": "2026-11-11"
+  },
+  {
+   "type": "workshop",
+   "title": "PLMW @ POPL 2027 Scholarships",
+   "edition": 2027,
+   "url": "https://popl27.sigplan.org/home/PLMW-POPL-2027",
+   "quote": "These scholarships can cover expenses (airfare, hotel, and registration fees) for attendance at both the workshop and the POPL conference itself.",
+   "amount": null,
+   "deadline": "2026-10-19"
+  },
+  {
+   "type": "travel",
+   "title": "PLanQC 2027 Student Travel Support",
+   "edition": 2027,
+   "url": "https://popl27.sigplan.org/home/planqc-2027",
+   "quote": "Students may apply for travel support by filling out this form by January 1, 2027.",
+   "amount": null,
+   "deadline": "2027-01-01"
+  }
+ ],
+ "abbr": "POPL",
+ "name": "Symposium on Principles of Programming Languages",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:57+0900",
+ "seconds": 30
+}

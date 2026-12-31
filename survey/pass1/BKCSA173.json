@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA173",
+ "current_name": "International Conference on Automated Planning and Scheduling",
+ "status": "active",
+ "official_url": "https://icaps27.icaps-conference.org/home/",
+ "event": {
+  "year": 2027,
+  "dates": "June 27, 2027 to July 2, 2027",
+  "place": "Columbia, SC, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Attendance Support",
+   "edition": 2026,
+   "url": "https://icaps26.icaps-conference.org/attending/support/",
+   "quote": "Scholarships will be provided to you as (partial) reimbursement of travel and registration expenses after the conference or as a discounted registration fee.",
+   "amount": null,
+   "deadline": "2026-04-13"
+  }
+ ],
+ "abbr": "ICAPS",
+ "name": "International Conference on Automated Planning and Scheduling",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:47+0900",
+ "seconds": 16
+}

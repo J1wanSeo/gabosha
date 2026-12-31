@@ -1,0 +1,69 @@
+{
+ "judged_twice": 255,
+ "questions": {
+  "논문 없이 신청": {
+   "compared": 226,
+   "same": 204,
+   "differ": [
+    "BKCSA001-3",
+    "BKCSA002-2",
+    "BKCSA004-2",
+    "BKCSA006-1",
+    "BKCSA006-4",
+    "BKCSA011-1",
+    "BKCSA035-1",
+    "BKCSA043-1",
+    "BKCSA043-3",
+    "BKCSA044-2",
+    "BKCSA045-3",
+    "BKCSA053-2",
+    "BKCSA062-1",
+    "BKCSA062-2",
+    "BKCSA082-2",
+    "BKCSA092-1",
+    "BKCSA092-2",
+    "BKCSA098-1",
+    "BKCSA103-1",
+    "BKCSA107-1",
+    "BKCSA151-1",
+    "COMMON-IEEE-1"
+   ]
+  },
+  "한국 학생 제외": {
+   "compared": 235,
+   "same": 233,
+   "differ": [
+    "BKCSA012-4",
+    "BKCSA042-1"
+   ]
+  },
+  "저자 우선": {
+   "compared": 199,
+   "same": 193,
+   "differ": [
+    "BKCSA001-2",
+    "BKCSA040-1",
+    "BKCSA043-2",
+    "BKCSA046-1",
+    "BKCSA079-1",
+    "BKCSA103-1"
+   ]
+  },
+  "논문 없는 학생 우선": {
+   "compared": 199,
+   "same": 194,
+   "differ": [
+    "BKCSA043-2",
+    "BKCSA079-1",
+    "BKCSA088-1",
+    "BKCSA103-1",
+    "BKCSA161-2"
+   ]
+  },
+  "학부생 가능": {
+   "compared": 151,
+   "same": 151,
+   "differ": []
+  }
+ }
+}

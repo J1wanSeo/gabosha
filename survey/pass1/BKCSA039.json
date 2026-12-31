@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA039",
+ "current_name": "USENIX Symposium on Operating Systems Design and Implementation",
+ "status": "active",
+ "official_url": "https://www.usenix.org/conference/osdi27/",
+ "event": {
+  "year": 2027,
+  "dates": "July 7–9, 2027",
+  "place": "Baltimore, MD, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Grants",
+   "edition": 2026,
+   "url": "https://www.usenix.org/conference/osdi26/grants",
+   "quote": "A limited number of student grants are available to help pay for travel, accommodations, and registration fees to enable full-time students to attend OSDI '26.",
+   "amount": null,
+   "deadline": "2026-06-08"
+  }
+ ],
+ "abbr": "OSDI",
+ "name": "USENIX Symposium on Operating Systems Design and Implementation",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:35:13+0900",
+ "seconds": 14
+}

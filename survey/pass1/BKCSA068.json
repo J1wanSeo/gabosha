@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA068",
+ "current_name": "International Conference on Principles of Knowledge Representation and Reasoning",
+ "status": "active",
+ "official_url": "https://kr.org/KR2027/",
+ "event": {
+  "year": 2027,
+  "dates": "September 21-24, 2027",
+  "place": "Buenos Aires, Argentina"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Diversity and Inclusion Grants",
+   "edition": 2026,
+   "url": "https://kr.org/KR2026/call_dni_grants.html",
+   "quote": "These grants may come with a registration fee waiver and/or partial funding for travel costs.",
+   "amount": "partial funding for travel costs",
+   "deadline": "2026-04-30"
+  },
+  {
+   "type": "registration",
+   "title": "Diversity and Inclusion Grants",
+   "edition": 2026,
+   "url": "https://kr.org/KR2026/call_dni_grants.html",
+   "quote": "These grants may come with a registration fee waiver and/or partial funding for travel costs.",
+   "amount": "registration fee waiver",
+   "deadline": "2026-04-30"
+  },
+  {
+   "type": "volunteer",
+   "title": "FLoC Student Volunteer Program",
+   "edition": 2026,
+   "url": "https://www.floc26.org/registration",
+   "quote": "For accepted student volunteers, the conference registration fee will be waived; however, travel and accommodation expenses are not covered.",
+   "amount": "conference registration fee will be waived",
+   "deadline": null
+  },
+  {
+   "type": "workshop",
+   "title": "Doctoral Consortium",
+   "edition": 2026,
+   "url": "https://kr.org/KR2026/call_doctoral_consortium.html",
+   "quote": "Several scholarships will be available.",
+   "amount": null,
+   "deadline": "2026-03-26"
+  }
+ ],
+ "abbr": "KR",
+ "name": "International Conference on Principles of Knowledge Representation and Reasoning",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:42+0900",
+ "seconds": 26
+}

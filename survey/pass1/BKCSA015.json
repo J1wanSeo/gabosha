@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA015",
+ "current_name": "Conference on Neural Information Processing Systems (NeurIPS)",
+ "status": "renamed",
+ "official_url": "https://neurips.cc/Conferences/FutureMeetings",
+ "event": {
+  "year": 2027,
+  "dates": null,
+  "place": null
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "NeurIPS 2026 Financial Assistance",
+   "edition": 2026,
+   "url": "https://neurips.cc/Conferences/2026/FinancialAssistance",
+   "quote": "What financial assistance awardees receive: Depending on the assigned location and available inventory, an award may include complimentary in-person or virtual registration and prepaid accommodation in Atlanta, Sydney, or Paris.",
+   "amount": "complimentary in-person or virtual registration and prepaid accommodation",
+   "deadline": "2026-10-06"
+  },
+  {
+   "type": "volunteer",
+   "title": "NeurIPS 2026 Volunteering",
+   "edition": 2026,
+   "url": "https://neurips.cc/Conferences/2026/FinancialAssistance",
+   "quote": "The registration will be refunded after you complete your shifts.",
+   "amount": "registration refunded after completing shifts",
+   "deadline": "2026-10-06"
+  }
+ ],
+ "abbr": "NIPS",
+ "name": "Conference on Neural Information Processing Systems",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:54+0900",
+ "seconds": 18
+}

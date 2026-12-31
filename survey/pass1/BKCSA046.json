@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA046",
+ "current_name": "ACM International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing",
+ "status": "renamed",
+ "official_url": "https://www.sigmobile.org/mobihoc/2026/",
+ "event": {
+  "year": 2026,
+  "dates": "November 23-26, 2026",
+  "place": "Tokyo, Japan"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grant",
+   "edition": 2026,
+   "url": "https://www.sigmobile.org/mobihoc/2026/travel-grant.html",
+   "quote": "Students who are not authors of accepted papers may also apply.",
+   "amount": "A total of USD 5,000 is available to provide partial travel support for students attending ACM MobiHoc 2026",
+   "deadline": "2026-10-12"
+  }
+ ],
+ "abbr": "MobiHoc",
+ "name": "ACM International Symposium on Mobile Ad Hoc Networking and Computing",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:22+0900",
+ "seconds": 23
+}

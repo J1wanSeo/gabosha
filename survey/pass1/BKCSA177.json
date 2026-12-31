@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA177",
+ "current_name": "International Conference on Intelligent Tutoring Systems",
+ "status": "active",
+ "official_url": "https://its2027.iis-international.org/index.html",
+ "event": {
+  "year": 2027,
+  "dates": "June 14-18, 2027",
+  "place": "Rome, Italy"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Doctoral Consortium travel support",
+   "edition": 2027,
+   "url": "https://its2027.iis-international.org/doctoral-consortium.html",
+   "quote": "Subject to funding availability, accepted students will receive priority consideration for travel support and student volunteer positions.",
+   "amount": null,
+   "deadline": "2027-01-15"
+  },
+  {
+   "type": "volunteer",
+   "title": "Doctoral Consortium student volunteer positions",
+   "edition": 2027,
+   "url": "https://its2027.iis-international.org/doctoral-consortium.html",
+   "quote": "Subject to funding availability, accepted students will receive priority consideration for travel support and student volunteer positions.",
+   "amount": null,
+   "deadline": "2027-01-15"
+  }
+ ],
+ "abbr": "ITS",
+ "name": "International Conference on Intelligent Tutoring Systems",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:27+0900",
+ "seconds": 17
+}

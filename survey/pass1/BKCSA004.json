@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA004",
+ "current_name": "ACM International Conference on Mobile Computing and Networking (MobiCom)",
+ "status": "active",
+ "official_url": "https://www.sigmobile.org/mobicom/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "Oct 18-22, 2027",
+  "place": "Athens, Greece"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "MobiCom 2026 Travel Grant Application",
+   "edition": 2026,
+   "url": "https://sigmobile.org/mobicom/2026/grants.html",
+   "quote": "Students without a MobiCom 2026 paper are also welcome to apply for the travel grant.",
+   "amount": "a lump sum travel expense reimbursement",
+   "deadline": "2026-08-20"
+  },
+  {
+   "type": "travel",
+   "title": "N2Women Student Travel Grants",
+   "edition": 2026,
+   "url": "https://sigmobile.org/mobicom/2026/n2women.html",
+   "quote": "N2Women will provide travel grants to more than 15 students selected from the MobiCom 2026 Student Travel Grant applicant pool.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "MobiCom",
+ "name": "ACM International Conference on Mobile Computing and Networking",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:32:59+0900",
+ "seconds": 20
+}

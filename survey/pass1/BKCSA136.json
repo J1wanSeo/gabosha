@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA136",
+ "current_name": "ACM Symposium on Virtual Reality Software and Technology",
+ "status": "active",
+ "official_url": "https://vrst.acm.org/vrst2026/",
+ "event": {
+  "year": 2026,
+  "dates": "Monday 16 – Wednesday 18, November 2026",
+  "place": "Sendai, Japan"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers",
+   "edition": 2026,
+   "url": "https://vrst.acm.org/vrst2026/call-for-student-volunteers/",
+   "quote": "In return for their assistance, student volunteers will be able to register for the full conference free of charge (tentative).",
+   "amount": "full conference free of charge (tentative)",
+   "deadline": "2026-09-30"
+  }
+ ],
+ "abbr": "VRST",
+ "name": "ACM Symposium on Virtual Reality Software and Technology",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:47+0900",
+ "seconds": 16
+}

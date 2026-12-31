@@ -1,0 +1,620 @@
+{
+ "Abu Dhabi": {
+  "ko": "아랍에미리트 아부다비",
+  "region": "기타",
+  "lat": 24.45,
+  "lon": 54.4
+ },
+ "Amsterdam": {
+  "ko": "네덜란드 암스테르담",
+  "region": "유럽",
+  "lat": 52.37,
+  "lon": 4.89
+ },
+ "Anaheim": {
+  "ko": "미국 애너하임",
+  "region": "북미",
+  "lat": 33.84,
+  "lon": -117.91
+ },
+ "Athens": {
+  "ko": "그리스 아테네",
+  "region": "유럽",
+  "lat": 37.98,
+  "lon": 23.73
+ },
+ "Atlanta": {
+  "ko": "미국 애틀랜타",
+  "region": "북미",
+  "lat": 33.75,
+  "lon": -84.39
+ },
+ "Auckland": {
+  "ko": "뉴질랜드 오클랜드",
+  "region": "오세아니아",
+  "lat": -36.85,
+  "lon": 174.76
+ },
+ "Baltimore": {
+  "ko": "미국 볼티모어",
+  "region": "북미",
+  "lat": 39.29,
+  "lon": -76.61
+ },
+ "Bangkok": {
+  "ko": "태국 방콕",
+  "region": "아시아",
+  "lat": 13.75,
+  "lon": 100.5
+ },
+ "Barbados": {
+  "ko": "바베이도스",
+  "region": "기타",
+  "lat": 13.1,
+  "lon": -59.6
+ },
+ "Bengaluru": {
+  "ko": "인도 벵갈루루",
+  "region": "아시아",
+  "lat": 12.97,
+  "lon": 77.59
+ },
+ "Berlin": {
+  "ko": "독일 베를린",
+  "region": "유럽",
+  "lat": 52.52,
+  "lon": 13.41
+ },
+ "Bilbao": {
+  "ko": "스페인 빌바오",
+  "region": "유럽",
+  "lat": 43.26,
+  "lon": -2.93
+ },
+ "Boston": {
+  "ko": "미국 보스턴",
+  "region": "북미",
+  "lat": 42.36,
+  "lon": -71.06
+ },
+ "Boulder": {
+  "ko": "미국 볼더",
+  "region": "북미",
+  "lat": 40.01,
+  "lon": -105.27
+ },
+ "Brisbane": {
+  "ko": "호주 브리즈번",
+  "region": "오세아니아",
+  "lat": -27.47,
+  "lon": 153.03
+ },
+ "Budapest": {
+  "ko": "헝가리 부다페스트",
+  "region": "유럽",
+  "lat": 47.5,
+  "lon": 19.04
+ },
+ "Buenos Aires": {
+  "ko": "아르헨티나 부에노스아이레스",
+  "region": "기타",
+  "lat": -34.61,
+  "lon": -58.38
+ },
+ "Cancun": {
+  "ko": "멕시코 칸쿤",
+  "region": "기타",
+  "lat": 21.17,
+  "lon": -86.85
+ },
+ "Chicago": {
+  "ko": "미국 시카고",
+  "region": "북미",
+  "lat": 41.85,
+  "lon": -87.65
+ },
+ "Columbia": {
+  "ko": "미국 컬럼비아",
+  "region": "북미",
+  "lat": 34.0,
+  "lon": -81.03
+ },
+ "Copenhagen": {
+  "ko": "덴마크 코펜하겐",
+  "region": "유럽",
+  "lat": 55.68,
+  "lon": 12.57
+ },
+ "Dallas": {
+  "ko": "미국 댈러스",
+  "region": "북미",
+  "lat": 32.78,
+  "lon": -96.81
+ },
+ "Dallas–Fort Worth": {
+  "ko": "미국 댈러스",
+  "region": "북미",
+  "lat": 32.78,
+  "lon": -96.8
+ },
+ "Denver": {
+  "ko": "미국 덴버",
+  "region": "북미",
+  "lat": 39.74,
+  "lon": -104.98
+ },
+ "Dresden": {
+  "ko": "독일 드레스덴",
+  "region": "유럽",
+  "lat": 51.05,
+  "lon": 13.74
+ },
+ "Dublin": {
+  "ko": "아일랜드 더블린",
+  "region": "유럽",
+  "lat": 53.33,
+  "lon": -6.25
+ },
+ "Eindhoven": {
+  "ko": "네덜란드 에인트호번",
+  "region": "유럽",
+  "lat": 51.44,
+  "lon": 5.48
+ },
+ "El Paso": {
+  "ko": "미국 엘패소",
+  "region": "북미",
+  "lat": 31.76,
+  "lon": -106.49
+ },
+ "Genova": {
+  "ko": "이탈리아 제노바",
+  "region": "유럽",
+  "lat": 44.4,
+  "lon": 8.94
+ },
+ "Ghent": {
+  "ko": "벨기에 겐트",
+  "region": "유럽",
+  "lat": 51.05,
+  "lon": 3.72
+ },
+ "Glasgow": {
+  "ko": "영국 글래스고",
+  "region": "유럽",
+  "lat": 55.87,
+  "lon": -4.26
+ },
+ "Goa": {
+  "ko": "인도 고아",
+  "region": "아시아",
+  "lat": 15.4,
+  "lon": 73.9
+ },
+ "Groningen": {
+  "ko": "네덜란드 흐로닝언",
+  "region": "유럽",
+  "lat": 53.22,
+  "lon": 6.57
+ },
+ "Gwangju": {
+  "ko": "광주",
+  "region": "한국",
+  "lat": 35.15,
+  "lon": 126.92
+ },
+ "Göttingen": {
+  "ko": "독일 괴팅겐",
+  "region": "유럽",
+  "lat": 51.53,
+  "lon": 9.93
+ },
+ "Hangzhou": {
+  "ko": "중국 항저우",
+  "region": "아시아",
+  "lat": 30.29,
+  "lon": 120.16
+ },
+ "Hanoi": {
+  "ko": "베트남 하노이",
+  "region": "아시아",
+  "lat": 21.02,
+  "lon": 105.84
+ },
+ "Helsinki": {
+  "ko": "핀란드 헬싱키",
+  "region": "유럽",
+  "lat": 60.17,
+  "lon": 24.94
+ },
+ "Heraklion": {
+  "ko": "그리스 크레타 이라클리오",
+  "region": "유럽",
+  "lat": 35.33,
+  "lon": 25.14
+ },
+ "Ho Chi Minh City": {
+  "ko": "베트남 호찌민",
+  "region": "아시아",
+  "lat": 10.82,
+  "lon": 106.63
+ },
+ "Hong Kong": {
+  "ko": "홍콩",
+  "region": "아시아",
+  "lat": 22.28,
+  "lon": 114.17
+ },
+ "Hong Kong SAR": {
+  "ko": "홍콩",
+  "region": "아시아",
+  "lat": 22.28,
+  "lon": 114.16
+ },
+ "Honolulu": {
+  "ko": "미국 호놀룰루",
+  "region": "북미",
+  "lat": 21.31,
+  "lon": -157.86
+ },
+ "Huntington Beach": {
+  "ko": "미국 헌팅턴비치",
+  "region": "북미",
+  "lat": 33.66,
+  "lon": -118.0
+ },
+ "Kobe": {
+  "ko": "일본 고베",
+  "region": "아시아",
+  "lat": 34.69,
+  "lon": 135.18
+ },
+ "Kraków": {
+  "ko": "폴란드 크라쿠프",
+  "region": "유럽",
+  "lat": 50.06,
+  "lon": 19.94
+ },
+ "Kyoto": {
+  "ko": "일본 교토",
+  "region": "아시아",
+  "lat": 35.02,
+  "lon": 135.75
+ },
+ "Lille": {
+  "ko": "프랑스 릴",
+  "region": "유럽",
+  "lat": 50.63,
+  "lon": 3.06
+ },
+ "Limassol": {
+  "ko": "키프로스 리마솔",
+  "region": "유럽",
+  "lat": 34.68,
+  "lon": 33.04
+ },
+ "Linköping": {
+  "ko": "스웨덴 린셰핑",
+  "region": "유럽",
+  "lat": 58.41,
+  "lon": 15.62
+ },
+ "Lisbon": {
+  "ko": "포르투갈 리스본",
+  "region": "유럽",
+  "lat": 38.73,
+  "lon": -9.15
+ },
+ "Liverpool": {
+  "ko": "영국 리버풀",
+  "region": "유럽",
+  "lat": 53.41,
+  "lon": -2.98
+ },
+ "Long Beach": {
+  "ko": "미국 롱비치",
+  "region": "북미",
+  "lat": 33.77,
+  "lon": -118.19
+ },
+ "Los Angeles": {
+  "ko": "미국 로스앤젤레스",
+  "region": "북미",
+  "lat": 34.05,
+  "lon": -118.24
+ },
+ "Lucca": {
+  "ko": "이탈리아 루카",
+  "region": "유럽",
+  "lat": 43.84,
+  "lon": 10.5
+ },
+ "Macau": {
+  "ko": "마카오",
+  "region": "아시아",
+  "lat": 22.2,
+  "lon": 113.55
+ },
+ "Madrid": {
+  "ko": "스페인 마드리드",
+  "region": "유럽",
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "Malmö": {
+  "ko": "스웨덴 말뫼",
+  "region": "유럽",
+  "lat": 55.61,
+  "lon": 13.0
+ },
+ "Melbourne": {
+  "ko": "호주 멜버른",
+  "region": "오세아니아",
+  "lat": -37.81,
+  "lon": 144.96
+ },
+ "Mexico City": {
+  "ko": "멕시코 멕시코시티",
+  "region": "기타",
+  "lat": 19.43,
+  "lon": -99.13
+ },
+ "Milan": {
+  "ko": "이탈리아 밀라노",
+  "region": "유럽",
+  "lat": 45.46,
+  "lon": 9.19
+ },
+ "Montreal": {
+  "ko": "캐나다 몬트리올",
+  "region": "북미",
+  "lat": 45.51,
+  "lon": -73.59
+ },
+ "Montréal": {
+  "ko": "캐나다 몬트리올",
+  "region": "북미",
+  "lat": 45.51,
+  "lon": -73.59
+ },
+ "Naples": {
+  "ko": "이탈리아 나폴리",
+  "region": "유럽",
+  "lat": 40.85,
+  "lon": 14.27
+ },
+ "Neuchâtel": {
+  "ko": "스위스 뇌샤텔",
+  "region": "유럽",
+  "lat": 46.99,
+  "lon": 6.93
+ },
+ "New York City": {
+  "ko": "미국 뉴욕",
+  "region": "북미",
+  "lat": 40.71,
+  "lon": -74.01
+ },
+ "New York": {
+  "ko": "미국 뉴욕",
+  "region": "북미",
+  "lat": 40.71,
+  "lon": -74.01
+ },
+ "Nijmegen": {
+  "ko": "네덜란드 네이메헌",
+  "region": "유럽",
+  "lat": 51.84,
+  "lon": 5.85
+ },
+ "Osaka": {
+  "ko": "일본 오사카",
+  "region": "아시아",
+  "lat": 34.69,
+  "lon": 135.5
+ },
+ "Philadelphia": {
+  "ko": "미국 필라델피아",
+  "region": "북미",
+  "lat": 39.95,
+  "lon": -75.16
+ },
+ "Pittsburgh": {
+  "ko": "미국 피츠버그",
+  "region": "북미",
+  "lat": 40.44,
+  "lon": -80.0
+ },
+ "Prague": {
+  "ko": "체코 프라하",
+  "region": "유럽",
+  "lat": 50.09,
+  "lon": 14.42
+ },
+ "Providence": {
+  "ko": "미국 프로비던스",
+  "region": "북미",
+  "lat": 41.82,
+  "lon": -71.41
+ },
+ "Rabat": {
+  "ko": "모로코 라바트",
+  "region": "기타",
+  "lat": 34.01,
+  "lon": -6.83
+ },
+ "Rennes": {
+  "ko": "프랑스 렌",
+  "region": "유럽",
+  "lat": 48.11,
+  "lon": -1.67
+ },
+ "Renton": {
+  "ko": "미국 렌턴",
+  "region": "북미",
+  "lat": 47.48,
+  "lon": -122.22
+ },
+ "Reykjavik": {
+  "ko": "아이슬란드 레이캬비크",
+  "region": "유럽",
+  "lat": 64.14,
+  "lon": -21.9
+ },
+ "Rio de Janeiro": {
+  "ko": "브라질 리우데자네이루",
+  "region": "기타",
+  "lat": -22.91,
+  "lon": -43.18
+ },
+ "Rome": {
+  "ko": "이탈리아 로마",
+  "region": "유럽",
+  "lat": 41.89,
+  "lon": 12.51
+ },
+ "Salt Lake City": {
+  "ko": "미국 솔트레이크시티",
+  "region": "북미",
+  "lat": 40.76,
+  "lon": -111.89
+ },
+ "San Francisco": {
+  "ko": "미국 샌프란시스코",
+  "region": "북미",
+  "lat": 37.77,
+  "lon": -122.42
+ },
+ "San Jose": {
+  "ko": "미국 새너제이",
+  "region": "북미",
+  "lat": 37.34,
+  "lon": -121.89
+ },
+ "San Sebastian": {
+  "ko": "스페인 산세바스티안",
+  "region": "유럽",
+  "lat": 43.31,
+  "lon": -1.97
+ },
+ "Seattle": {
+  "ko": "미국 시애틀",
+  "region": "북미",
+  "lat": 47.61,
+  "lon": -122.33
+ },
+ "Sendai": {
+  "ko": "일본 센다이",
+  "region": "아시아",
+  "lat": 38.27,
+  "lon": 140.87
+ },
+ "Sentosa": {
+  "ko": "싱가포르",
+  "region": "아시아",
+  "lat": 1.25,
+  "lon": 103.83
+ },
+ "Seoul": {
+  "ko": "서울",
+  "region": "한국",
+  "lat": 37.57,
+  "lon": 126.98
+ },
+ "Shenyang": {
+  "ko": "중국 선양",
+  "region": "아시아",
+  "lat": 41.79,
+  "lon": 123.43
+ },
+ "Shenzhen": {
+  "ko": "중국 선전",
+  "region": "아시아",
+  "lat": 22.55,
+  "lon": 114.07
+ },
+ "Singapore": {
+  "ko": "싱가포르",
+  "region": "아시아",
+  "lat": 1.29,
+  "lon": 103.85
+ },
+ "Sydney": {
+  "ko": "호주 시드니",
+  "region": "오세아니아",
+  "lat": -33.87,
+  "lon": 151.21
+ },
+ "Taipa": {
+  "ko": "마카오",
+  "region": "아시아",
+  "lat": 22.16,
+  "lon": 113.56
+ },
+ "Tempe": {
+  "ko": "미국 템피",
+  "region": "북미",
+  "lat": 33.41,
+  "lon": -111.91
+ },
+ "Tokyo": {
+  "ko": "일본 도쿄",
+  "region": "아시아",
+  "lat": 35.69,
+  "lon": 139.69
+ },
+ "Toronto": {
+  "ko": "캐나다 토론토",
+  "region": "북미",
+  "lat": 43.65,
+  "lon": -79.38
+ },
+ "Turin": {
+  "ko": "이탈리아 토리노",
+  "region": "유럽",
+  "lat": 45.07,
+  "lon": 7.69
+ },
+ "Vancouver": {
+  "ko": "캐나다 밴쿠버",
+  "region": "북미",
+  "lat": 49.25,
+  "lon": -123.12
+ },
+ "Vienna": {
+  "ko": "오스트리아 빈",
+  "region": "유럽",
+  "lat": 48.21,
+  "lon": 16.37
+ },
+ "Wellington": {
+  "ko": "뉴질랜드 웰링턴",
+  "region": "오세아니아",
+  "lat": -41.29,
+  "lon": 174.78
+ },
+ "Łódź": {
+  "ko": "폴란드 우치",
+  "region": "유럽",
+  "lat": 51.77,
+  "lon": 19.47
+ },
+ "Online": {
+  "ko": "온라인",
+  "region": null,
+  "lat": null,
+  "lon": null
+ },
+ "Riviera Maya": {
+  "ko": "멕시코 리비에라마야",
+  "region": "북미",
+  "lat": 20.42,
+  "lon": -87.31
+ },
+ "Europe": {
+  "ko": "유럽 (도시 미정)",
+  "region": "유럽",
+  "lat": null,
+  "lon": null
+ }
+}

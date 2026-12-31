@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA065",
+ "current_name": "IEEE/ACM International Conference on Computer-Aided Design",
+ "status": "active",
+ "official_url": "https://iccad.com/2026",
+ "event": {
+  "year": 2026,
+  "dates": "November 8-12, 2026",
+  "place": "San Jose, California, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ICCAD Student Scholar Program",
+   "edition": 2026,
+   "url": "https://iccad.com/2026/student-scholar-program",
+   "quote": "Each award consists of reimbursements of various amounts, depending on many factors (e.g., traveling expenses), but will not exceed $1,000 USD.",
+   "amount": "will not exceed $1,000 USD",
+   "deadline": "2026-10-20"
+  },
+  {
+   "type": "travel",
+   "title": "CADathlon@ICCAD 2026",
+   "edition": 2026,
+   "url": "https://iccad.com/2026/cadathlon-at-iccad-2026",
+   "quote": "Partial or full travel grants are provided to qualifying students (through ICCAD Student Scholar Program Grant).",
+   "amount": null,
+   "deadline": "2026-10-09"
+  }
+ ],
+ "abbr": "ICCAD",
+ "name": "IEEE/ACM International Conference on Computer-Aided Design",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:36+0900",
+ "seconds": 20
+}

@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA076",
+ "current_name": "ACM Conference on Intelligent User Interfaces",
+ "status": "active",
+ "official_url": "https://iui.acm.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "February 8-11, 2027",
+  "place": "Helsinki, Finland"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers",
+   "edition": 2027,
+   "url": "https://iui.acm.org/2027/call-for-student-volunteers/",
+   "quote": "receive a complimentary conference registration and the same benefits as other conference attendees.",
+   "amount": null,
+   "deadline": "2026-12-16"
+  },
+  {
+   "type": "travel",
+   "title": "Gary Marsden Travel Awards (GMTA)",
+   "edition": 2027,
+   "url": "https://iui.acm.org/2027/travel-funding/",
+   "quote": "Those eligible to apply include undergraduate and graduate students, early-career researchers (e.g., within five years of graduation), and individuals experiencing financial hardship or lacking institutional support.",
+   "amount": null,
+   "deadline": "2027-01-09"
+  },
+  {
+   "type": "registration",
+   "title": "ACM IUI Student Grants",
+   "edition": 2027,
+   "url": "https://iui.acm.org/2027/student-grants/",
+   "quote": "We may only waive registration costs for students studying in countries other than the USA.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "workshop",
+   "title": "IUI 2027 Doctoral Consortium",
+   "edition": 2027,
+   "url": "https://iui.acm.org/2027/call-for-doctoral-consortium/",
+   "quote": "Complimentary/reduced conference registration will be available for DC participants under the condition that they agree to assist as Student Volunteers in the organization of the conference.",
+   "amount": null,
+   "deadline": "2026-10-19"
+  }
+ ],
+ "abbr": "IUI",
+ "name": "ACM International Conference on Intelligent User Interfaces",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:00+0900",
+ "seconds": 19
+}

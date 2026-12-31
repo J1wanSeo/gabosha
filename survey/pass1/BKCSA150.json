@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA150",
+ "current_name": "IEEE International Conference on Cloud Computing (CLOUD)",
+ "status": "active",
+ "official_url": "https://services.conferences.computer.org/2027/cloud-2027/",
+ "event": {
+  "year": 2027,
+  "dates": "5-9 July 2027",
+  "place": "Abu Dhabi, United Arab Emirates"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "WISC 2026 Scholarship Awards",
+   "edition": 2026,
+   "url": "https://services.conferences.computer.org/2026/wisc-scholarshps/",
+   "quote": "All scholarship awardees will be given a complimentary one-day registration pass to IEEE SERVICES 2026.",
+   "amount": "complimentary one-day registration pass",
+   "deadline": "2026-06-12"
+  },
+  {
+   "type": "volunteer",
+   "title": "Student Volunteering",
+   "edition": 2025,
+   "url": "https://services.conferences.computer.org/2025/student-volunteering/",
+   "quote": "The conference waives registration fees for student volunteers.",
+   "amount": "registration fees waived",
+   "deadline": null
+  }
+ ],
+ "abbr": "CLOUD",
+ "name": "IEEE International Conference on Cloud Computing",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:29+0900",
+ "seconds": 22
+}

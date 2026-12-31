@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA069",
+ "current_name": "USENIX Annual Technical Conference",
+ "status": "discontinued",
+ "official_url": "https://www.usenix.org/conference/atc25/",
+ "event": {
+  "year": 2025,
+  "dates": "July 7–9, 2025",
+  "place": "Boston, MA, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Grants",
+   "edition": 2025,
+   "url": "https://www.usenix.org/conference/atc25/grants",
+   "quote": "A limited number of student grants are available to help pay for travel, accommodations, and registration fees to enable full-time students to attend USENIX ATC '25.",
+   "amount": null,
+   "deadline": "2025-06-02"
+  }
+ ],
+ "abbr": "ATC",
+ "name": "USENIX Annual Technical Conference",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:34+0900",
+ "seconds": 18
+}

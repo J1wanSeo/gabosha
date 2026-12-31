@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA067",
+ "current_name": "International Conference on Parallel Architectures and Compilation Techniques",
+ "status": "active",
+ "official_url": "https://pact2026.github.io/",
+ "event": {
+  "year": 2026,
+  "dates": "October 19–22, 2026",
+  "place": "Chicago, Illinois, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "PACT 2026 Travel Support",
+   "edition": 2026,
+   "url": "https://pact2026.github.io/",
+   "quote": "PACT 2026 is pleased to offer travel support to students and early-career researchers who wish to attend the conference and its affiliated workshops.",
+   "amount": "Up to USD $800 for domestic participants studying or working in the United States; up to USD $1,400 for international participants.",
+   "deadline": "2026-09-30"
+  },
+  {
+   "type": "registration",
+   "title": "Student Support Available for PACT 2026",
+   "edition": 2026,
+   "url": "https://pact2026.github.io/",
+   "quote": "Thanks to support from SIGARCH, limited student support is available for PACT 2026.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "PACT",
+ "name": "International Conference on Parallel Architectures and Compilation Techniques",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:36+0900",
+ "seconds": 20
+}

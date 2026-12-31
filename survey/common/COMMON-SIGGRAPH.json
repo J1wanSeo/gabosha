@@ -1,0 +1,30 @@
+{
+ "code": "COMMON-SIGGRAPH",
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "SIGGRAPH 2027 Student Volunteer Program",
+   "edition": 2027,
+   "covers": "SIGGRAPH 2027",
+   "url": "https://s2027.siggraph.org/program/student-volunteers/",
+   "quote": "In exchange for their service, professionalism, and enthusiasm, Student Volunteers receive a full conference registration pass for the conference, networking opportunities, and a number of exclusive Student Volunteer-only benefits.",
+   "amount": "full conference registration pass",
+   "deadline": "2027-02-09"
+  },
+  {
+   "type": "travel",
+   "title": "EG Widening Participation Scholarships",
+   "edition": null,
+   "covers": "Eurographics 행사·워크숍",
+   "url": "https://www.eg.org/wp/eg-widening-participation-scholarships/",
+   "quote": "These scholarships will cover the cost associated with registration and a stipend for attending the event.",
+   "amount": "€250 for attendees travelling up to 3000 km (e.g. within Europe); €1,000 for attendees travelling more than 3000 km.",
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGGRAPH",
+ "name": "ACM SIGGRAPH, SIGMM, Eurographics의 학생 지원과 학생 자원봉사",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:20+0900",
+ "seconds": 23
+}

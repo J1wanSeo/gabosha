@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA101",
+ "current_name": "IEEE International Requirements Engineering Conference",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/re-2027",
+ "event": {
+  "year": 2027,
+  "dates": "August 23-27, 2027",
+  "place": "Milan, Italy"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2027,
+   "url": "https://conf.researchr.org/track/RE-2027/RE-2027-student-volunteers",
+   "quote": "Complimentary registration to the main conference and workshops. Volunteers who are authors in any track must be registered in their track. Free registration is provided only for non-authors.",
+   "amount": "Complimentary registration to the main conference and workshops",
+   "deadline": "2027-05-22"
+  }
+ ],
+ "abbr": "RE",
+ "name": "IEEE International Requirements Engineering Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:44+0900",
+ "seconds": 19
+}

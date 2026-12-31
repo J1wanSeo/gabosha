@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA040",
+ "current_name": "ACM Conference on Computer-Supported Cooperative Work and Social Computing",
+ "status": "active",
+ "official_url": "https://cscw.acm.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "October 16-20, 2027",
+  "place": "Philadelphia, PA, USA"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "STUDENT VOLUNTEERS",
+   "edition": 2026,
+   "url": "https://cscw.acm.org/2026/sv.html",
+   "quote": "You do not need to have a paper accepted to participate.",
+   "amount": "Free conference registration",
+   "deadline": "2026-06-01"
+  }
+ ],
+ "abbr": "CSCW",
+ "name": "ACM Conference on Computer-Supported Cooperative Work",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:19+0900",
+ "seconds": 20
+}

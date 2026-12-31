@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA115",
+ "current_name": "International Conference on Functional Programming",
+ "status": "active",
+ "official_url": "https://icfp27.sigplan.org/",
+ "event": {
+  "year": 2027,
+  "dates": "September 26 – October 1, 2027",
+  "place": "Nijmegen, Netherlands"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGPLAN Professional Activities Committee (PAC) student funding",
+   "edition": 2027,
+   "url": "https://www.sigplan.org/PAC/",
+   "quote": "Travel expenses (including airfare, shared accommodation, taxi/cab/shuttle, meals (only if not provided by the event), registration, mileage, and parking) at a SIGPLAN sponsored conference where the applicant is to present a paper, is co-author of a paper on the program, or is participating in a student poster session.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "workshop",
+   "title": "PLMW @ ICFP 2026 student scholarship",
+   "edition": 2026,
+   "url": "https://icfp26.sigplan.org/home/PLMW-ICFP-2026",
+   "quote": "These scholarships can cover expenses (airfare, hotel, and registration fees) for attendance at both the workshop and the ICFP conference.",
+   "amount": null,
+   "deadline": "2026-06-30"
+  },
+  {
+   "type": "volunteer",
+   "title": "ICFP Volunteers",
+   "edition": 2026,
+   "url": "https://icfp26.sigplan.org/track/icfp-2026-icfp-volunteers",
+   "quote": "The Volunteer Program helps more people attend the ICFP conference by covering conference fees, but not travel or lodging expenses, in exchange for your help with the conference organization.",
+   "amount": "A Complimentary Conference Registration",
+   "deadline": "2026-07-03"
+  }
+ ],
+ "abbr": "ICFP",
+ "name": "International Conference on Functional Programming",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:40+0900",
+ "seconds": 27
+}

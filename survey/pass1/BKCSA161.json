@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA161",
+ "current_name": "IEEE International Symposium on Mixed and Augmented Reality",
+ "status": "active",
+ "official_url": "https://www.ieeeismar.net/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "October 11–15, 2027",
+  "place": "Kobe, Japan"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student travel support",
+   "edition": 2027,
+   "url": "https://www.ieeeismar.net/2027/sponsorship/",
+   "quote": "In addition to conference operations, sponsorship funds will support student travel and accessibility measures such as sign language interpretation.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "registration",
+   "title": "Diversity, Equity, Inclusion, and Accessibility (DEIA) Grants",
+   "edition": 2026,
+   "url": "https://www.ieeeismar.net/2026/DEIA-grant/",
+   "quote": "Applications are welcome from:",
+   "amount": null,
+   "deadline": "2026-08-12"
+  },
+  {
+   "type": "volunteer",
+   "title": "Student Volunteer (SV)",
+   "edition": 2026,
+   "url": "https://www.ieeeismar.net/2026/call-for-student-volunteers/",
+   "quote": "In recognition of your contribution, student volunteers will receive conference benefits, including a registration fee waiver (see details below).",
+   "amount": "Student registration waiver",
+   "deadline": "2026-07-15"
+  }
+ ],
+ "abbr": "ISMAR",
+ "name": "IEEE International Symposium on Mixed and Augmented Reality",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:10+0900",
+ "seconds": 22
+}

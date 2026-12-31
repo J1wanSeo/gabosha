@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA090",
+ "current_name": "European Chapter of the Association for Computational Linguistics (EACL)",
+ "status": "active",
+ "official_url": "https://2027.eacl.org/",
+ "event": {
+  "year": 2027,
+  "dates": "March 9–14, 2027",
+  "place": "Athens, Greece"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers",
+   "edition": 2027,
+   "url": "https://2027.eacl.org/calls/student-volunteers/",
+   "quote": "In exchange for a minimum of 10 hours of service, students receive free registration to the main conference (including the ACL membership fee of the current year and paper registration fee if applicable), workshops and tutorials, and social events.",
+   "amount": null,
+   "deadline": "2027-01-10"
+  },
+  {
+   "type": "travel",
+   "title": "Call for Diversity, Equity & Inclusion Subsidies",
+   "edition": 2027,
+   "url": "https://2027.eacl.org/calls/d-i-subsidies/",
+   "quote": "EACL 2027 is providing Diversity, Equity & Inclusion (DEI) funds for registration, caregiving, bandwidth, travel, accommodation, and VPN subsidies.",
+   "amount": null,
+   "deadline": "2027-01-10"
+  },
+  {
+   "type": "registration",
+   "title": "Call for Virtual Registration Subsidies for Non-Authors",
+   "edition": 2027,
+   "url": "https://2027.eacl.org/calls/virtual-subsidies/",
+   "quote": "Discounted/sliding scale virtual registration is intended to make ACL events accessible to researchers who otherwise would be unable to participate.",
+   "amount": null,
+   "deadline": "2027-02-01"
+  },
+  {
+   "type": "workshop",
+   "title": "Call for Student Research Workshop (SRW) Grants",
+   "edition": 2027,
+   "url": "https://2027.eacl.org/calls/srw-grants/",
+   "quote": "The EACL 2027 Student Research Workshop (SRW) offers a limited number of grants to help students cover the costs of attending the SRW.",
+   "amount": null,
+   "deadline": "2027-01-21"
+  }
+ ],
+ "abbr": "EACL",
+ "name": "European Association for Computational Linguistics",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:02+0900",
+ "seconds": 22
+}

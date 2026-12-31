@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA013",
+ "current_name": "ACM International Conference on Architectural Support for Programming Languages and Operating Systems",
+ "status": "active",
+ "official_url": "https://www.asplos-conference.org/asplos2027/",
+ "event": {
+  "year": 2027,
+  "dates": "April 11-15, 2027",
+  "place": "Heraklion, Crete, Greece"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://www.asplos-conference.org/asplos2026/student-travel-grants/",
+   "quote": "We will reimburse travel expenses (Flight, Hotel, Taxi, Cab, Shuttle, Meals, Mileage, Parking) and will not reimburse registration fees.",
+   "amount": null,
+   "deadline": "2026-03-02"
+  }
+ ],
+ "abbr": "ASPLOS",
+ "name": "Architectural Support for Programming Languages and Operating Systems",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:32:58+0900",
+ "seconds": 20
+}

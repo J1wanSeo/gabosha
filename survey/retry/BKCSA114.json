@@ -1,0 +1,19 @@
+{
+ "code": "BKCSA114",
+ "items": [
+  {
+   "type": "registration",
+   "title": "Diversity, Equity and Inclusion Student Participation Award",
+   "edition": 2025,
+   "url": "https://edbticdt2025.upc.edu/?contents=di_award.html",
+   "quote": "We will grant 5 awards for attending the conference. The grants award free registration for the winner; the rest of the travel expenses are not included.",
+   "amount": "free registration",
+   "deadline": "2025-02-03"
+  }
+ ],
+ "abbr": "EDBT",
+ "name": "International Conference on Extending Database Technology",
+ "bk_if": 2,
+ "asked_at": "2026-12-28T14:45:17+0900",
+ "seconds": 13
+}

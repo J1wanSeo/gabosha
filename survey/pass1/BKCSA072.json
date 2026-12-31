@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA072",
+ "current_name": "International Symposium on Computational Geometry (SoCG)",
+ "status": "renamed",
+ "official_url": "https://cgweek27.computational-geometry.org/",
+ "event": {
+  "year": 2027,
+  "dates": "Mon June 21 – Fri June 25",
+  "place": "Bengaluru, India"
+ },
+ "items": [],
+ "abbr": "SoCG",
+ "name": "(ACM) Annual Symposium on Computational Geometry",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:36:54+0900",
+ "seconds": 19
+}

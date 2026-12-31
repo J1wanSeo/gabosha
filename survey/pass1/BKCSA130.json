@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA130",
+ "current_name": "ACM NOSSDAV (Workshop on Network and Operating System Support for Digital Audio and Video)",
+ "status": "active",
+ "official_url": "https://nossdav.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "April 2nd 2027",
+  "place": "Ghent, Belgium"
+ },
+ "items": [],
+ "abbr": "NOSSDAV",
+ "name": "ACM Network and Operating System Support for Digital Audio and Video",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:32+0900",
+ "seconds": 29
+}

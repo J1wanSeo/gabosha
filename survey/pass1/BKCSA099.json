@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA099",
+ "current_name": "IEEE International Conference on Web Services (ICWS)",
+ "status": "active",
+ "official_url": "https://services.conferences.computer.org/2027/icws-2027/icws-cfp/",
+ "event": {
+  "year": 2027,
+  "dates": "5-9 July 2027",
+  "place": "Abu Dhabi, United Arab Emirates"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteering",
+   "edition": 2025,
+   "url": "https://services.conferences.computer.org/2025/student-volunteering/",
+   "quote": "The conference waives registration fees for student volunteers.",
+   "amount": "registration fees waived",
+   "deadline": null
+  }
+ ],
+ "abbr": "ICWS",
+ "name": "IEEE International Conference on Web Services",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:24+0900",
+ "seconds": 23
+}

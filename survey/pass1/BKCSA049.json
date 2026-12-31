@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA049",
+ "current_name": "ACM Symposium on Parallelism in Algorithms and Architectures",
+ "status": "active",
+ "official_url": "https://spaa.acm.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 5-11, 2027",
+  "place": "Atlanta, GA, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://spaa.acm.org/2024-nsf-student-travel-grant/",
+   "quote": "Since the total funding is limited, each award will cover only a portion of the student’s expenses.",
+   "amount": null,
+   "deadline": "2026-05-22"
+  }
+ ],
+ "abbr": "SPAA",
+ "name": "ACM Symposium on Parallelism in Algorithms and Architectures",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:38+0900",
+ "seconds": 17
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA066",
+ "current_name": "International Conference on emerging Networking EXperiments and Technologies (CoNEXT)",
+ "status": "active",
+ "official_url": "https://conferences.sigcomm.org/co-next/2027/",
+ "event": {
+  "year": 2027,
+  "dates": null,
+  "place": null
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ACM CoNEXT 2026 Student Travel Grants",
+   "edition": 2026,
+   "url": "https://conext26travel.hotcrp.com/",
+   "quote": "The ACM CoNEXT 26 Travel Grant Program helps junior researchers participate in the conference in person by partially funding the travel costs for those who would otherwise be unable to attend.",
+   "amount": null,
+   "deadline": "2026-09-28"
+  }
+ ],
+ "abbr": "CoNEXT",
+ "name": "International Conference on emerging Networking EXperiments and Technologies",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:53+0900",
+ "seconds": 37
+}

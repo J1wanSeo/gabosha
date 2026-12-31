@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA010",
+ "current_name": "ACM Symposium on Operating Systems Principles",
+ "status": "active",
+ "official_url": "https://sosp.org/",
+ "event": {
+  "year": 2027,
+  "dates": "Nov 30-Dec 3",
+  "place": "Vancouver, BC Canada"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Student Scholarship",
+   "edition": 2026,
+   "url": "https://sigops.org/s/conferences/sosp/2026/grant.html",
+   "quote": "Each scholarship covers only the SOSP conference registration.",
+   "amount": "SOSP conference registration",
+   "deadline": "2026-08-01"
+  }
+ ],
+ "abbr": "SOSP",
+ "name": "ACM Symposium on Operating Systems Principles",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:32:57+0900",
+ "seconds": 18
+}

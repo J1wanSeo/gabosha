@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA061",
+ "current_name": "IEEE International Conference on Data Mining",
+ "status": "active",
+ "official_url": "https://icdm2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": "15–18 November 2027",
+  "place": "Brisbane, Australia"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://icdm2026.neu.edu.cn/CallforStudentTravelGrants/list.htm",
+   "quote": "An accepted ICDM main-track or workshop paper is welcome but is not a strict eligibility requirement.",
+   "amount": "up to five nights of accommodation at the official conference hotel",
+   "deadline": "2026-10-14"
+  }
+ ],
+ "abbr": "ICDM",
+ "name": "IEEE International Conference on Data Mining",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:11+0900",
+ "seconds": 22
+}

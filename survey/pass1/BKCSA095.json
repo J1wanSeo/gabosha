@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA095",
+ "current_name": "European Symposium on Programming (ESOP)",
+ "status": "active",
+ "official_url": "https://www.etaps.org/2027/esop/",
+ "event": {
+  "year": 2027,
+  "dates": "April 12–15, 2027",
+  "place": "Copenhagen, Denmark"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "ETAPS 2026 Student scholarship — registration fee waiver",
+   "edition": 2026,
+   "url": "https://www.etaps.org/2026/registration/",
+   "quote": "The first is a registration fee waiver, i.e., the scholarship means a free registration.",
+   "amount": "free registration",
+   "deadline": "2026-03-05"
+  },
+  {
+   "type": "travel",
+   "title": "ETAPS 2026 Student scholarship — travel grant",
+   "edition": 2026,
+   "url": "https://www.etaps.org/2026/registration/",
+   "quote": "Further, we also offer a number of travel grants for the amount of €750 to support travel and accommodation in Turin and participation to ETAPS.",
+   "amount": "€750",
+   "deadline": "2026-03-05"
+  }
+ ],
+ "abbr": "ESOP",
+ "name": "European Symposium on Programming",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:15+0900",
+ "seconds": 19
+}

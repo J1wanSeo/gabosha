@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA100",
+ "current_name": "IEEE International Parallel and Distributed Processing Symposium",
+ "status": "active",
+ "official_url": "https://www.ipdps.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 1-5, 2027",
+  "place": "Seattle, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "IPDPS 2026 Student Travel Grants",
+   "edition": 2026,
+   "url": "https://www.ipdps.org/ipdps2026/2026-student-travel.html",
+   "quote": "A limited number of travel assistance grants are available for all IPDPS student authors and PhD Forum participants, courtesy of IPDPS sponsor TCPP, the IEEE Computer Society Technical Committee on Parallel Processing.",
+   "amount": "a portion of the anticipated expenses",
+   "deadline": "2026-04-08"
+  }
+ ],
+ "abbr": "IPDPS",
+ "name": "IEEE International Parallel and Distributed Processing Symposium",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:23+0900",
+ "seconds": 21
+}

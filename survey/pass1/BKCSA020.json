@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA020",
+ "current_name": "IEEE Symposium on Foundations of Computer Science",
+ "status": "active",
+ "official_url": "https://focs.computer.org/2026/",
+ "event": {
+  "year": 2026,
+  "dates": "November 8–11, 2026",
+  "place": "New York, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel Awards for Students and Postdoctoral Fellows",
+   "edition": 2026,
+   "url": "https://focs.computer.org/2026/travel-support/",
+   "quote": "Travel awards are intended for students who are short on funds, and will include a registration fee waiver, and, based on funding availability, accommodation for the duration of the conference.",
+   "amount": "registration fee waiver, and, based on funding availability, accommodation for the duration of the conference",
+   "deadline": "2026-09-19"
+  }
+ ],
+ "abbr": "FOCS",
+ "name": "IEEE Symposium on Foundations of Computer Science",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:51+0900",
+ "seconds": 16
+}

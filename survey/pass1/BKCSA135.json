@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA135",
+ "current_name": "ACM Asia Conference on Computer and Communications Security (ASIACCS)",
+ "status": "active",
+ "official_url": "https://asiaccs2027.cityu.edu.mo/home/",
+ "event": {
+  "year": 2027,
+  "dates": "12-16 July 2027",
+  "place": "Macau, China"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Financial Support",
+   "edition": 2026,
+   "url": "https://asiaccs2026.cse.iitkgp.ac.in/financial-support/",
+   "quote": "Limited financial support will be available to prospective registrants who are unable to obtain funding to register for and attend the conference.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "ASIACCS",
+ "name": "ACM Symposium on Information, Computer and Communications Security",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:45+0900",
+ "seconds": 17
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가보샤: 논문이 없어도 갈 수 있는 국제학회</title>
+<meta name="description" content="BK21 우수국제학술대회에서 찾은 학생 여비, 등록비, 자원봉사 지원. 공식 페이지 문장으로 확인함.">
+<link rel="icon" href="{{ICON}}">
+<style>{{FONTS}}
+{{CSS}}</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">{{LOGO}}<a href="#how">조사 방법</a></header>
+  <div class="main">
+    <main>
+      <div class="lead">
+        <h1>논문이 없어도 갈&nbsp;수&nbsp;있는 국제학회</h1>
+        <p>BK21 컴퓨터 학회 {{N_CONF}}곳 전부 조사 / 논문 없이 가능한 지원 {{N_SHOW}}개 / 공식 문장으로 확인</p>
+      </div>
+      <form class="filters" onsubmit="return false">
+        <fieldset><legend class="name">논문</legend><span class="pick"><label><input type="radio" name="paper" value="no" checked><span>없음</span></label><label><input type="radio" name="paper" value="yes"><span>있음</span></label></span></fieldset>
+        <fieldset><legend class="name">전공</legend><span class="pick"><label><input type="radio" name="major" value="" checked><span>전체</span></label><label><input type="radio" name="major" value="all"><span>비전공 가능</span></label></span></fieldset>
+        <fieldset><legend class="name">학년</legend><span class="pick"><label><input type="radio" name="level" value="" checked><span>전체</span></label><label><input type="radio" name="level" value="ug"><span>학부</span></label><label><input type="radio" name="level" value="ms"><span>석사</span></label><label><input type="radio" name="level" value="phd"><span>박사</span></label></span></fieldset>
+        <fieldset><legend class="name">시기</legend><span class="pick"><label><input type="radio" name="when" value="" checked><span>전체</span></label><label><input type="radio" name="when" value="vac"><span>방학 중</span></label><label><input type="radio" name="when" value="noexam"><span>시험 기간 제외</span></label></span></fieldset>
+        <fieldset><legend class="name">지원</legend><span class="pick"><label><input type="radio" name="get" value="" checked><span>전체</span></label><label><input type="radio" name="get" value="t"><span>여비</span></label><label><input type="radio" name="get" value="r"><span>등록비</span></label></span></fieldset>
+        <div class="where">
+          <label><span class="name">지역</span><select name="region"><option value="">전체</option></select></label>
+          <label><span class="name">분야</span><select name="area"><option value="">전체</option></select></label>
+        </div>
+      </form>
+      <p class="hint" aria-live="polite"></p>
+      <p class="legend got"><i class="half">여비</i>일부만 지원</p>
+      <div id="list"></div>
+    </main>
+    <aside class="side"><canvas class="globe" aria-hidden="true"></canvas><div class="info"></div></aside>
+  </div>
+  <section class="how" id="how">
+    <h2>조사 방법</h2>
+    <ol>
+      <li><b>찾기</b>ChatGPT Edu, 웹 검색<span>학회 {{N_CONF}}곳 → 지원 {{N_ITEM}}개</span></li>
+      <li><b>대조</b>코드로 공식 문장 확인<span>{{N_ITEM}}개 → {{N_OK}}개 통과</span></li>
+      <li><b>두 번 읽기</b>ChatGPT Edu, 검색 끔<span>두 답 {{N_AGREE}}% 일치</span></li>
+      <li><b>원문 확인</b>답이 갈린 곳 다시 읽기<span>{{N_FIXED}}개 수정. {{HUMAN}}</span></li>
+    </ol>
+    <dl class="note">
+      <dt>마감</dt><dd>공고에 적힌 날짜. 신청 전 공식 페이지 재확인</dd>
+      <dt>방학</dt><dd>서울대 학사일정 기준. 2027학년도는 발표 전이라 추정: {{TERMS}}</dd>
+      <dt>시험 기간</dt><dd>서울대 시험 기간 셔틀 운행일 기준 (중간 7–9주차, 기말은 마지막 2–3주). 수업마다 다름</dd>
+      <dt>자료</dt><dd>{{DATE}} 확인. 지도 Natural Earth, 도시 좌표 GeoNames(CC BY 4.0), 글꼴 Wanted Sans(OFL)</dd>
+    </dl>
+  </section>
+</div>
+<script>
+const DATA = {{DATA}};
+const LAND = {{LAND}};
+{{GLOBE}}
+{{APP}}
+</script>
+</body>
+</html>

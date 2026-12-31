@@ -1,0 +1,32 @@
+{
+ "batch": 45,
+ "tokens": 3593,
+ "results": [
+  {
+   "id": "COMMON-USENIX-1",
+   "student": "yes",
+   "paper": "not_needed",
+   "paper_stated": false,
+   "paper_quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "country": "no_limit_seen",
+   "country_quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "level": "any_student",
+   "level_quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "other_funds": "not_allowed",
+   "other_funds_quote": "Only apply for a grant if you have no other source of funding to attend the conference, such as support from your employer or university.",
+   "gives_ko": "등록비, 여비, 숙박비",
+   "condition_ko": "인가 대학 전일제 학생",
+   "condition_quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "submit_ko": "지도교수 확인서",
+   "submit_quote": "Applicants for student grants must have their advisor complete the Faculty Advisor’s Statement, linked in the application.",
+   "quote_ko": "USENIX 학생 지원금은 인가 기관의 전일제 학생에게 등록비와 여비·숙박비를 지원함",
+   "paper_quote_ok": true,
+   "country_quote_ok": true,
+   "level_quote_ok": true,
+   "other_funds_quote_ok": true,
+   "condition_quote_ok": true,
+   "submit_quote_ok": true
+  }
+ ],
+ "missing": []
+}

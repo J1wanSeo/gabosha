@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA097",
+ "current_name": "IEEE International Conference on Network Protocols",
+ "status": "active",
+ "official_url": "https://icnp26.cs.ucr.edu/",
+ "event": {
+  "year": 2026,
+  "dates": "October 05-08, 2026",
+  "place": "Tempe, Arizona, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ICNP 2026 Call for Travel Grant Applications",
+   "edition": 2026,
+   "url": "https://icnp26.cs.ucr.edu/travelgrant.html",
+   "quote": "The purpose of the Travel Grant Program of IEEE ICNP 2026 is to encourage both US-based and international junior researchers' in-person participation in the conference by partially funding the travel costs for those who would otherwise be unable to attend.",
+   "amount": null,
+   "deadline": "2026-08-30"
+  }
+ ],
+ "abbr": "ICNP",
+ "name": "IEEE International Conference on Network Protocols",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:17+0900",
+ "seconds": 17
+}

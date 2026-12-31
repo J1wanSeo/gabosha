@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA187",
+ "current_name": "Symposium on Usable Privacy and Security (SOUPS)",
+ "status": "active",
+ "official_url": "https://www.usenix.org/conference/soups2027",
+ "event": {
+  "year": 2027,
+  "dates": "August 8–10, 2027",
+  "place": "Denver, CO, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Grants",
+   "edition": 2025,
+   "url": "https://www.usenix.org/conference/soups2025/grants",
+   "quote": "A limited number of student grants are available to help pay for travel, accommodations, and registration fees to enable full-time students to attend SOUPS 2025.",
+   "amount": null,
+   "deadline": "2025-07-07"
+  }
+ ],
+ "abbr": "SOUPS",
+ "name": "Symposium On Usable Privacy and Security",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:46:03+0900",
+ "seconds": 24
+}

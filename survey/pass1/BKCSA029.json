@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA029",
+ "current_name": "IEEE/ACM International Conference on Software Engineering (ICSE)",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/icse-2027/",
+ "event": {
+  "year": 2027,
+  "dates": "Sun 25 April - Sat 1 May 2027",
+  "place": "Dublin, Ireland"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2027,
+   "url": "https://conf.researchr.org/track/icse-2027/icse-2027-student-volunteers",
+   "quote": "Access to the 7 days of the conference, formally registered to the main conference only (including social events and meals)",
+   "amount": null,
+   "deadline": "2027-01-08"
+  },
+  {
+   "type": "travel",
+   "title": "SIGSOFT CAPS Travel Support for ICSE 2027",
+   "edition": 2027,
+   "url": "https://conf.researchr.org/attending/icse-2027/travel-support",
+   "quote": "Due to the limited budget of CAPS and oftentimes a large number of qualified applicants, CAPS can provide only partial support for attendance.",
+   "amount": null,
+   "deadline": "2026-12-20"
+  },
+  {
+   "type": "workshop",
+   "title": "Student Mentoring Workshop (SMeW)",
+   "edition": 2027,
+   "url": "https://conf.researchr.org/track/icse-2027/icse-2027-student-mentoring-workshop--smew-",
+   "quote": "To help support some students in attending the workshop in person, some funding may be available to defray registration and travel costs.",
+   "amount": null,
+   "deadline": "2026-12-03"
+  }
+ ],
+ "abbr": "ICSE",
+ "name": "International Conference on Software Engineering",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:20+0900",
+ "seconds": 21
+}

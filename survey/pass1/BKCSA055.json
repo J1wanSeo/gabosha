@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA055",
+ "current_name": "ACM-SIAM Symposium on Discrete Algorithms",
+ "status": "active",
+ "official_url": "https://www.siam.org/conferences-events/siam-conferences/soda27",
+ "event": {
+  "year": 2027,
+  "dates": "January 24–27, 2027",
+  "place": "Philadelphia, U.S."
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SODA27 sponsorship funding",
+   "edition": 2027,
+   "url": "https://www.siam.org/conferences-events/siam-conferences/soda27/program/student-information/",
+   "quote": "SIAM Student Travel Awards are not available, however, sponsorship funding is now available.",
+   "amount": null,
+   "deadline": "2026-10-26"
+  }
+ ],
+ "abbr": "SODA",
+ "name": "ACM-SIAM Symposium on Discrete Algorithms",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:49+0900",
+ "seconds": 16
+}

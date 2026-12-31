@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA172",
+ "current_name": "International Conference on Artificial Intelligence and Statistics",
+ "status": "active",
+ "official_url": "https://virtual.aistats.org/Conferences/2027",
+ "event": {
+  "year": 2027,
+  "dates": "May 3rd - 6th, 2027",
+  "place": "Montreal, Canada"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Call for Financial Aid",
+   "edition": 2026,
+   "url": "https://virtual.aistats.org/Conferences/2026/CallForFinancialAid",
+   "quote": "Registration fee waivers may be allocated based on several factors, including support for underrepresented groups and student authors, with higher preference given to student authors from economically disadvantaged countries.",
+   "amount": null,
+   "deadline": "2026-03-19"
+  }
+ ],
+ "abbr": "AISTATS",
+ "name": "International Conference on Artificial Intelligence and Statistics",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:45+0900",
+ "seconds": 17
+}

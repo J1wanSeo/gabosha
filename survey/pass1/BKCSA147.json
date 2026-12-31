@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA147",
+ "current_name": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+ "status": "active",
+ "official_url": "https://ieeebibm.org/",
+ "event": {
+  "year": 2026,
+  "dates": "December 1-4",
+  "place": "Dallas, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Awards",
+   "edition": 2026,
+   "url": "https://www3.cs.stonybrook.edu/~bibm2026/Studenttravelawards.html",
+   "quote": "Thanks to generous support from the U.S. National Science Foundation (NSF) and other sponsors, IEEE BIBM 2026 will offer approximately 60 Student Travel Awards, with each award providing up to US$800 in travel support.",
+   "amount": "up to US$800",
+   "deadline": "2026-11-08"
+  },
+  {
+   "type": "registration",
+   "title": "Student Travel Award",
+   "edition": 2026,
+   "url": "https://www3.cs.stonybrook.edu/~bibm2026/CallforDoctoralForumPapers.html",
+   "quote": "Registration fees may be waived for travel awardees, and travel expenses may be partially reimbursed depending on available funding, conference policy, and the number of recipients.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "BIBM",
+ "name": "IEEE Conference on Bioinformatics and Biomedicine",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:13+0900",
+ "seconds": 19
+}

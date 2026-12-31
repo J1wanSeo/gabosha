@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA159",
+ "current_name": "IEEE International Conference on Software Testing, Verification and Validation",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/icst-2027",
+ "event": {
+  "year": 2027,
+  "dates": "Mon 17 - Fri 21 May 2027",
+  "place": "San Sebastian, Spain"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Diversity and Inclusion Plan — travel grants",
+   "edition": 2027,
+   "url": "https://conf.researchr.org/attending/icst-2027/diversity-and-inclusion-plan",
+   "quote": "Offer travel grants and reduced registration fees for students and underrepresented groups.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/track/icst-2026/icst-2026-student-volunteers",
+   "quote": "For student volunteers who are attending the conference, registration is covered in full (including the doctoral symposium).",
+   "amount": null,
+   "deadline": "2026-03-20"
+  }
+ ],
+ "abbr": "ICST",
+ "name": "IEEE International Conference on Software Testing, Verification and Validation",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:04+0900",
+ "seconds": 18
+}

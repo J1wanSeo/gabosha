@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA082",
+ "current_name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS)",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/models-2027",
+ "event": {
+  "year": 2027,
+  "dates": "Sun 26 September - Fri 1 October 2027",
+  "place": "Budapest, Hungary"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/track/models-2026/models-2026-student-volunteers",
+   "quote": "Free registration for the full conference week, incl. main conference & satellite events",
+   "amount": "Free registration for the full conference week, incl. main conference & satellite events",
+   "deadline": "2026-07-15"
+  },
+  {
+   "type": "travel",
+   "title": "CAPS program",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/attending/models-2026/registration",
+   "quote": "The CAPS program offers reimbursement for students and professional who attend the MODELS 2026 conference.",
+   "amount": "up to USD 900 in travel support",
+   "deadline": "2026-07-29"
+  }
+ ],
+ "abbr": "MODELS",
+ "name": "ACM/IEEE International Conference on Model Driven Engineering Languages and Systems",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:21+0900",
+ "seconds": 23
+}

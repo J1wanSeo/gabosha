@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA064",
+ "current_name": "IEEE/ACM International Conference on Automated Software Engineering",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/ase-2027",
+ "event": {
+  "year": 2027,
+  "dates": "Sun 24 - Thu 28 October 2027",
+  "place": "El Paso, Texas, United States"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ACM SIGSOFT Travel Support",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/attending/rssr-2026/Travel-Support",
+   "quote": "We are pleased to announce that ASE 2026 will provide travel support for attending the conference, thanks to ACM SIGSOFT and ACM SIGAI .",
+   "amount": null,
+   "deadline": "2026-07-22"
+  },
+  {
+   "type": "travel",
+   "title": "ACM SIGAI Travel Support",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/attending/rssr-2026/Travel-Support",
+   "quote": "We are pleased to announce that ASE 2026 will provide travel support for attending the conference, thanks to ACM SIGSOFT and ACM SIGAI .",
+   "amount": null,
+   "deadline": "2026-08-03"
+  },
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/track/ase-2026/ase-2026-student-volunteers",
+   "quote": "The Student Volunteer program is a chance for students to participate in the conference whilst assisting us in preparing and running the events. In return, volunteers are granted free registration.",
+   "amount": null,
+   "deadline": "2026-07-24"
+  }
+ ],
+ "abbr": "ASE",
+ "name": "IEEE/ACM International Conference on Automated Software Engineering",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:39+0900",
+ "seconds": 23
+}

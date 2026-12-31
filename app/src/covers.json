@@ -1,0 +1,544 @@
+{
+ "BKCSA003-1": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "금액 미표기",
+  "q": "If you requested support for registration, we cover this through a complimentary code or refund if you have already paid."
+ },
+ "BKCSA076-2": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "금액 미표기",
+  "u": "https://sigchi.org/resources/gary-marsden-travel-awards/",
+  "q": "If you requested support for registration, we cover this through a complimentary code or refund if you have already paid."
+ },
+ "BKCSA081-2": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "금액 미표기",
+  "u": "https://sigchi.org/resources/gary-marsden-travel-awards/",
+  "q": "If you requested support for registration, we cover this through a complimentary code or refund if you have already paid."
+ },
+ "BKCSA128-4": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "금액 미표기",
+  "u": "https://sigchi.org/resources/gary-marsden-travel-awards/",
+  "q": "If you requested support for registration, we cover this through a complimentary code or refund if you have already paid."
+ },
+ "BKCSA005-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "",
+  "q": "The grants can cover any travel expenses, such as airfare/shuttle, hotel, and meals."
+ },
+ "BKCSA005-2": {
+  "got": [
+   "여비"
+  ],
+  "much": "다른 대륙 $1,200",
+  "q": "It covers $600 for in-continent travel and $1200 for travel between continents."
+ },
+ "BKCSA129-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "",
+  "q": "The grants can cover any travel expenses, such as airfare/shuttle, hotel, and meals."
+ },
+ "BKCSA020-1": {
+  "got": [
+   "등록비"
+  ],
+  "much": "예산에 따라 숙박도",
+  "q": "will include a registration fee waiver, and, based on funding availability, accommodation for the duration of the conference"
+ },
+ "BKCSA021-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "최대 $1,500",
+  "q": "We will reimburse registration costs and partial travel expenses (hotel, transportation, and meals) for a total of up to $1,500"
+ },
+ "BKCSA023-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "Awards may support conference registration, airfare, lodging, and local ground transportation"
+ },
+ "BKCSA029-2": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "일부",
+  "q": "CAPS travel support can be used for reimbursing flight, hotel, taxi / cab, shuttle, meals, mileage, and parking, and shall NOT be used for reimbursing other expenses (in particular, conference registration)"
+ },
+ "BKCSA009-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "일부",
+  "u": "https://conf.researchr.org/attending/icse-2027/travel-support",
+  "q": "CAPS travel support can be used for reimbursing flight, hotel, taxi / cab, shuttle, meals, mileage, and parking"
+ },
+ "BKCSA078-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "일부",
+  "u": "https://conf.researchr.org/attending/icse-2027/travel-support",
+  "q": "CAPS travel support can be used for reimbursing flight, hotel, taxi / cab, shuttle, meals, mileage, and parking"
+ },
+ "COMMON-SIGSOFT-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "학회마다 다름",
+  "u": "https://conf.researchr.org/attending/icse-2027/travel-support",
+  "q": "CAPS travel support can be used for reimbursing flight, hotel, taxi / cab, shuttle, meals, mileage, and parking"
+ },
+ "BKCSA082-2": {
+  "got": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "much": "최대 $900",
+  "q": "The support can be used to reimburse flights, hotels, taxis/cabs, shuttles, meals, mileage, and parking"
+ },
+ "BKCSA031-1": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "최대 $1,750",
+  "q": "The grants aim to support travel and lodging expenses for in-person attendees"
+ },
+ "BKCSA034-1": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "일부",
+  "q": "student travel grant funds generally may be used to help defray expenses related to travel and lodging"
+ },
+ "BKCSA036-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Travel expenses (including airfare, shared accommodation, taxi/cab/shuttle, meals (only if not provided by the event), registration, mileage, and parking)"
+ },
+ "BKCSA115-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Travel expenses (including airfare, shared accommodation, taxi/cab/shuttle, meals (only if not provided by the event), registration, mileage, and parking)"
+ },
+ "BKCSA048-2": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "u": "https://www.sigplan.org/PAC/",
+  "q": "Travel expenses (including airfare, shared accommodation, taxi/cab/shuttle, meals (only if not provided by the event), registration, mileage, and parking)"
+ },
+ "BKCSA041-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "최대 $1,000",
+  "q": "up to $1,000 for their expenses (registration, airfare, and hotel)"
+ },
+ "BKCSA042-2": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박 $1,000",
+  "q": "U$D 1,000 stipend towards travel and accommodation costs"
+ },
+ "BKCSA043-2": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "The only travel expenses that can be reimbursed are accommodation, advance conference registration, and airfare."
+ },
+ "BKCSA044-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박 $1,200",
+  "q": "USD 1,200 travel and accommodation support"
+ },
+ "BKCSA045-1": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "$500",
+  "q": "considering travel, hotel, and subsistence costs"
+ },
+ "BKCSA046-1": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "일부",
+  "q": "relevant anticipated costs such as airfare and accommodation"
+ },
+ "BKCSA047-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "eligible travel expenses, including conference registration, airfare, and lodging"
+ },
+ "BKCSA049-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "Reimbursable expenses include conference registration, airfare, ground transportation, and lodging only"
+ },
+ "BKCSA065-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "최대 $1,000",
+  "q": "partially cover conference registration and travel expenses, including airfare (economy flights only), accommodation, subsistence"
+ },
+ "BKCSA070-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박은 일부",
+  "u": "https://www.usenix.org/conferences/grants",
+  "q": "All grant recipients will receive a complimentary registration to the conference for which they have received their grant. Additionally, USENIX provides travel funds to assist with hotel and airfare."
+ },
+ "BKCSA077-1": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "최대 $1,600",
+  "q": "reimbursements for actual travel and accommodation expenses"
+ },
+ "BKCSA077-2": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "일부",
+  "q": "reimbursements for actual travel and accommodation expenses"
+ },
+ "BKCSA079-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "a travel grant will significantly offset air fare, shared hotel accommodation, and registration"
+ },
+ "BKCSA081-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "최대 $1,000",
+  "q": "Flights or other travel expenses Accommodation and meals, and registration (as needed)"
+ },
+ "BKCSA095-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박 €750",
+  "q": "travel grants for the amount of €750 to support travel and accommodation"
+ },
+ "BKCSA097-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "일부",
+  "q": "total and breakdown by conference registration, travel, lodging, and meals"
+ },
+ "BKCSA100-1": {
+  "got": [
+   "여비",
+   "숙박"
+  ],
+  "much": "일부",
+  "q": "reimbursements against actual travel and accommodations expense receipts"
+ },
+ "BKCSA109-2": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "partially cover conference registration fees or travel/accommodation expenses"
+ },
+ "BKCSA131-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Transportation expenses (air, rail, bus, taxi, car service, car rental, parking); Meals; Hotel rooms"
+ },
+ "BKCSA147-2": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "예산에 따라",
+  "q": "Registration fees may be waived for travel awardees, and travel expenses may be partially reimbursed",
+  "part": [
+   "여비"
+  ]
+ },
+ "BKCSA155-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "일부",
+  "q": "airfare, hotel, and conference registration. It is anticipated that travel grants will partially cover these overall costs."
+ },
+ "BKCSA157-1": {
+  "got": [
+   "숙박"
+  ],
+  "much": "약 $1,500",
+  "q": "typically valued at US$1500"
+ },
+ "BKCSA166-1": {
+  "got": [
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "much": "숙박은 일부",
+  "q": "cover the conference registration, including meals, and possibly some contribution towards accommodation"
+ },
+ "BKCSA178-1": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "최대 €500",
+  "q": "The maximum amount is 500 EUR"
+ },
+ "BKCSA128-3": {
+  "got": [
+   "여비"
+  ],
+  "much": "최대 $1,200",
+  "u": "https://women.acm.org/scholarships/",
+  "q": "scholarships of up to $1200 for intercontinental conference travel"
+ },
+ "BKCSA016-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA018-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA037-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA048-3": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA078-2": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA110-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA115-3": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Free lunches and refreshments during breaks"
+ },
+ "BKCSA040-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Lunches provided each day of the main conference"
+ },
+ "BKCSA082-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "Included lunches and coffee breaks during the conference"
+ },
+ "BKCSA136-1": {
+  "got": [
+   "등록비",
+   "식사"
+  ],
+  "much": "",
+  "q": "social activities like the catered lunch breaks and the conference dinner"
+ },
+ "COMMON-USENIX-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박은 일부",
+  "u": "https://www.usenix.org/conferences/grants",
+  "q": "All grant recipients will receive a complimentary registration to the conference for which they have received their grant. Additionally, USENIX provides travel funds to assist with hotel and airfare."
+ },
+ "BKCSA038-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박은 일부",
+  "u": "https://www.usenix.org/conferences/grants",
+  "q": "All grant recipients will receive a complimentary registration to the conference for which they have received their grant. Additionally, USENIX provides travel funds to assist with hotel and airfare."
+ },
+ "BKCSA039-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박은 일부",
+  "u": "https://www.usenix.org/conferences/grants",
+  "q": "All grant recipients will receive a complimentary registration to the conference for which they have received their grant. Additionally, USENIX provides travel funds to assist with hotel and airfare."
+ },
+ "BKCSA071-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박은 일부",
+  "u": "https://www.usenix.org/conferences/grants",
+  "q": "All grant recipients will receive a complimentary registration to the conference for which they have received their grant. Additionally, USENIX provides travel funds to assist with hotel and airfare."
+ },
+ "BKCSA187-1": {
+  "got": [
+   "여비",
+   "숙박",
+   "등록비"
+  ],
+  "much": "여비와 숙박은 일부",
+  "u": "https://www.usenix.org/conferences/grants",
+  "q": "All grant recipients will receive a complimentary registration to the conference for which they have received their grant. Additionally, USENIX provides travel funds to assist with hotel and airfare."
+ },
+ "BKCSA044-2": {
+  "got": [
+   "여비",
+   "등록비"
+  ],
+  "much": "여비 일부",
+  "q": "The travel award will cover the cost of the conference registration (main conference and workshops/tutorials if desired) and some travel expenses."
+ }
+}

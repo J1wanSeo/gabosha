@@ -1,0 +1,20 @@
+{
+ "code": "COMMON-IACR",
+ "items": [
+  {
+   "type": "registration",
+   "title": "Cryptography Research Fund for Students",
+   "edition": 2027,
+   "covers": "IACR 종합·분야 학회",
+   "url": "https://iacr.org/docs/genchair.pdf",
+   "quote": "It has been a policy since 2007 that students who present their own paper at an IACR general conference do not have to pay the registration fee.",
+   "amount": "registration fee waiver",
+   "deadline": null
+  }
+ ],
+ "abbr": "IACR",
+ "name": "IACR, ACM SIGSAC, SIGACT, SIGLOG, EATCS의 학생 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:37+0900",
+ "seconds": 25
+}

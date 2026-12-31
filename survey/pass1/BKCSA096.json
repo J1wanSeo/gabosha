@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA096",
+ "current_name": "European Symposium on Research in Computer Security",
+ "status": "active",
+ "official_url": "https://www.esorics2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": "13 to 17 September 2027",
+  "place": "Vienna, Austria"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Conference Grants",
+   "edition": 2026,
+   "url": "https://sites.google.com/di.uniroma1.it/esorics2026/call-for/student-conference-grants",
+   "quote": "The ESORICS 2026 Conference encourages researchers, particularly PhD students and early-career faculty, to participate by providing Conference Grants that cover part of the registration and travel costs.",
+   "amount": null,
+   "deadline": "2026-08-15"
+  }
+ ],
+ "abbr": "ESORICS",
+ "name": "European Symposium on Research in Computer Security",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:23+0900",
+ "seconds": 26
+}

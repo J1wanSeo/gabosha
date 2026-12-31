@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA178",
+ "current_name": "International Conference on Logic Programming",
+ "status": "active",
+ "official_url": "https://www.semsys.aau.at/events/iclp2026/",
+ "event": {
+  "year": 2026,
+  "dates": "July 20-23, 2026",
+  "place": "Lisbon, Portugal"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grant Program",
+   "edition": 2026,
+   "url": "https://logicprogramming.org/the-association-for-logic-programming/alp-sponsorship-guidelines/",
+   "quote": "The awards are for reimbursement of travel and partial payment of registration fees.",
+   "amount": "The maximum amount is 500 EUR, but there can be exceptions, if the request is well-argumented.",
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "GRANTS FOR ATTENDING ICLP",
+   "edition": 2026,
+   "url": "https://sites.google.com/view/iclp-dc-ss2026/call-for-papers",
+   "quote": "We are pleased to announce the availability of student grants to support participation in ICLP 2026, generously provided by the Artificial Intelligence Journal (AIJ) and the US National Science Foundation (NSF).",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "ICLP",
+ "name": "International Conference on Logic Programming",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:39+0900",
+ "seconds": 30
+}

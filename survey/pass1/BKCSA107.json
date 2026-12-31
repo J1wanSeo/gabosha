@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA107",
+ "current_name": "IFIP WG 7.3 International Symposium on Computer Performance, Modeling, Measurements and Evaluation (PERFORMANCE)",
+ "status": "active",
+ "official_url": "https://conferences.sigmetrics.org/performance/",
+ "event": {
+  "year": 2027,
+  "dates": "4-6 October 2027",
+  "place": "Madrid, Spain"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": 2026,
+   "url": "https://performance2026.github.io/grants/",
+   "quote": "Ph.D. and M.Sc. students are invited to apply for a travel grant to partially cover their expenses for attending the conference.",
+   "amount": null,
+   "deadline": "2026-10-12"
+  }
+ ],
+ "abbr": "PERFORMANCE",
+ "name": "IFIP WG 7.3 International Symposium on Computer Performance, Modeling, Measurements and Evaluation",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:55+0900",
+ "seconds": 13
+}

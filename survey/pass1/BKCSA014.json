@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA014",
+ "current_name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+ "status": "active",
+ "official_url": "https://cvpr.thecvf.com/Conferences/2027",
+ "event": {
+  "year": 2027,
+  "dates": "June 20–24, 2027",
+  "place": "Seattle, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "CVPR 2026 Broadening Participation",
+   "edition": 2026,
+   "url": "https://cvpr.thecvf.com/Conferences/2026/BroadeningParticipation",
+   "quote": "CVPR 2026 is committed to supporting students from communities that do not traditionally attend CVPR through registration and travel support.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "workshop",
+   "title": "CVPR 2026 Doctoral Consortium Travel Awards",
+   "edition": 2026,
+   "url": "https://cvpr.thecvf.com/Conferences/2026/CallForDoctoralConsortium",
+   "quote": "The amount is yet to be determined, but will likely include a waiver for conference registration fees and some travel funding.",
+   "amount": null,
+   "deadline": "2026-04-13"
+  }
+ ],
+ "abbr": "CVPR",
+ "name": "Conference on Computer Vision and Pattern Recognition",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:02+0900",
+ "seconds": 24
+}

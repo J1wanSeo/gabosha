@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA028",
+ "current_name": "ACM SIGMOD/PODS International Conference on Management of Data",
+ "status": "active",
+ "official_url": "https://2027.sigmod.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 13-18, 2027",
+  "place": "Huntington Beach, CA, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGMOD 2026 Student Travel Grants",
+   "edition": 2026,
+   "url": "https://2026.sigmod.org/travel_awards.shtml",
+   "quote": "Applicants do not need to have an accepted paper to be eligible.",
+   "amount": "The amount will be determined based on the availability of funds and the number of granted stipends.",
+   "deadline": "2026-04-24"
+  },
+  {
+   "type": "workshop",
+   "title": "SIGMOD 2027 Junior Researcher Symposium Mentoring Lunch",
+   "edition": 2027,
+   "url": "https://2027.sigmod.org/sigmod_jrs.shtml",
+   "quote": "Informal lunch, where junior researchers meet senior researchers in small groups. Free, but registration is required.",
+   "amount": "Free",
+   "deadline": "2027-06-04"
+  }
+ ],
+ "abbr": "SIGMOD",
+ "name": "International Conference on Management of Data",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:18+0900",
+ "seconds": 20
+}

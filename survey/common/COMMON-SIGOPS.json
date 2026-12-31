@@ -1,0 +1,50 @@
+{
+ "code": "COMMON-SIGOPS",
+ "items": [
+  {
+   "type": "travel",
+   "title": "PASC27 Travel Grants",
+   "edition": 2027,
+   "covers": "PASC27",
+   "url": "https://www.sighpc.org/opportunities/travel-grants",
+   "quote": "SIGHPC and PASC2 7 encourage students and early career professionals to submit their work to PASC2 7 however, this is not a requirement of the award.",
+   "amount": "$1600 for travel from another continent; Registration fee",
+   "deadline": "2027-04-02"
+  },
+  {
+   "type": "travel",
+   "title": "SC27 Travel Grants",
+   "edition": 2027,
+   "covers": "SC27",
+   "url": "https://www.sighpc.org/opportunities/travel-grants",
+   "quote": "Applicants do not have to be making a presentation at SC, but they need to describe why they will benefit from attending the conference.",
+   "amount": "$1 6 00 for travel from another continent; Complimentary conference registration",
+   "deadline": "2027-09-03"
+  },
+  {
+   "type": "travel",
+   "title": "Ewing \"Rusty\" Lusk Travel Scholarship",
+   "edition": null,
+   "covers": "PASC·PEARC·SC",
+   "url": "https://www.sighpc.org/opportunities/rusty-lusk-travel-scholarship",
+   "quote": "The Ewing \"Rusty\" Lusk Travel Scholarship provides conference registration plus up to $1,600 in travel reimbursement to help graduate students attend PASC, PEARC, and SC conferences when they lack institutional funding support.",
+   "amount": "conference registration plus up to $1,600 in travel reimbursement",
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "ACM/SIGDA Travel Grant Program",
+   "edition": null,
+   "covers": "ACM SIGDA 재정 후원 학회·워크숍",
+   "url": "https://www.sigda.org/sigda-events/organizers-guide/",
+   "quote": "For any reason that 1 cannot be implemented, the participants of the conference can apply for ACM SIGDA travel grants directly from the ACM SIGDA.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGOPS",
+ "name": "ACM SIGOPS, SIGBED, SIGDA, SIGHPC의 학생 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:43+0900",
+ "seconds": 33
+}

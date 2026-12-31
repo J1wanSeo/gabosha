@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA062",
+ "current_name": "IEEE International Conference on Distributed Computing Systems",
+ "status": "active",
+ "official_url": "https://icdcs2027.icdcs.org/",
+ "event": {
+  "year": 2027,
+  "dates": "Monday 5 July – Thursday 8 July 2027",
+  "place": "Melbourne, Australia"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "US NSF Student Support Grant",
+   "edition": 2025,
+   "url": "https://icdcs2025.icdcs.org/student-grants/",
+   "quote": "The US NSF student grant covers partial travel expenses (flights or other transportation) and student conference registration fees.",
+   "amount": null,
+   "deadline": "2025-04-18"
+  },
+  {
+   "type": "registration",
+   "title": "SICSA Student Support Grant",
+   "edition": 2025,
+   "url": "https://icdcs2025.icdcs.org/student-grants/",
+   "quote": "The SICSA student grant is eligible for PhD students studying in SICSA (Scottish Informatics & Computer Science Alliance) universities. This grant covers student conference registration fees.",
+   "amount": null,
+   "deadline": "2025-04-18"
+  }
+ ],
+ "abbr": "ICDCS",
+ "name": "IEEE International Conference on Distributed Computing Systems",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:14+0900",
+ "seconds": 22
+}

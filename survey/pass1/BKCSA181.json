@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA181",
+ "current_name": "International Joint Conference on Automated Reasoning",
+ "status": "active",
+ "official_url": "https://ijcar.org/conferences",
+ "event": {
+  "year": 2026,
+  "dates": "July 26-29, 2026",
+  "place": "Lisbon, Portugal"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Woody Bledsoe Travel Awards",
+   "edition": 2026,
+   "url": "https://www.floc26.org/ijcar",
+   "quote": "Woody Bledsoe Travel Awards will be available to support selected students in attending the conference.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://www.floc26.org/registration",
+   "quote": "For accepted student volunteers, the conference registration fee will be waived; however, travel and accommodation expenses are not covered.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "IJCAR",
+ "name": "International Joint Conference on Automated Reasoning",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:27+0900",
+ "seconds": 18
+}

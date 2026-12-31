@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA034",
+ "current_name": "International Symposium on Computer Architecture",
+ "status": "active",
+ "official_url": "https://www.iscaconf.org/isca2027/index.php",
+ "event": {
+  "year": 2027,
+  "dates": "June 5 to June 9, 2027",
+  "place": "Atlanta, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "ISCA 2026 Student Travel Grants",
+   "edition": 2026,
+   "url": "https://www.iscaconf.org/isca2026/attend/travelgrants.php",
+   "quote": "With generous support from the ACM SigArch, IEEE TCCA, and NSF, ISCA 2026 will offer travel grants for students to defray a portion of their travel cost.",
+   "amount": null,
+   "deadline": "2026-05-01"
+  },
+  {
+   "type": "workshop",
+   "title": "uArch 2026",
+   "edition": 2026,
+   "url": "https://www.iscaconf.org/isca2026/attend/travelgrants.php",
+   "quote": "The workshop is open to all qualifying students and there are full and partial travel grants available for students.",
+   "amount": null,
+   "deadline": "2026-03-06"
+  }
+ ],
+ "abbr": "ISCA",
+ "name": "International Symposium on Computer Architecture",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:32+0900",
+ "seconds": 14
+}

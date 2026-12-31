@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA073",
+ "current_name": "Computational Complexity Conference",
+ "status": "renamed",
+ "official_url": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+ "event": {
+  "year": 2027,
+  "dates": "Monday, July 19 to Thursday, July 22, 2027",
+  "place": "Seattle, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel allowances",
+   "edition": 2027,
+   "url": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+   "quote": "Travel allowances: In order to defray the costs of attending the conference, travel allowances will be offered to students and post-doctoral fellows. More information will be made available on the conference webpage in due time.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "CCC",
+ "name": "(IEEE Conference on) Computational Complexity Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:04+0900",
+ "seconds": 27
+}

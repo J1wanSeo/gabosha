@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA077",
+ "current_name": "ACM International Conference on Supercomputing",
+ "status": "active",
+ "official_url": "https://www.ics-conference.org/",
+ "event": {
+  "year": 2027,
+  "dates": null,
+  "place": "Atlanta, Georgia, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGHPC Travel Grants",
+   "edition": 2026,
+   "url": "https://dipsa-qub.github.io/ICS2026-webpage/students-early-career/travel-grants.html",
+   "quote": "SIGHPC is generously supporting travel grants for four undergraduate or graduate students and early-career professionals to attend ICS26.",
+   "amount": "Applicants traveling within Europe may receive up to USD 800. Applicants traveling from outside Europe may receive up to USD 1600.",
+   "deadline": "2026-04-15"
+  },
+  {
+   "type": "travel",
+   "title": "SIGARCH Student Travel Grants",
+   "edition": 2026,
+   "url": "https://dipsa-qub.github.io/ICS2026-webpage/students-early-career/travel-grants.html",
+   "quote": "SIGARCH is generously sponsoring additional student travel grants.",
+   "amount": "The total available funding will be divided among several recipients, based on a budget proposal submitted by each student.",
+   "deadline": "2026-04-15"
+  }
+ ],
+ "abbr": "ICS",
+ "name": "ACM International Conference on Supercomputing",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:36:59+0900",
+ "seconds": 17
+}

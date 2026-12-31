@@ -1,0 +1,17 @@
+{
+ "BKCSA015": {"place": "Europe", "url": "https://neurips.cc/Conferences/FutureMeetings", "q": "2027 -- Europe"},
+ "BKCSA018": {"dates": "March 20 – 24, 2027", "place": "Salt Lake City, Utah, USA", "url": "https://ppopp27.sigplan.org/", "q": "PPoPP will be held in Salt Lake City, Utah from 20th March – 24th March 2027 and will be co-located with HPCA/PPoPP/CGO/CC 2027"},
+ "BKCSA033": {"dates": "August 7 to 13, 2027", "place": "Kyoto, Japan", "url": "https://2027.ijcai.org/", "q": "IJCAI 2027 will take place in Kyoto, Japan, from August 7 to 13, 2027"},
+ "BKCSA035": {"dates": "May 10-14, 2027", "place": "Dublin, Ireland", "url": "https://www2027.thewebconf.org/", "q": "May 10-11, 2027: Workshop, Tutorial, Web4All May 12-14, 2027: Main conference Dublin Royal Convention Centre, Dublin, Ireland"},
+ "BKCSA042": {"dates": "1–5 November 2027", "place": "Sydney, Australia", "url": "https://www.cikm2027.org/", "q": "1–5 November 2027 International Convention Centre Sydney, New South Wales"},
+ "BKCSA043": {"dates": "June 21 - 25, 2027", "place": "Ho Chi Minh City, Vietnam", "url": "https://www.sigmobile.org/mobisys/2027/", "q": "June 21 - 25, 2027 • Ho Chi Minh City, Vietnam"},
+ "BKCSA059": {"dates": "November 2 to November 7, 2027", "place": "Riviera Maya, Mexico", "url": "https://2027.emnlp.org/", "q": "will be held at Barceló Maya Riviera from November 2 to November 7 , 2027"},
+ "BKCSA066": {"dates": "December 6-9, 2027", "place": "Rio de Janeiro, Brazil", "url": "https://conferences.sigcomm.org/co-next/2027/", "q": "Rio de Janeiro, Brazil December 6-9, 2027 (To be confirmed)", "tentative": 1},
+ "BKCSA095": {"dates": "April 10–15, 2027", "place": "Copenhagen, Denmark", "url": "https://etaps.org/2027/", "q": "April 10–15, 2027 Copenhagen, Denmark"},
+ "BKCSA119": {"dates": "April 10–15, 2027", "place": "Copenhagen, Denmark", "url": "https://etaps.org/2027/", "q": "April 10–15, 2027 Copenhagen, Denmark"},
+ "BKCSA170": {"dates": "April 10–15, 2027", "place": "Copenhagen, Denmark", "url": "https://etaps.org/2027/", "q": "April 10–15, 2027 Copenhagen, Denmark"},
+ "BKCSA115": {"dates": "September 26 – October 1, 2027", "place": "Nijmegen, Netherlands", "url": "https://icfp27.sigplan.org/", "q": "ICFP 2027 will take place in Nijmegen, The Netherlands, from Sunday 26 September until Friday 1 October, 2027"},
+ "BKCSA169": {"dates": "July 18-22, 2027", "place": "Copenhagen, Denmark", "url": "https://www.iscb.org/ismbeccb2027/home", "q": "Get ready to join us July 18–22 in Copenhagen, Denmark!"},
+ "BKCSA179": {"dates": "September 27 – October 1, 2027", "place": "Auckland, New Zealand", "url": "https://conferences.miccai.org/2027/en/default.asp", "q": "will be held from September 27th to October 1st, 2027 at the New Zealand International Convention Centre in Auckland"},
+ "BKCSA156": {"dates": "October 4, 5, 6 and 14, 15, 2027", "place": "Online", "url": "https://www.icpr2027.com/", "q": "pleased to introduce the first VIRTUAL 29th Int. Conf. on Pattern Recognition 2027. October 4, 5, 6 and 14, 15, 2027"}
+}

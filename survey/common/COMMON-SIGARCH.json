@@ -1,0 +1,30 @@
+{
+ "code": "COMMON-SIGARCH",
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Grants",
+   "edition": null,
+   "covers": "SIGARCH 주관 학회(ISCA, ASPLOS 등)",
+   "url": "https://www.sigarch.org/benefit/grants-and-support-programs/",
+   "quote": "SIGARCH provides grants to support student travel for a number of SIGARCH-sponsored conferences, including ISCA and ASPLOS.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "travel",
+   "title": "Student travel grants programs at our conferences",
+   "edition": null,
+   "covers": "IEEE TCCA 주관 학회",
+   "url": "https://ieeetcca.org/membership/",
+   "quote": "Student travel grants programs at our conferences",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGARCH",
+ "name": "ACM SIGARCH, SIGMICRO, IEEE TCCA의 학생 여비 지원",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:15+0900",
+ "seconds": 18
+}

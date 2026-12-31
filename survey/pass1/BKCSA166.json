@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA166",
+ "current_name": "IEEE International Symposium on Cluster, Cloud, and Internet Computing",
+ "status": "renamed",
+ "official_url": "https://hpcclab.org/ccgrid27/",
+ "event": {
+  "year": 2027,
+  "dates": "May 24–27, 2027",
+  "place": "Dallas–Fort Worth, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "CCGrid 2025 Travel Grants",
+   "edition": 2025,
+   "url": "https://site.uit.no/ccgrid2025/travel-grants/",
+   "quote": "With sponsorship from the Research Council of Norway, a limited number of student travel grants are available to assist deserving students from Europe and worldwide.",
+   "amount": "conference registration, including meals, and possibly some contribution towards accommodation",
+   "deadline": "2025-05-05"
+  }
+ ],
+ "abbr": "CCGrid",
+ "name": "IEEE/ACM International Symposium on Cluster, Cloud, and Grid Computing",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:23+0900",
+ "seconds": 13
+}

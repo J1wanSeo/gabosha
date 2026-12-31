@@ -1,0 +1,20 @@
+{
+ "code": "COMMON-USENIX",
+ "items": [
+  {
+   "type": "travel",
+   "title": "USENIX Student Grants Program",
+   "edition": 2027,
+   "covers": "USENIX 학회 및 워크숍",
+   "url": "https://www.usenix.org/conferences/grants",
+   "quote": "The USENIX Student Grants Program provides funds to cover registration fees and assist with travel and accommodation expenses for full-time students attending accredited institutions who wish to attend USENIX conferences and workshops.",
+   "amount": null,
+   "deadline": "2027-01-19"
+  }
+ ],
+ "abbr": "USENIX",
+ "name": "USENIX의 학생 지원과 다양성 지원(usenix.org)",
+ "bk_if": null,
+ "asked_at": "2026-12-28T14:44:27+0900",
+ "seconds": 12
+}

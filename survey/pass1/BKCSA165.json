@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA165",
+ "current_name": "Symposium on Reliable Distributed Systems",
+ "status": "active",
+ "official_url": "https://srds-conference.org/",
+ "event": {
+  "year": 2027,
+  "dates": "13-17 September 2027",
+  "place": "Neuchâtel, Switzerland"
+ },
+ "items": [],
+ "abbr": "SRDS",
+ "name": "IEEE Symposium on Reliable Distributed Systems",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:26+0900",
+ "seconds": 15
+}

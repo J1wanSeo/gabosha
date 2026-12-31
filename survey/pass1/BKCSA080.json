@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA080",
+ "current_name": "ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems",
+ "status": "active",
+ "official_url": "https://pldi26.sigplan.org/home/LCTES-2026",
+ "event": {
+  "year": 2026,
+  "dates": "June 15–16, 2026",
+  "place": "Boulder, Colorado, United States"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Volunteering PLDI 2026",
+   "edition": 2026,
+   "url": "https://pldi26.sigplan.org/track/pldi-2026-student-volunteering",
+   "quote": "The Volunteering program does not cover travel expenses. Volunteers receive complimentary registration to PLDI, but spots are limited.",
+   "amount": null,
+   "deadline": "2026-04-13"
+  }
+ ],
+ "abbr": "LCTES",
+ "name": "ACM SIGPLAN/SIGBED Conference on Languages, Compilers and Tools for Embedded Systems",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:16+0900",
+ "seconds": 23
+}

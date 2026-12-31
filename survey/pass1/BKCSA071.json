@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA071",
+ "current_name": "USENIX Security Symposium",
+ "status": "active",
+ "official_url": "https://www.usenix.org/conference/usenixsecurity27",
+ "event": {
+  "year": 2027,
+  "dates": "August 11–13, 2027",
+  "place": "Denver, CO, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "USENIX Security '26 Student Grants",
+   "edition": 2026,
+   "url": "https://www.usenix.org/conference/usenixsecurity26/grants",
+   "quote": "A limited number of student grants are available to help pay for travel, accommodations, and registration fees to enable full-time students to attend USENIX Security '26.",
+   "amount": null,
+   "deadline": "2026-07-06"
+  }
+ ],
+ "abbr": "Security",
+ "name": "USENIX Security Symposium",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:46+0900",
+ "seconds": 12
+}

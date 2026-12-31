@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA141",
+ "current_name": "European Conference on Real-Time Systems (ECRTS)",
+ "status": "renamed",
+ "official_url": "https://www.ecrts.org/",
+ "event": {
+  "year": 2027,
+  "dates": "July 13–16, 2027",
+  "place": "Prague, Czech Republic"
+ },
+ "items": [],
+ "abbr": "ECRTS",
+ "name": "Euromicro Conference on Real-Time Systems",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:42:53+0900",
+ "seconds": 15
+}

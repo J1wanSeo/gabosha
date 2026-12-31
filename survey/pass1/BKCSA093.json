@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA093",
+ "current_name": "ECOOP (European Conference on Object-Oriented Programming)",
+ "status": "active",
+ "official_url": "https://2027.ecoop.org/",
+ "event": {
+  "year": 2027,
+  "dates": "Mon 28 June - Fri 2 July 2027",
+  "place": "Turin, Italy"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "ECOOP 2026 Student Volunteer Program",
+   "edition": 2026,
+   "url": "https://2026.ecoop.org/track/ecoop-2026-student-volunteers",
+   "quote": "All student volunteers will receive a complimentary conference registration, offering access to all open sessions (i.e., parallel paper presentations, demonstrations, and workshops) and conference proceedings.",
+   "amount": null,
+   "deadline": "2026-04-22"
+  },
+  {
+   "type": "travel",
+   "title": "Travel assistance",
+   "edition": 2026,
+   "url": "https://2026.ecoop.org/track/ecoop-2026-student-volunteers",
+   "quote": "A limited number of travel grants is available (subject to the availability of funds). All students may apply for travel assistance (volunteer and no-volunteer).",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "ECOOP",
+ "name": "European Conference on Object Oriented Programming",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:38:01+0900",
+ "seconds": 21
+}

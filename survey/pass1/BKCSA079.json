@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA079",
+ "current_name": "ACM Internet Measurement Conference",
+ "status": "active",
+ "official_url": "https://conferences.sigcomm.org/imc/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "October 25-29, 2027",
+  "place": "Atlanta, Georgia, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "IMC 2026 Travel Grants",
+   "edition": 2026,
+   "url": "https://conferences.sigcomm.org/imc/2026/travel-grants/",
+   "quote": "The purpose of this program is to encourage participation at the conference by funding the travel cost for applicants who would otherwise be unable to attend.",
+   "amount": "The expectation is that a travel grant will significantly offset air fare, shared hotel accommodation, and registration.",
+   "deadline": "2026-08-24"
+  }
+ ],
+ "abbr": "IMC",
+ "name": "ACM Internet Measurement Conference",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:37:05+0900",
+ "seconds": 16
+}

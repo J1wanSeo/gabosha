@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA009",
+ "current_name": "ACM International Conference on the Foundations of Software Engineering",
+ "status": "renamed",
+ "official_url": "https://conf.researchr.org/home/fse-2027",
+ "event": {
+  "year": 2027,
+  "dates": "Mon 12 - Fri 16 July 2027",
+  "place": "Shenzhen, China"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel and Child Care Support Grants",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/attending/fse-2026/Travel-and-Child-Care-Support",
+   "quote": "CAPS provides support for students and professionals to attend the conferences and events sponsored by ACM SIGSOFT.",
+   "amount": null,
+   "deadline": "2026-04-10"
+  },
+  {
+   "type": "volunteer",
+   "title": "Call for Student Volunteers",
+   "edition": 2026,
+   "url": "https://conf.researchr.org/track/fse-2026/fse-2026-student-volunteers",
+   "quote": "Free registration for the main conference.",
+   "amount": "Free registration for the main conference.",
+   "deadline": "2026-03-31"
+  }
+ ],
+ "abbr": "FSE",
+ "name": "ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:08+0900",
+ "seconds": 29
+}

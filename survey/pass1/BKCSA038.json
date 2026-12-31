@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA038",
+ "current_name": "USENIX Symposium on Networked Systems Design and Implementation",
+ "status": "active",
+ "official_url": "https://www.usenix.org/conference/nsdi27",
+ "event": {
+  "year": 2027,
+  "dates": "May 11–13, 2027",
+  "place": "Providence, RI, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "NSDI '26 Student Grants",
+   "edition": 2026,
+   "url": "https://www.usenix.org/conference/nsdi26/grants",
+   "quote": "A limited number of student grants are available to help pay for travel, accommodations, and registration fees to enable full-time students to attend NSDI '26.",
+   "amount": null,
+   "deadline": "2026-03-30"
+  }
+ ],
+ "abbr": "NSDI",
+ "name": "USENIX Symposium on Networked Systems Design and Implementation",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:50+0900",
+ "seconds": 19
+}

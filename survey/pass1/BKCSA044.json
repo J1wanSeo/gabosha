@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA044",
+ "current_name": "ACM International Conference on Web Search and Data Mining",
+ "status": "active",
+ "official_url": "https://www.wsdm-conference.org/2027/",
+ "event": {
+  "year": 2027,
+  "dates": "February 15–19, 2027",
+  "place": "Hong Kong, China"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGIR Student Travel Grant",
+   "edition": 2027,
+   "url": "https://www.wsdm-conference.org/2027/sigir-travel-grant.html",
+   "quote": "SIGIR is pleased to offer Student Travel Grants for students presenting accepted Main or Findings papers at WSDM 2027.",
+   "amount": "USD 1,200 travel and accommodation support (reimbursement basis); Full registration five-day student registration covered",
+   "deadline": "2026-11-21"
+  },
+  {
+   "type": "travel",
+   "title": "NSF Travel Award",
+   "edition": 2026,
+   "url": "https://wsdm-conference.org/2026/index.php/nsf-travel-award/",
+   "quote": "Applicants do not need to have an accepted paper to be eligible.",
+   "amount": "The travel award will cover the cost of the conference registration (main conference and workshops/tutorials if desired) and some travel expenses.",
+   "deadline": "2026-01-20"
+  }
+ ],
+ "abbr": "WSDM",
+ "name": "ACM International Conference on Web Search and Data Mining",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:21+0900",
+ "seconds": 22
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA050",
+ "current_name": "ACM Symposium on Principles of Database Systems (PODS)",
+ "status": "active",
+ "official_url": "https://2027.sigmod.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 13 - June 18, 2027",
+  "place": "Huntington Beach, California, United States"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGMOD 2026 Student Travel Grants",
+   "edition": 2026,
+   "url": "https://2026.sigmod.org/travel_awards.shtml",
+   "quote": "Applicants do not need to have an accepted paper to be eligible.",
+   "amount": "The amount will be determined based on the availability of funds and the number of granted stipends.",
+   "deadline": "2026-04-24"
+  }
+ ],
+ "abbr": "PODS",
+ "name": "ACM Symposium on Principles of Database Systems",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:38+0900",
+ "seconds": 17
+}

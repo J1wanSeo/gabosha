@@ -1,0 +1,19 @@
+{
+ "code": "BKCSA132",
+ "items": [
+  {
+   "type": "travel",
+   "title": "Computer Science Research Conference Scholarships",
+   "edition": 2027,
+   "url": "https://women.acm.org/scholarships/",
+   "quote": "ACM-W provides support for undergraduate and graduate students in computer science and related programs to attend computer science research conferences.",
+   "amount": "up to $600 for intra-continental conference travel; up to $1200 for intercontinental conference travel",
+   "deadline": "2027-02-15"
+  }
+ ],
+ "abbr": "i3DG",
+ "name": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games",
+ "bk_if": 1,
+ "asked_at": "2026-12-28T14:45:46+0900",
+ "seconds": 27
+}

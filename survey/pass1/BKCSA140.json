@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA140",
+ "current_name": "Eurographics Symposium on Geometry Processing",
+ "status": "active",
+ "official_url": "https://sgp2027.github.io/",
+ "event": {
+  "year": 2027,
+  "dates": "June 21–25, 2027",
+  "place": "Singapore, Singapore"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "EG Widening Participation Scholarships",
+   "edition": 2026,
+   "url": "https://www.eg.org/wp/eg-widening-participation-scholarships/",
+   "quote": "These scholarships will cover the cost associated with registration and a stipend for attending the event.",
+   "amount": "€250 for attendees travelling up to 3000 km; €1,000 for attendees travelling more than 3000 km.",
+   "deadline": null
+  }
+ ],
+ "abbr": "SGP",
+ "name": "Eurographics symposium on Geometry Processing",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:42:55+0900",
+ "seconds": 17
+}

@@ -1,0 +1,94 @@
+{
+ "made": "2026-12-28",
+ "listed": 184,
+ "found": {
+  "items": 254,
+  "conferences": 149
+ },
+ "confirmed": {
+  "items": 245,
+  "conferences": 145
+ },
+ "status": {
+  "확인": 245,
+  "접속불가": 7,
+  "불일치": 2
+ },
+ "judged": 255,
+ "judged_common": 25,
+ "judged_twice": 255,
+ "agree": {
+  "answers": 1010,
+  "same": 975,
+  "percent": 96.5
+ },
+ "common": {
+  "found": 26,
+  "shown": 7
+ },
+ "home": 6,
+ "evidence": {
+  "given": 1153,
+  "on_page": 1153
+ },
+ "corrected": 28,
+ "shown": {
+  "programmes": 201,
+  "conferences": 140
+ },
+ "nopaper": {
+  "programmes": 149,
+  "conferences": 123
+ },
+ "open_now": {
+  "programmes": 18,
+  "conferences": 14
+ },
+ "first": {
+  "programmes": 4,
+  "conferences": 6
+ },
+ "stated": {
+  "programmes": 15,
+  "conferences": 14
+ },
+ "all_majors": {
+  "programmes": 5,
+  "conferences": 4
+ },
+ "undergrad": {
+  "programmes": 133,
+  "conferences": 114
+ },
+ "season": {
+  "vacation": {
+   "programmes": 49,
+   "conferences": 37
+  },
+  "term": {
+   "programmes": 50,
+   "conferences": 35
+  },
+  "exam": {
+   "programmes": 34,
+   "conferences": 34
+  }
+ },
+ "travel": {
+  "programmes": 95,
+  "conferences": 88
+ },
+ "registration": {
+  "programmes": 102,
+  "conferences": 94
+ },
+ "timeline_steps": 42,
+ "left": {
+  "dropped: 개인 신청이 아님": 1,
+  "not for students": 12,
+  "joined with another row": 5,
+  "dropped: 참가 지원이 아님": 1,
+  "dropped: 지원 공고가 아님": 1,
+  "dropped: 공통 지원 구역에 표시": 1
+ }
+}

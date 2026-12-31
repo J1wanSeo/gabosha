@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA053",
+ "current_name": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+ "status": "active",
+ "official_url": "https://sc27.supercomputing.org/",
+ "event": {
+  "year": 2027,
+  "dates": "14–19 Nov 2027",
+  "place": "Denver, USA"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2027,
+   "url": "https://sc27.supercomputing.org/students/student-volunteers/",
+   "quote": "SC provides travel support to all accepted student volunteers.",
+   "amount": "Housing and airfare; conference registration is $150",
+   "deadline": "2027-03-19"
+  },
+  {
+   "type": "volunteer",
+   "title": "Lead Student Volunteers",
+   "edition": 2027,
+   "url": "https://sc27.supercomputing.org/students/lead-student-volunteers/",
+   "quote": "SC provides travel support to all accepted lead student volunteers.",
+   "amount": null,
+   "deadline": "2027-02-19"
+  },
+  {
+   "type": "workshop",
+   "title": "SIGHPC Immersion",
+   "edition": 2027,
+   "url": "https://sc27.supercomputing.org/students/sighpc-immersion/",
+   "quote": "Expenses covered include air travel, a stipend for meals and incidentals, housing, and Technical Program registration (including Workshops).",
+   "amount": "Air travel, a stipend for meals and incidentals, housing, and Technical Program registration (including Workshops)",
+   "deadline": null
+  }
+ ],
+ "abbr": "SC",
+ "name": "ACM/IEEE International Conference for High Performance Computing, Networking, Storage, and Analysis",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:49+0900",
+ "seconds": 25
+}

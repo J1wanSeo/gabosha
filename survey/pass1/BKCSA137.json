@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA137",
+ "current_name": "ACM/IEEE Symposium on Architectures for Networking and Communications Systems",
+ "status": "active",
+ "official_url": "https://sigcomm.hosting2.acm.org/events/ancs-conference",
+ "event": {
+  "year": 2021,
+  "dates": null,
+  "place": null
+ },
+ "items": [],
+ "abbr": "ANCS",
+ "name": "ACM/IEEE Symposium on Architectures for Networking and Communications Systems",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:40:57+0900",
+ "seconds": 25
+}

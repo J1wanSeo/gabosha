@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA186",
+ "current_name": "Research in Computational Molecular Biology (RECOMB)",
+ "status": "active",
+ "official_url": "https://recomb.org/recomb2027/",
+ "event": {
+  "year": 2027,
+  "dates": "May 17-20, 2027",
+  "place": "Toronto, Canada"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel Fellowships",
+   "edition": 2027,
+   "url": "https://recomb.org/recomb2027/keydates_and_deadlines.html",
+   "quote": "Application deadline: February 1st, 2027, 23:59 AoE",
+   "amount": null,
+   "deadline": "2027-02-01"
+  }
+ ],
+ "abbr": "RECOMB",
+ "name": "Research in Computational Molecular Biology",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:52+0900",
+ "seconds": 18
+}

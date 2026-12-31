@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA022",
+ "current_name": "IEEE VIS: Visualization & Visual Analytics",
+ "status": "active",
+ "official_url": "https://ieeevis.org/",
+ "event": {
+  "year": 2027,
+  "dates": "November 7 to 12",
+  "place": "Chicago, United States"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "VIS 2026 Inclusivity Scholarship",
+   "edition": 2026,
+   "url": "https://list.ieeevis.org/year/2026/info/inclusion/scholarship/",
+   "quote": "Preference will be given to applicants with a demonstrated financial need (e.g., undergraduate students that are not currently funded for visualization research) and applicants who are new to the visualization research community.",
+   "amount": "Complimentary conference registration. Complimentary shared hotel room.",
+   "deadline": "2026-08-21"
+  }
+ ],
+ "abbr": "VIS",
+ "name": "IEEE Visualization",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:33:59+0900",
+ "seconds": 23
+}

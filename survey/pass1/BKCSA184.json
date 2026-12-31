@@ -1,0 +1,17 @@
+{
+ "code": "BKCSA184",
+ "current_name": "Symposium on Theoretical Aspects of Computer Science",
+ "status": "active",
+ "official_url": "https://www.stacs-conf.org/",
+ "event": {
+  "year": 2027,
+  "dates": "March 8 to March 12, 2027",
+  "place": "Göttingen, Germany"
+ },
+ "items": [],
+ "abbr": "STACS",
+ "name": "International Symposium on Theoretical Aspects of Computer Science",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:46+0900",
+ "seconds": 18
+}

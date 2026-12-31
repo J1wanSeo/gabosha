@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA012",
+ "current_name": "Annual Meeting of the Association for Computational Linguistics",
+ "status": "active",
+ "official_url": "https://2027.aclweb.org/",
+ "event": {
+  "year": 2027,
+  "dates": "August 17–22, 2027",
+  "place": "Kyoto, Japan"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://2026.aclweb.org/calls/volunteers/",
+   "quote": "Selected volunteers will receive complimentary registration to the main conference, workshops, tutorials, and social events.",
+   "amount": null,
+   "deadline": "2026-05-15"
+  },
+  {
+   "type": "travel",
+   "title": "Travel and Accommodation Subsidies",
+   "edition": 2026,
+   "url": "https://2026.aclweb.org/calls/di_subsidies/",
+   "quote": "We are providing some travel and accommodation subsidies.",
+   "amount": null,
+   "deadline": "2026-05-15"
+  },
+  {
+   "type": "registration",
+   "title": "Registration and Membership Subsidies",
+   "edition": 2026,
+   "url": "https://2026.aclweb.org/calls/di_subsidies/",
+   "quote": "This is for getting a waiver for ACL 2026 registration (this includes virtual registrations for authors).",
+   "amount": null,
+   "deadline": "2026-05-15"
+  },
+  {
+   "type": "registration",
+   "title": "Virtual Registration Subsidies",
+   "edition": 2026,
+   "url": "https://2026.aclweb.org/calls/virtual_subsidies/",
+   "quote": "Note 1: The virtual registration subsidies are only available for participants who are NOT registering any paper.",
+   "amount": null,
+   "deadline": "2026-06-06"
+  }
+ ],
+ "abbr": "ACL",
+ "name": "Annual Meeting of the Association for Computational Linguistics",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:32:57+0900",
+ "seconds": 18
+}

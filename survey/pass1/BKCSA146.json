@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA146",
+ "current_name": "IEEE Computer Security Foundations Symposium",
+ "status": "active",
+ "official_url": "https://csf2027.ieee-security.org/",
+ "event": {
+  "year": 2027,
+  "dates": "September 13-17, 2027",
+  "place": "Tokyo, Japan"
+ },
+ "items": [
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://www.floc26.org/registration",
+   "quote": "For accepted student volunteers, the conference registration fee will be waived; however, travel and accommodation expenses are not covered.",
+   "amount": "conference registration fee will be waived",
+   "deadline": null
+  }
+ ],
+ "abbr": "CSF",
+ "name": "IEEE Computer Security Foundation Symposium",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:18+0900",
+ "seconds": 25
+}

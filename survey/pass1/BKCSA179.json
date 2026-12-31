@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA179",
+ "current_name": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+ "status": "active",
+ "official_url": "https://conferences.miccai.org/2027/en/default.asp",
+ "event": {
+  "year": 2027,
+  "dates": "September 26-October 1, 2027",
+  "place": "Auckland, New Zealand"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "MICCAI Society Registration Grants",
+   "edition": 2026,
+   "url": "https://www.miccai2026.org/en/REGISTRATION-AND-TRAVEL-GRANTS.html",
+   "quote": "Recipients of the MICCAI Society Registration Grants will receive waiver codes to cover main conference and satellite event registrations, plus a one-year MICCAI Society membership fee.",
+   "amount": null,
+   "deadline": "2026-05-17"
+  },
+  {
+   "type": "travel",
+   "title": "MICCAI Society Travel Grants",
+   "edition": 2026,
+   "url": "https://www.miccai2026.org/en/REGISTRATION-AND-TRAVEL-GRANTS.html",
+   "quote": "Recipients of the MICCAI Society Travel Grants will receive financial support of up to $2,500 per grant to use towards conference registration, MICCAI membership, lodging, and travel costs.",
+   "amount": "up to $2,500 per grant",
+   "deadline": "2026-07-01"
+  },
+  {
+   "type": "registration",
+   "title": "NIH Registration Grants",
+   "edition": 2026,
+   "url": "https://www.miccai2026.org/en/REGISTRATION-AND-TRAVEL-GRANTS.html",
+   "quote": "The grants cover in-person MICCAI 2026 conference registration, which includes the main conference and both days of the satellite event, and one year of complimentary MICCAI Society membership.",
+   "amount": null,
+   "deadline": "2026-05-17"
+  }
+ ],
+ "abbr": "MICCAI",
+ "name": "International Conference on Medical Image Computing and Computer Assisted Interventions",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:34+0900",
+ "seconds": 25
+}

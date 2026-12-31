@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA036",
+ "current_name": "ACM SIGPLAN Conference on Programming Language Design and Implementation",
+ "status": "active",
+ "official_url": "https://pldi27.sigplan.org/",
+ "event": {
+  "year": 2027,
+  "dates": "June 5–11, 2027",
+  "place": "Atlanta, Georgia, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGPLAN Professional Activities Committee (PAC) funding",
+   "edition": 2027,
+   "url": "https://sigplan.org/PAC/",
+   "quote": "Student authors applying for support to attend a meeting may complete the student application form, which must include a detailed budget.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Volunteering PLDI 2026",
+   "edition": 2026,
+   "url": "https://pldi26.sigplan.org/track/pldi-2026-student-volunteering",
+   "quote": "Volunteers receive complimentary registration to PLDI, but spots are limited.",
+   "amount": null,
+   "deadline": "2026-04-13"
+  },
+  {
+   "type": "workshop",
+   "title": "PLMW @ PLDI 2026 Scholarships",
+   "edition": 2026,
+   "url": "https://pldi26.sigplan.org/home/PLMW-PLDI-2026",
+   "quote": "Every scholarship will cover the PLDI registration fee and, for those attending in person, the cost of accommodation shared with another student, and reasonable trip expenses.",
+   "amount": null,
+   "deadline": "2026-04-05"
+  }
+ ],
+ "abbr": "PLDI",
+ "name": "SIGPLAN Conference on Programming Language Design and Implementation",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:39+0900",
+ "seconds": 19
+}

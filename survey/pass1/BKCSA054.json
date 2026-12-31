@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA054",
+ "current_name": "ACM/IEEE Symposium on Logic in Computer Science (LICS)",
+ "status": "active",
+ "official_url": "https://lics.siglog.org/lics27/",
+ "event": {
+  "year": 2027,
+  "dates": "21–24 June 2027",
+  "place": "Montreal, Canada"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "Support tomorrow's research leaders",
+   "edition": 2027,
+   "url": "https://lics.siglog.org/lics27/sponsors.php",
+   "quote": "Your support subsidizes registration costs for student researchers to attend and learn from leaders in the field, and makes it possible to offer research mentorship through talks and panels at the co-located Logic Mentoring Workshop.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "workshop",
+   "title": "Student Sponsorship",
+   "edition": 2026,
+   "url": "https://www.floc26.org/mentoring-workshop",
+   "quote": "Students (undergrad, master's, and PhD alike) can apply to have their costs (some or all) covered by our sponsors.",
+   "amount": "some or all",
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Student Volunteers",
+   "edition": 2026,
+   "url": "https://www.floc26.org/registration",
+   "quote": "For accepted student volunteers, the conference registration fee will be waived; however, travel and accommodation expenses are not covered.",
+   "amount": "the conference registration fee will be waived",
+   "deadline": null
+  }
+ ],
+ "abbr": "LICS",
+ "name": "ACM/IEEE Symposium on Logic in Computer Science",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:57+0900",
+ "seconds": 25
+}

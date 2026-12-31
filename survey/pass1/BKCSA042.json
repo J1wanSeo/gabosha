@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA042",
+ "current_name": "Conference on Information and Knowledge Management",
+ "status": "active",
+ "official_url": "https://cikmconference.org/",
+ "event": {
+  "year": 2027,
+  "dates": null,
+  "place": "Sydney, Australia"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGWEB Fair Access Grant",
+   "edition": 2026,
+   "url": "https://cikm2026.diag.uniroma1.it/student-travel-awards/",
+   "quote": "Applicants may submit applications prior to learning whether their papers have been accepted.",
+   "amount": "The total grant amount allocated for conference name is of $10,000. The size of the award to an individual may vary depending on various factors such as the number of qualified applicants or the distance travelled.",
+   "deadline": "2026-08-31"
+  },
+  {
+   "type": "travel",
+   "title": "ACM SIGIR Travel Awards",
+   "edition": 2026,
+   "url": "https://cikm2026.diag.uniroma1.it/student-travel-awards/",
+   "quote": "For awardees, the award will cover the cost of in-person registration (main conference and workshops/tutorials if desired) and U$D 1,000 stipend towards travel and accommodation costs.",
+   "amount": "U$D 1,000 stipend towards travel and accommodation costs",
+   "deadline": "2026-08-31"
+  }
+ ],
+ "abbr": "CIKM",
+ "name": "ACM Conference on Information and Knowledge Management",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:21+0900",
+ "seconds": 22
+}

@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA164",
+ "current_name": "IEEE International Symposium on Workload Characterization",
+ "status": "active",
+ "official_url": "https://iiswc.org/",
+ "event": {
+  "year": 2026,
+  "dates": "September 27th-September 29th, 2026",
+  "place": "Boulder, Colorado, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Travel Assistance Grants",
+   "edition": 2026,
+   "url": "https://iiswc.org/iiswc2026/stg.html",
+   "quote": "Recipients do not need to be authors/presenters to qualify for a travel grant.",
+   "amount": null,
+   "deadline": "2026-08-21"
+  }
+ ],
+ "abbr": "IISWC",
+ "name": "IEEE International Symposium on Workload Characterization",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:28+0900",
+ "seconds": 17
+}

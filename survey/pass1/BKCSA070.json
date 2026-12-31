@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA070",
+ "current_name": "USENIX Conference on File and Storage Technologies",
+ "status": "active",
+ "official_url": "https://www.usenix.org/conference/fast27",
+ "event": {
+  "year": 2027,
+  "dates": "February 23–25, 2027",
+  "place": "Renton, WA, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "FAST '27 Student Grants",
+   "edition": 2027,
+   "url": "https://www.usenix.org/conference/fast27/grants",
+   "quote": "A limited number of student grants are available to help pay for travel, accommodations, and registration fees to enable full-time students to attend FAST '27.",
+   "amount": null,
+   "deadline": "2027-01-19"
+  }
+ ],
+ "abbr": "FAST",
+ "name": "USENIX Conference on File and Storage Technologies",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:35+0900",
+ "seconds": 18
+}

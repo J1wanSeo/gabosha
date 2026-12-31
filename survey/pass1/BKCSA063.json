@@ -1,0 +1,54 @@
+{
+ "code": "BKCSA063",
+ "current_name": "IEEE International Conference on Pervasive Computing and Communications (PerCom)",
+ "status": "active",
+ "official_url": "https://percom.org/",
+ "event": {
+  "year": 2027,
+  "dates": "March 08-12, 2027",
+  "place": "Goa, India"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "NSF student travel award (US-only)",
+   "edition": 2027,
+   "url": "https://percom.org/travel-grants/",
+   "quote": "Awarded student travel grants will partially cover the cost of attending and participating in the PerCom 2027 conference.",
+   "amount": null,
+   "deadline": "2027-01-10"
+  },
+  {
+   "type": "travel",
+   "title": "ACM India travel grant support",
+   "edition": 2027,
+   "url": "https://percom.org/travel-grants/",
+   "quote": "ACM India travel grant support: ACM India is available only to students holding a valid ACM India student membership.",
+   "amount": null,
+   "deadline": "2027-01-10"
+  },
+  {
+   "type": "travel",
+   "title": "IEEE TC",
+   "edition": 2027,
+   "url": "https://percom.org/travel-grants/",
+   "quote": "IEEE TC: Thanks to support from TCCC, TCPP, and the conference itself, these grants are available to all students.",
+   "amount": null,
+   "deadline": "2027-01-10"
+  },
+  {
+   "type": "travel",
+   "title": "ACM SIGMOBILE",
+   "edition": 2027,
+   "url": "https://percom.org/travel-grants/",
+   "quote": "ACM SIGMOBILE: Student travel grants from ACM SIGMOBILE are available to all students.",
+   "amount": null,
+   "deadline": "2027-01-10"
+  }
+ ],
+ "abbr": "PerCom",
+ "name": "IEEE International Conference on Pervasive Computing and Communications",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:36:41+0900",
+ "seconds": 24
+}

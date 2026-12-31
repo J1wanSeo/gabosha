@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA174",
+ "current_name": "International Conference on Concurrency Theory",
+ "status": "active",
+ "official_url": "https://confest-2026.github.io/concur/",
+ "event": {
+  "year": 2026,
+  "dates": "1 – 4 September, 2026",
+  "place": "Liverpool, UK"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Travel Funding support",
+   "edition": 2026,
+   "url": "https://confest-2026.github.io/registration/",
+   "quote": "Limited funding will be available to support students, early career researchers and others who would otherwise not be able to attend without support.",
+   "amount": null,
+   "deadline": "2026-07-01"
+  },
+  {
+   "type": "registration",
+   "title": "Travel Funding support",
+   "edition": 2026,
+   "url": "https://confest-2026.github.io/registration/",
+   "quote": "The funding takes the form of fee waivers and/or possibly travel support.",
+   "amount": null,
+   "deadline": "2026-07-01"
+  }
+ ],
+ "abbr": "CONCUR",
+ "name": "International Conference on Concurrency Theory",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:45:08+0900",
+ "seconds": 28
+}

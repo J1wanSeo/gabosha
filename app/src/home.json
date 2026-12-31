@@ -1,0 +1,8 @@
+[
+ {"code": "BKCSA124", "q": "The NDSS Symposium 2027 and co-located workshops will take place at the Grand InterContinental Seoul Parnas Hotel in Seoul, Republic of Korea, from 22 to 26 March 2027.", "qk": "2027년 3월 22~26일 서울 그랜드 인터컨티넨탈 파르나스 호텔에서 개최", "help": "펠로십은 2026년 12월 18일 마감"},
+ {"code": "BKCSA131", "q": "Gwangju, South Korea April 5-9, 2027", "qk": "2027년 4월 5~9일 광주에서 개최", "help": "저자 여비 지원만 있음"},
+ {"code": "BKCSA157", "q": "Save the date for ICRA 2027, May 24th to 28th, 2027 at Coex in Seoul, South Korea!", "qk": "2027년 5월 24~28일 서울 코엑스에서 개최", "help": "저자 여비 지원만 있음"},
+ {"code": "BKCSA160", "q": "ISLPED 2027 will be held July 26–28, 2027 in Seoul, Korea.", "qk": "2027년 7월 26~28일 서울에서 개최", "help": "학생 지원 공고는 찾지 못함"},
+ {"code": "BKCSA045", "q": "The conference will be held from October 3 to 7, 2027, at Grand Walkerhill Seoul in Seoul, Republic of Korea.", "qk": "2027년 10월 3~7일 서울 그랜드 워커힐에서 개최", "help": "2026년에는 봉사자 등록비 무료"},
+ {"code": "BKCSA156", "online": 1, "proof": "October 4, 5, 6 and 14, 15, 2027", "q": "Low attendance cost for both authors and other delegates", "qk": "저자와 일반 참가자 모두 참가비가 낮음", "help": "참가비를 낮추려고 처음으로 온라인 개최", "days": ["2027-10-04", "2027-10-05", "2027-10-06", "2027-10-14", "2027-10-15"]}
+]

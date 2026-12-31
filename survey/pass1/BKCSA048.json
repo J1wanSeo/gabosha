@@ -1,0 +1,45 @@
+{
+ "code": "BKCSA048",
+ "current_name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP)",
+ "status": "active",
+ "official_url": "https://ppopp27.sigplan.org/",
+ "event": {
+  "year": 2027,
+  "dates": "20th March – 24th March 2027",
+  "place": "Salt Lake City, Utah, United States"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGHPC Travel Grants",
+   "edition": 2026,
+   "url": "https://www.sighpc.org/opportunities/travel-grants",
+   "quote": "SIGHPC and PPOPP encourage students and early career professionals to submit their work to PPoPP however, this is not a requirement of the award.",
+   "amount": "$800 for travel from within AU; $1600 for travel from outside of AU",
+   "deadline": "2025-12-30"
+  },
+  {
+   "type": "travel",
+   "title": "SIGPLAN PAC",
+   "edition": 2026,
+   "url": "https://ppopp26.sigplan.org/attending/travel-support",
+   "quote": "The SIGPLAN Professional Activities Committee provides travel support for SIGPLAN members.",
+   "amount": null,
+   "deadline": null
+  },
+  {
+   "type": "volunteer",
+   "title": "Volunteers",
+   "edition": 2026,
+   "url": "https://ppopp26.sigplan.org/track/volunteers",
+   "quote": "The Volunteer Program helps more people attend the HPCA/CGO/PPoPP/CC 2026 conference by covering conference fees, including access to the banquet (but not travel or lodging expenses), in exchange for your help with the conference organization.",
+   "amount": "A Complimentary Conference Registration",
+   "deadline": "2025-12-16"
+  }
+ ],
+ "abbr": "PPoPP",
+ "name": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+ "bk_if": 3,
+ "asked_at": "2026-12-27T14:35:40+0900",
+ "seconds": 21
+}

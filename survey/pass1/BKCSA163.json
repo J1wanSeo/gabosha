@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA163",
+ "current_name": "IEEE International Symposium on Software Reliability Engineering",
+ "status": "active",
+ "official_url": "https://conf.researchr.org/home/issre-2027",
+ "event": {
+  "year": 2027,
+  "dates": "October 19th to 22nd, 2027",
+  "place": "Taipa, Macao SAR China"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "Student Diversity & Inclusion Grants",
+   "edition": 2026,
+   "url": "https://cyprusconferences.org/issre2026/student-diversity-and-inclusion/",
+   "quote": "US$ 500 to help cover travel and/or accommodation costs (IEEE CS (TC Finance) will distribute the funds directly to the awardees).",
+   "amount": "US$ 500",
+   "deadline": "2026-09-10"
+  }
+ ],
+ "abbr": "ISSRE",
+ "name": "IEEE International Symposium on Software Reliability Engineering",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:44:47+0900",
+ "seconds": 36
+}

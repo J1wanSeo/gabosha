@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA027",
+ "current_name": "International Conference on Machine Learning",
+ "status": "active",
+ "official_url": "https://icml.cc/",
+ "event": {
+  "year": 2027,
+  "dates": "July 31 – August 6, 2027",
+  "place": "Rio de Janeiro, Brazil"
+ },
+ "items": [
+  {
+   "type": "registration",
+   "title": "ICML 2026 Financial Aid",
+   "edition": 2026,
+   "url": "https://icml.cc/Conferences/2026/FinancialAid",
+   "quote": "A In-person award includes a conference registration and a 7 night hotel stay",
+   "amount": "conference registration and a 7 night hotel stay",
+   "deadline": "2026-05-18"
+  },
+  {
+   "type": "volunteer",
+   "title": "ICML 2026 Volunteer",
+   "edition": 2026,
+   "url": "https://icml.cc/Conferences/2026/FinancialAid",
+   "quote": "Volunteers will get their registration refunded after they complete their shifts.",
+   "amount": "full conference Tutorials, Conference, and Workshops",
+   "deadline": "2026-05-18"
+  }
+ ],
+ "abbr": "ICML",
+ "name": "International Conference on Machine Learning",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:34:14+0900",
+ "seconds": 18
+}

@@ -1,0 +1,36 @@
+{
+ "code": "BKCSA153",
+ "current_name": "IEEE International Conference on High Performance Computing",
+ "status": "active",
+ "official_url": "https://hipc.org/",
+ "event": {
+  "year": 2026,
+  "dates": "December 16-19, 2026",
+  "place": "Bengaluru, India"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "HiPC 2026 - Travel Grants",
+   "edition": 2026,
+   "url": "https://hipc.org/travel-grants/",
+   "quote": "The grants will be distributed post-conference as reimbursements against actual expenses submitted by the applicant.",
+   "amount": null,
+   "deadline": "2026-11-18"
+  },
+  {
+   "type": "travel",
+   "title": "Student Research Symposium Travel Support",
+   "edition": 2026,
+   "url": "https://hipc.org/student-research-symposium/",
+   "quote": "This scholarship will cover partial expenses for attending the conference.",
+   "amount": null,
+   "deadline": null
+  }
+ ],
+ "abbr": "HiPC",
+ "name": "IEEE International Conference on High Performance Computing, Data, and Analytics",
+ "bk_if": 1,
+ "asked_at": "2026-12-27T14:43:47+0900",
+ "seconds": 17
+}

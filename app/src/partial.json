@@ -1,0 +1,80 @@
+{
+ "BKCSA002-2": {
+  "part": [
+   "여비"
+  ],
+  "q": "We provide partial funding to help offset the costs."
+ },
+ "BKCSA004-2": {
+  "part": [
+   "여비"
+  ],
+  "much": "최대 $1,000",
+  "q": "These awards will partially cover a young researcher's travel cost (up to $1000) to a meeting where an N2Women event will be held."
+ },
+ "BKCSA006-3": {
+  "part": [
+   "여비"
+  ],
+  "q": "The cost may be fully or partially covered based on the individual needs of the applicants."
+ },
+ "BKCSA021-1": {
+  "part": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "q": "The grant will partially cover the registration fees and the travel expenses for the event."
+ },
+ "BKCSA045-3": {
+  "part": [
+   "여비"
+  ],
+  "q": "These awards will partially cover a young researcher’s travel cost (up to $1000) to a meeting where an N2Women event will be held."
+ },
+ "BKCSA060-1": {
+  "part": [
+   "여비"
+  ],
+  "q": "We will provide grants to students to partially cover their travel costs to attend the conference."
+ },
+ "BKCSA065-1": {
+  "part": [
+   "여비",
+   "숙박",
+   "등록비",
+   "식사"
+  ],
+  "q": "The awards will go through the ICCAD Travel Grant System to partially cover conference registration and travel expenses, including airfare (economy flights only), accommodation, subsistence, and other expenses necessary for attending the conference."
+ },
+ "BKCSA082-2": {
+  "part": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "q": "Due to the limited budget of CAPS and oftentimes a large number of qualified applicants, CAPS can provide only partial support for attendance."
+ },
+ "COMMON-SIGSOFT-1": {
+  "part": [
+   "여비",
+   "숙박",
+   "식사"
+  ],
+  "q": "Due to the limited budget of CAPS and oftentimes a large number of qualified applicants, CAPS can provide only partial support for attendance.",
+  "u": "https://conf.researchr.org/attending/icse-2027/travel-support"
+ },
+ "BKCSA185-1": {
+  "part": [
+   "여비"
+  ],
+  "q": "PAKDD will provide a number of Student Travel Awards to student authors of accepted papers to help them cover part of the cost of attending the conference to present their work."
+ },
+ "BKCSA178-1": {
+  "part": [
+   "등록비"
+  ],
+  "q": "The awards are for reimbursement of travel and partial payment of registration fees."
+ }
+}

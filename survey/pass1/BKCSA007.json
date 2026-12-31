@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA007",
+ "current_name": "International ACM SIGIR Conference on Research and Development in Information Retrieval",
+ "status": "active",
+ "official_url": "https://sigir2027.org/",
+ "event": {
+  "year": 2027,
+  "dates": "July 19-24, 2027",
+  "place": "San Jose, California, USA"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "SIGIR 2027 Travel Grants",
+   "edition": 2027,
+   "url": "https://sigir2027.org/pages/submit-dc.html",
+   "quote": "For its 50th anniversary, SIGIR 2027 is expanding its travel grant program with named, fully funded grants for students and researchers.",
+   "amount": "fully funded",
+   "deadline": null
+  }
+ ],
+ "abbr": "SIGIR",
+ "name": "ACM SIGIR Conference on Information Retrieval",
+ "bk_if": 4,
+ "asked_at": "2026-12-27T14:32:56+0900",
+ "seconds": 18
+}

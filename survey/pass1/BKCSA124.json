@@ -1,0 +1,27 @@
+{
+ "code": "BKCSA124",
+ "current_name": "Network and Distributed System Security (NDSS) Symposium",
+ "status": "active",
+ "official_url": "https://www.ndss-symposium.org/ndss2027/",
+ "event": {
+  "year": 2027,
+  "dates": "22 to 26 March 2027",
+  "place": "Seoul, Republic of Korea"
+ },
+ "items": [
+  {
+   "type": "travel",
+   "title": "The Internet Society Fellowship Program: Systems Security Sub-Track",
+   "edition": 2027,
+   "url": "https://www.ndss-symposium.org/ndss2027/attend/internet-society-fellowship/",
+   "quote": "Travel support to attend the NDSS Symposium in Seoul, Republic of South Korea.",
+   "amount": null,
+   "deadline": "2026-12-18"
+  }
+ ],
+ "abbr": "NDSS",
+ "name": "Network and Distributed System Security Symposium",
+ "bk_if": 2,
+ "asked_at": "2026-12-27T14:39:58+0900",
+ "seconds": 18
+}
